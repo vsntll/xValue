@@ -11,34 +11,34 @@
       "n": 3476
     },
     "hgb": {
-      "acc": 0.5256,
-      "log_loss": 0.9956,
+      "acc": 0.5222,
+      "log_loss": 0.9948,
       "n": 3476
     },
     "hybrid": {
-      "acc": 0.5345,
-      "log_loss": 0.9735,
+      "acc": 0.5337,
+      "log_loss": 0.9736,
       "n": 3476
     },
     "logreg": {
-      "acc": 0.523,
+      "acc": 0.5227,
       "log_loss": 0.996,
       "n": 3476
     },
     "n_test": 3476,
     "poisson": {
-      "acc": 0.5279,
+      "acc": 0.5288,
       "log_loss": 0.9815,
       "n": 3476
     },
     "poisson_xg": {
-      "acc": 0.5291,
+      "acc": 0.5293,
       "log_loss": 0.9806,
       "n": 3476
     },
     "pure": {
-      "acc": 0.5299,
-      "log_loss": 0.9818,
+      "acc": 0.5282,
+      "log_loss": 0.9817,
       "n": 3476
     },
     "test_seasons": [
@@ -53,12 +53,12 @@
     "r2_log": 0.8862,
     "segments": {
       "carried": {
-        "medape": 0.2901,
-        "n": 5024,
-        "pred_over_listed": 1.088,
-        "r2_log": 0.6754,
-        "share": 0.394,
-        "within_2x": 0.7594
+        "medape": 0.2968,
+        "n": 4972,
+        "pred_over_listed": 1.092,
+        "r2_log": 0.6688,
+        "share": 0.39,
+        "within_2x": 0.7566
       },
       "cold_start": {
         "medape": 0.4175,

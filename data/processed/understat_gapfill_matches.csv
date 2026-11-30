@@ -69,6 +69,15 @@ ITA1,2026-27,31677,2026-11-22 14:00:00,Monza,Fiorentina,3.0,0.0,1.63000000000000
 ITA1,2026-27,31676,2026-11-22 14:00:00,Napoli,Torino,1.0,0.0,1.75,0.53,True,https://understat.com/match/31676,fotmob
 ITA1,2026-27,31675,2026-11-22 14:00:00,Parma Calcio 1913,Roma,1.0,5.0,2.1,3.0,True,https://understat.com/match/31675,fotmob
 ITA1,2026-27,31674,2026-11-22 14:00:00,Sassuolo,Genoa,0.0,2.0,1.66,2.1,True,https://understat.com/match/31674,fotmob
+ITA1,2026-27,31680,2026-11-29 14:00:00,Roma,Monza,4.0,0.0,3.4099999999999997,0.8200000000000001,True,https://understat.com/match/31680,fotmob
+ITA1,2026-27,31681,2026-11-29 14:00:00,Como,Juventus,3.0,0.0,1.34,0.47000000000000003,True,https://understat.com/match/31681,fotmob
+ITA1,2026-27,31686,2026-11-29 14:00:00,Frosinone,Parma Calcio 1913,3.0,0.0,1.98,0.61,True,https://understat.com/match/31686,fotmob
+ITA1,2026-27,31685,2026-11-29 14:00:00,Inter,Genoa,4.0,0.0,2.3600000000000003,0.9,True,https://understat.com/match/31685,fotmob
+ITA1,2026-27,31684,2026-11-29 14:00:00,Lecce,Atalanta,1.0,2.0,1.68,1.8,True,https://understat.com/match/31684,fotmob
+ITA1,2026-27,31683,2026-11-29 14:00:00,Sassuolo,Napoli,0.0,0.0,0.9299999999999999,1.51,True,https://understat.com/match/31683,fotmob
+ITA1,2026-27,31689,2026-11-29 14:00:00,Torino,Lazio,1.0,2.0,1.09,2.54,True,https://understat.com/match/31689,fotmob
+ITA1,2026-27,31688,2026-11-29 14:00:00,Udinese,Fiorentina,1.0,0.0,0.8,0.45999999999999996,True,https://understat.com/match/31688,fotmob
+ITA1,2026-27,31687,2026-11-29 14:00:00,Venezia,Bologna,0.0,0.0,1.26,0.9900000000000001,True,https://understat.com/match/31687,fotmob
 ENG1,2026-27,31230,2026-10-10 11:30:00,Arsenal,Leeds,2.0,1.0,2.32,0.63,True,https://understat.com/match/31230,fotmob
 ENG1,2026-27,31231,2026-10-10 14:00:00,Aston Villa,Brentford,2.0,2.0,2.33,1.07,True,https://understat.com/match/31231,fotmob
 ENG1,2026-27,31232,2026-10-10 14:00:00,Chelsea,Bournemouth,5.0,1.0,1.0899999999999999,1.3800000000000001,True,https://understat.com/match/31232,fotmob
@@ -129,6 +138,16 @@ ENG1,2026-27,31286,2026-11-21 15:00:00,Liverpool,Manchester United,4.0,0.0,4.35,
 ENG1,2026-27,31287,2026-11-21 15:00:00,Manchester City,Fulham,1.0,1.0,1.8699999999999999,0.75,True,https://understat.com/match/31287,fotmob
 ENG1,2026-27,31288,2026-11-21 15:00:00,Newcastle United,Arsenal,2.0,2.0,1.69,1.49,True,https://understat.com/match/31288,fotmob
 ENG1,2026-27,31289,2026-11-21 15:00:00,Tottenham,Ipswich,2.0,0.0,2.66,0.48,True,https://understat.com/match/31289,fotmob
+ENG1,2026-27,31290,2026-11-28 15:00:00,Arsenal,Manchester City,2.0,2.0,2.02,1.05,True,https://understat.com/match/31290,fotmob
+ENG1,2026-27,31291,2026-11-28 15:00:00,Brighton,Newcastle United,0.0,1.0,1.74,1.0,True,https://understat.com/match/31291,fotmob
+ENG1,2026-27,31292,2026-11-28 15:00:00,Crystal Palace,Hull,2.0,3.0,1.1400000000000001,1.3,True,https://understat.com/match/31292,fotmob
+ENG1,2026-27,31293,2026-11-28 15:00:00,Everton,Liverpool,1.0,1.0,0.69,1.58,True,https://understat.com/match/31293,fotmob
+ENG1,2026-27,31294,2026-11-28 15:00:00,Fulham,Bournemouth,1.0,2.0,1.62,1.8599999999999999,True,https://understat.com/match/31294,fotmob
+ENG1,2026-27,31295,2026-11-28 15:00:00,Ipswich,Aston Villa,2.0,2.0,0.8200000000000001,2.23,True,https://understat.com/match/31295,fotmob
+ENG1,2026-27,31296,2026-11-28 15:00:00,Leeds,Coventry,3.0,0.0,2.81,0.5800000000000001,True,https://understat.com/match/31296,fotmob
+ENG1,2026-27,31297,2026-11-28 15:00:00,Manchester United,Brentford,0.0,4.0,2.45,2.43,True,https://understat.com/match/31297,fotmob
+ENG1,2026-27,31298,2026-11-28 15:00:00,Nottingham Forest,Chelsea,3.0,2.0,1.36,1.19,True,https://understat.com/match/31298,fotmob
+ENG1,2026-27,31299,2026-11-28 15:00:00,Sunderland,Tottenham,0.0,2.0,0.72,1.3900000000000001,True,https://understat.com/match/31299,fotmob
 FRA1,2026-27,31985,2026-10-10 13:00:00,Brest,Angers,5.0,1.0,3.86,1.39,True,https://understat.com/match/31985,fotmob
 FRA1,2026-27,31986,2026-10-10 13:00:00,Lens,Lyon,2.0,1.0,1.33,1.03,True,https://understat.com/match/31986,fotmob
 FRA1,2026-27,31987,2026-10-10 13:00:00,Lille,Le Havre,1.0,0.0,1.26,1.29,True,https://understat.com/match/31987,fotmob
@@ -183,6 +202,15 @@ FRA1,2026-27,32035,2026-11-21 14:00:00,Nice,Paris Saint Germain,2.0,3.0,0.74,1.9
 FRA1,2026-27,32036,2026-11-21 14:00:00,Paris FC,Angers,4.0,0.0,3.85,0.46,True,https://understat.com/match/32036,fotmob
 FRA1,2026-27,32037,2026-11-21 14:00:00,Strasbourg,Brest,0.0,1.0,1.87,1.4100000000000001,True,https://understat.com/match/32037,fotmob
 FRA1,2026-27,32038,2026-11-21 14:00:00,Troyes,Le Havre,3.0,1.0,2.65,0.63,True,https://understat.com/match/32038,fotmob
+FRA1,2026-27,32039,2026-11-28 14:00:00,Angers,Lens,2.0,5.0,1.02,1.69,True,https://understat.com/match/32039,fotmob
+FRA1,2026-27,32040,2026-11-28 14:00:00,Auxerre,Marseille,0.0,2.0,0.96,2.58,True,https://understat.com/match/32040,fotmob
+FRA1,2026-27,32041,2026-11-28 14:00:00,Brest,Paris FC,1.0,0.0,2.38,2.0100000000000002,True,https://understat.com/match/32041,fotmob
+FRA1,2026-27,32042,2026-11-28 14:00:00,Le Havre,Strasbourg,1.0,3.0,0.76,3.86,True,https://understat.com/match/32042,fotmob
+FRA1,2026-27,32043,2026-11-28 14:00:00,Le Mans,Lille,2.0,1.0,0.9500000000000001,1.16,True,https://understat.com/match/32043,fotmob
+FRA1,2026-27,32044,2026-11-28 14:00:00,Lyon,Monaco,1.0,3.0,0.93,2.16,True,https://understat.com/match/32044,fotmob
+FRA1,2026-27,32045,2026-11-28 14:00:00,Nice,Troyes,4.0,1.0,2.83,0.89,True,https://understat.com/match/32045,fotmob
+FRA1,2026-27,32046,2026-11-28 14:00:00,Paris Saint Germain,Lorient,2.0,0.0,2.7800000000000002,1.28,True,https://understat.com/match/32046,fotmob
+FRA1,2026-27,32047,2026-11-28 14:00:00,Toulouse,Rennes,3.0,2.0,2.45,1.83,True,https://understat.com/match/32047,fotmob
 ESP1,2026-27,30827,2026-10-21 19:30:00,Levante,Athletic Club,3.0,1.0,2.07,2.0300000000000002,True,https://understat.com/match/30827,fotmob
 ESP1,2026-27,30840,2026-10-11 15:00:00,Alaves,Atletico Madrid,1.0,2.0,1.31,2.06,True,https://understat.com/match/30840,fotmob
 ESP1,2026-27,30841,2026-10-11 15:00:00,Real Betis,Osasuna,5.0,2.0,2.89,1.9400000000000002,True,https://understat.com/match/30841,fotmob
@@ -244,6 +272,15 @@ ESP1,2026-27,30898,2026-11-22 16:00:00,Racing Santander,Real Sociedad,3.0,2.0,3.
 ESP1,2026-27,30899,2026-11-22 16:00:00,Rayo Vallecano,Valencia,0.0,1.0,0.74,0.67,True,https://understat.com/match/30899,fotmob
 ESP1,2026-27,30897,2026-11-22 16:00:00,Real Madrid,Celta Vigo,2.0,1.0,3.72,1.5,True,https://understat.com/match/30897,fotmob
 ESP1,2026-27,30896,2026-11-22 16:00:00,Sevilla,Real Betis,1.0,1.0,2.34,0.62,True,https://understat.com/match/30896,fotmob
+ESP1,2026-27,30900,2026-11-29 16:00:00,Real Betis,Rayo Vallecano,0.0,1.0,0.7200000000000001,0.98,True,https://understat.com/match/30900,fotmob
+ESP1,2026-27,30904,2026-11-29 16:00:00,Celta Vigo,Villarreal,1.0,2.0,0.87,1.06,True,https://understat.com/match/30904,fotmob
+ESP1,2026-27,30903,2026-11-29 16:00:00,Deportivo La Coruna,Barcelona,1.0,5.0,1.27,3.06,True,https://understat.com/match/30903,fotmob
+ESP1,2026-27,30902,2026-11-29 16:00:00,Elche,Atletico Madrid,2.0,3.0,0.8,2.3200000000000003,True,https://understat.com/match/30902,fotmob
+ESP1,2026-27,30908,2026-11-29 16:00:00,Levante,Racing Santander,1.0,3.0,1.7,1.94,True,https://understat.com/match/30908,fotmob
+ESP1,2026-27,30907,2026-11-29 16:00:00,Malaga,Athletic Club,3.0,4.0,1.95,3.58,True,https://understat.com/match/30907,fotmob
+ESP1,2026-27,30906,2026-11-29 16:00:00,Real Madrid,Alaves,1.0,2.0,1.9300000000000002,1.26,True,https://understat.com/match/30906,fotmob
+ESP1,2026-27,30905,2026-11-29 16:00:00,Real Sociedad,Sevilla,2.0,4.0,1.26,1.24,True,https://understat.com/match/30905,fotmob
+ESP1,2026-27,30909,2026-11-29 16:00:00,Valencia,Osasuna,1.0,1.0,0.59,0.93,True,https://understat.com/match/30909,fotmob
 GER1,2026-27,32282,2026-10-10 13:30:00,Augsburg,Bayern Munich,2.0,2.0,2.39,4.97,True,https://understat.com/match/32282,fotmob
 GER1,2026-27,32283,2026-10-10 13:30:00,Borussia Dortmund,Werder Bremen,2.0,2.0,2.32,1.31,True,https://understat.com/match/32283,fotmob
 GER1,2026-27,32284,2026-10-10 13:30:00,FC Cologne,Borussia M.Gladbach,2.0,1.0,1.33,1.18,True,https://understat.com/match/32284,fotmob
@@ -298,3 +335,12 @@ GER1,2026-27,32767,2026-11-21 14:30:00,Elversberg,Freiburg,0.0,1.0,1.16000000000
 GER1,2026-27,32324,2026-11-21 14:30:00,Schalke 04,VfB Stuttgart,0.0,0.0,1.83,2.45,True,https://understat.com/match/32324,fotmob
 GER1,2026-27,32325,2026-11-21 14:30:00,Union Berlin,RasenBallsport Leipzig,1.0,5.0,0.87,6.01,True,https://understat.com/match/32325,fotmob
 GER1,2026-27,32326,2026-11-21 14:30:00,Werder Bremen,Hamburger SV,4.0,0.0,1.51,1.53,True,https://understat.com/match/32326,fotmob
+GER1,2026-27,32327,2026-11-28 14:30:00,Borussia Dortmund,Bayer Leverkusen,1.0,2.0,1.03,2.98,True,https://understat.com/match/32327,fotmob
+GER1,2026-27,32768,2026-11-28 14:30:00,FC Cologne,Elversberg,5.0,0.0,2.88,2.19,True,https://understat.com/match/32768,fotmob
+GER1,2026-27,32328,2026-11-28 14:30:00,Freiburg,RasenBallsport Leipzig,2.0,2.0,1.99,1.78,True,https://understat.com/match/32328,fotmob
+GER1,2026-27,32329,2026-11-28 14:30:00,Hamburger SV,Bayern Munich,0.0,0.0,0.55,0.48,True,https://understat.com/match/32329,fotmob
+GER1,2026-27,32330,2026-11-28 14:30:00,Hoffenheim,Augsburg,0.0,4.0,1.1400000000000001,2.02,True,https://understat.com/match/32330,fotmob
+GER1,2026-27,32331,2026-11-28 14:30:00,Mainz 05,Union Berlin,2.0,1.0,1.62,0.65,True,https://understat.com/match/32331,fotmob
+GER1,2026-27,32332,2026-11-28 14:30:00,Paderborn,Schalke 04,8.0,1.0,4.9799999999999995,1.31,True,https://understat.com/match/32332,fotmob
+GER1,2026-27,32333,2026-11-28 14:30:00,VfB Stuttgart,Eintracht Frankfurt,2.0,2.0,2.21,1.1,True,https://understat.com/match/32333,fotmob
+GER1,2026-27,32334,2026-11-28 14:30:00,Werder Bremen,Borussia M.Gladbach,3.0,3.0,1.47,2.74,True,https://understat.com/match/32334,fotmob
