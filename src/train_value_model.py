@@ -275,14 +275,14 @@ def build_xy(df: pd.DataFrame) -> pd.DataFrame:
     return out.reset_index(drop=True)
 
 
-def main() -> None:
+def main(train_seasons=TRAIN_SEASONS, evaluate=True):
     df = build_xy(pd.read_csv(SRC, low_memory=False))
 
     # nationality premium: encode each nation as the mean log-value of its
     # players in the TRAIN years only (no leakage), shrunk toward the global
     # mean for small samples. Brazil/France/England command a premium; a
     # 20-cap nation with 3 players in the data shouldn't swing a prediction.
-    _tr_mask = df["season"].isin(TRAIN_SEASONS) & (df["imputed"] == 0) & df["y"].notna()
+    _tr_mask = df["season"].isin(train_seasons) & (df["imputed"] == 0) & df["y"].notna()
     _g = df.loc[_tr_mask].groupby("nation")["y"]
     _mu, _n = _g.mean(), _g.count()
     _glob = df.loc[_tr_mask, "y"].mean()
@@ -299,7 +299,7 @@ def main() -> None:
     # season (>= 8 full 90s); never on the parser's peer-median imputations.
     # Predictions are still written for every row, current season included.
     fit_ok = (df["imputed"] == 0) & (df["y"].notna()) & (df["n90"] >= 8)
-    tr = df[fit_ok & df["season"].isin(TRAIN_SEASONS)]
+    tr = df[fit_ok & df["season"].isin(train_seasons)]
     te = df[fit_ok & df["season"].isin(TEST_SEASONS)]
     is_cold_tr = (tr["has_any_prev"] == 0).to_numpy()
     tr_warm, tr_cold = tr[~is_cold_tr], tr[is_cold_tr]
@@ -322,7 +322,7 @@ def main() -> None:
                 if pd.to_numeric(tr_warm[c], errors="coerce").notna().mean() > 0.5]
     feat_num_cold = [c for c in feat_num_all if c not in COLD_DROP
                      and pd.to_numeric(tr_cold[c], errors="coerce").notna().mean() > 0.5]
-    print(f"train {len(tr)} (seasons {TRAIN_SEASONS})  |  test {len(te)} ({TEST_SEASONS})"
+    print(f"train {len(tr)} (seasons {train_seasons})  |  test {len(te)} ({TEST_SEASONS})"
           f"  |  GK in train: {(tr['pos'] == 'GK').sum()}")
     print(f"features: {len(feat_num)} warm numeric, {len(feat_num_cold)} cold numeric, "
           f"+ {feat_cat}")
@@ -462,6 +462,9 @@ def main() -> None:
         log_v = np.where(thin, carried, blended)
         return np.clip(np.expm1(log_v), 1e4, CAP_EUR)
 
+    if not evaluate:
+        return _predict_eur, df
+
     best_pred = _predict_eur(te)
     act = te["market_value_eur"].to_numpy()
     r2 = r2_score(te["y"], np.log1p(best_pred))
@@ -522,6 +525,13 @@ def main() -> None:
     # peer-imputed rows flagged) so the site has a value for every current player.
     allp = df.copy()
     allp["predicted_eur"] = _predict_eur(allp).round(0)
+    # the current season is priced by the same model refit on EVERY completed
+    # season, so it learns from the test years too; past seasons keep the
+    # train-only model above, so their ratios stay out-of-sample.
+    cur = (allp["season"] > max(TEST_SEASONS)).to_numpy()
+    if cur.any():
+        pred_full, df_full = main(TRAIN_SEASONS + TEST_SEASONS, evaluate=False)
+        allp.loc[cur, "predicted_eur"] = pred_full(df_full[cur]).round(0)
     # the thin-minutes "carried" path (last value + a year of aging) never
     # appears in the test set (every test row has minutes) but prices ~40% of
     # published predictions - score it against real listed values, all seasons
