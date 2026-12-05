@@ -411,12 +411,30 @@ def main() -> None:
             [dfa["FTR"].isna(), dfa["season"] <= "2022-23", dfa["season"] == "2023-24",
              dfa["season"].isin(["2024-25", "2025-26"])],
             ["upcoming", "train", "val", "test"], default="live")
-        grid_all = _fit_grid(tr, dfa, tr["FTHG"].astype(float), tr["FTAG"].astype(float),
-                             rho=rho, alpha=alpha, w=wt)
-        if "HxG" in tr.columns:
-            grid_all = 0.6 * grid_all + 0.4 * _fit_grid(trx, dfa, yhx, yax, rho=rho, alpha=alpha, w=wtx)
-        p1x2_all = _gblend([grid_1x2(grid_all), _order(logreg, logreg.predict_proba(dfa[FEATURES])),
-                            _order(hgb, hgb.predict_proba(dfa[FEATURES]))], best_w)
+        def _grid_p(fit, rows, lr, hg):
+            w_ = 0.5 ** ((fit["Date"].max() - fit["Date"]).dt.days.to_numpy() / 730)
+            g = _fit_grid(fit, rows, fit["FTHG"].astype(float), fit["FTAG"].astype(float),
+                          rho=rho, alpha=alpha, w=w_)
+            if "HxG" in fit.columns:
+                fx = fit.dropna(subset=["HxG", "AxG"])
+                wx = 0.5 ** ((fx["Date"].max() - fx["Date"]).dt.days.to_numpy() / 730)
+                g = 0.6 * g + 0.4 * _fit_grid(fx, rows, fx["HxG"].astype(float), fx["AxG"].astype(float),
+                                              rho=rho, alpha=alpha, w=wx)
+            return g, _gblend([grid_1x2(g), _order(lr, lr.predict_proba(rows[FEATURES])),
+                               _order(hg, hg.predict_proba(rows[FEATURES]))], best_w)
+
+        grid_all, p1x2_all = _grid_p(tr, dfa, logreg, hgb)
+        # live + upcoming rows: the same tuned models refit on every COMPLETED
+        # season, so the published odds learn from 2023-26 too. The current
+        # season stays out of the fit, so its live rows remain out-of-sample.
+        fwd = np.isin(split, ["live", "upcoming"])
+        if fwd.any():
+            from sklearn.base import clone
+            full = df[df["season"] <= "2025-26"]
+            lr_f = clone(logreg).fit(full[FEATURES], full["FTR"])
+            hg_f = clone(hgb).fit(full[FEATURES], full["FTR"])
+            g_f, p_f = _grid_p(full, dfa[fwd], lr_f, hg_f)
+            grid_all[..., fwd], p1x2_all[fwd] = g_f, p_f
         all_out = dfa[["season", "comp", "Date", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "FTR"]].copy()
         all_out["split"] = split
         all_out[["p_away", "p_draw", "p_home"]] = np.round(p1x2_all, 4)
