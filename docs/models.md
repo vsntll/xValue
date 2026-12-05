@@ -95,6 +95,10 @@ Predicts a player's market value from his season + his value history.
   key passes / xG-chain / fouls; prev-season squad value; xG-share; contract
   years remaining; one-hot position + league.
 - **Target**: `log1p(market_value_eur)`. **Split**: train 2020-24, test 2024-26.
+  The current season is priced by the same stacks refit on 2020-26 (past
+  seasons keep the train-only fit, so their ratios stay out-of-sample):
+  backtested on 2025-26, adding 2024-25 to the fit lifted R2(log) 0.880 -> 0.898,
+  MAE EUR4.5M -> 4.3M.
   Fit + eval only on real values (peer-median imputations excluded); age falls
   back to (season year - birth year) when FBref leaves it blank early in a season.
 - **Model**: two ridge stacks (each over two HGB fits + ExtraTrees + ridge) -
@@ -174,7 +178,10 @@ Pre-match home-win / draw / away-win on `matches_all.csv` league rows.
     fit and reported but never actually blended in; its errors are only
     partly correlated with the other two, same reasoning train_value_model.py's
     multi-learner stacks already use
-- **Split**: train <= 2022-23, val 2023-24, test 2024-26 (~3,470).
+- **Split**: train <= 2022-23, val 2023-24, test 2024-26 (~3,470). The live and
+  upcoming rows are scored by the same tuned models refit on every completed
+  season (<= 2025-26): backtested on 2025-26, fitting through 2024-25 instead
+  of 2022-23 cut log-loss 0.9903 -> 0.9886.
 - **Two runs**: the plain run is the market-free model - its scores are the
   "pure" numbers, and it scores `match_model_upcoming.csv` (pre-match feature
   rows for fixtures in the next 10 days, built from the same Elo / form / rest
@@ -216,7 +223,11 @@ at 1500, move by `K * (actual - expected)` (`K=20`, per-match delta clipped at
 ±40). Windowed to 2024-25 → 2026-27. Ratings carry across seasons with no
 summer reset; the only pull back toward 1500 is inactivity - a player who
 stops featuring decays 3% toward 1500 per club match missed after a
-two-match grace.
+two-match grace. Both were checked against the one-step-ahead error of
+`expected` on 2025-26 → 2026-27 club rows (2024-25 as burn-in, 2026-12): the
+optimum is K ≈ 15-20 and the decay curve is flat across 0-6%, every setting
+within 0.1% of the current one, so the constants stand. (No rating at all,
+K=0, is 6% worse.)
 
 - **Actual** is a role-weighted blend of three per-match components, not
   attacking output alone:
