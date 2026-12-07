@@ -261,6 +261,8 @@ jobs:
             --title "Build $(date -u +%G) week $(date -u +%V)" \
             --notes "Newest master refresh outputs of ISO week $(date -u +%G-W%V) (src/sync_build.py pack)."
           gh release upload "$tag" build/processed-build.zip --clobber
+          # tags aren't semver, so set the Latest badge explicitly
+          gh release edit "$tag" --latest
 
       - name: Fail the run if the health check found a schema drift
         if: steps.hc.outcome == 'failure'
