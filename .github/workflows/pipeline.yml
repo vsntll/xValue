@@ -4,7 +4,7 @@ name: Pipeline (refresh, health check, deploy, matchday XI)
 # budget (every job is billed rounded up to the whole minute, so frequent tiny
 # runs were what burned it):
 #
-#   refresh  - Mon + Thu 07:00 UTC (after the weekend / midweek rounds). Health
+#   refresh  - every other day 07:00 UTC (odd days of the month). Health
 #              check, pulls, rebuild, retrain, regression gate, tests, commit,
 #              and on master the latest-build release. ~20 min a run.
 #   deploy   - after a master refresh: publishes site/index.html to Pages.
@@ -18,7 +18,7 @@ name: Pipeline (refresh, health check, deploy, matchday XI)
 
 on:
   schedule:
-    - cron: "0 7 * * 1,4"         # refresh: Mon + Thu 07:00 UTC
+    - cron: "0 7 */2 * *"         # refresh: every other day 07:00 UTC
     - cron: "50 10-19 * * 0,6"    # matchday: Sat + Sun, hourly 10:50-19:50 UTC
     - cron: "50 17-18 * * 1,5"    # matchday: Fri + Mon evening games
   workflow_dispatch:
@@ -39,7 +39,7 @@ concurrency:
 jobs:
   refresh:
     if: >-
-      (github.event_name == 'schedule' && github.event.schedule == '0 7 * * 1,4') ||
+      (github.event_name == 'schedule' && github.event.schedule == '0 7 */2 * *') ||
       (github.event_name == 'workflow_dispatch' && inputs.task == 'refresh')
     runs-on: ubuntu-latest
     timeout-minutes: 45
@@ -294,7 +294,7 @@ jobs:
 
   matchday:
     if: >-
-      (github.event_name == 'schedule' && github.event.schedule != '0 7 * * 1,4') ||
+      (github.event_name == 'schedule' && github.event.schedule != '0 7 */2 * *') ||
       (github.event_name == 'workflow_dispatch' && inputs.task == 'matchday')
     runs-on: ubuntu-latest
     timeout-minutes: 15
