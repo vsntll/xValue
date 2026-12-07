@@ -6,8 +6,8 @@ name: Pipeline (refresh, health check, deploy, matchday XI)
 #
 #   refresh  - every other day 07:00 UTC (odd days of the month). Health
 #              check, pulls, rebuild, retrain, regression gate, tests, commit,
-#              on master the latest-build release plus a dated
-#              build-YYYY-MM-DD release. ~20 min a run.
+#              on master the latest-build release plus a weekly
+#              build-YYYY-Www release. ~20 min a run.
 #   deploy   - after a master refresh: publishes site/index.html to Pages.
 #   matchday - hourly through the weekend's kickoff hours plus Fri/Mon
 #              evenings: re-scores matches with a confirmed FotMob XI
