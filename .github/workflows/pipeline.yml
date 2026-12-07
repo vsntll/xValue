@@ -6,7 +6,8 @@ name: Pipeline (refresh, health check, deploy, matchday XI)
 #
 #   refresh  - every other day 07:00 UTC (odd days of the month). Health
 #              check, pulls, rebuild, retrain, regression gate, tests, commit,
-#              and on master the latest-build release. ~20 min a run.
+#              on master the latest-build release plus a dated
+#              build-YYYY-MM-DD release. ~20 min a run.
 #   deploy   - after a master refresh: publishes site/index.html to Pages.
 #   matchday - hourly through the weekend's kickoff hours plus Fri/Mon
 #              evenings: re-scores matches with a confirmed FotMob XI
@@ -253,6 +254,12 @@ jobs:
             --title "Latest build" --latest=false \
             --notes "Rebuilt-every-run outputs of the last master refresh (src/sync_build.py fetch). Replaced every run."
           gh release upload latest-build build/processed-build.zip --clobber
+          # dated snapshot of the same zip; a same-day rerun replaces its asset
+          tag="build-$(date -u +%Y-%m-%d)"
+          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" \
+            --title "Build $(date -u +%Y-%m-%d)" \
+            --notes "Snapshot of the $(date -u +%Y-%m-%d) master refresh outputs (src/sync_build.py pack)."
+          gh release upload "$tag" build/processed-build.zip --clobber
 
       - name: Fail the run if the health check found a schema drift
         if: steps.hc.outcome == 'failure'
