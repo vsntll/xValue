@@ -129,16 +129,16 @@ espn,2026-27,Premier League,1,league,ENG1,2026-12-02,20:15,Aston Villa,Everton,F
 espn,2026-27,Premier League,1,league,ENG1,2026-12-02,20:15,Brentford,Arsenal,FULL_TIME,1.0,1.0,D,,,,13.0,17.0,4.0,6.0,3.0,3.0,8.0,11.0,1.0,2.0,0.0,0.0,50.0,50.0,,,espn:401878750
 espn,2026-27,Premier League,1,league,ENG1,2026-12-02,20:15,Newcastle United,Manchester United,FULL_TIME,2.0,1.0,H,,,,12.0,13.0,5.0,3.0,4.0,3.0,15.0,11.0,3.0,3.0,0.0,0.0,40.1,59.9,,,espn:401879217
 espn,2026-27,Premier League,1,league,ENG1,2026-12-03,20:00,Tottenham Hotspur,Fulham,FULL_TIME,1.0,1.0,D,,,,12.0,9.0,1.0,4.0,5.0,1.0,15.0,8.0,1.0,2.0,0.0,0.0,56.6,43.4,,,espn:401878749
-espn,2026-27,Premier League,1,league,ENG1,2026-12-05,12:30,Chelsea,Liverpool,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879213
-espn,2026-27,Premier League,1,league,ENG1,2026-12-05,15:00,AFC Bournemouth,Hull City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879216
-espn,2026-27,Premier League,1,league,ENG1,2026-12-05,15:00,Aston Villa,Crystal Palace,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879215
-espn,2026-27,Premier League,1,league,ENG1,2026-12-05,15:00,Leeds United,Ipswich Town,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879211
-espn,2026-27,Premier League,1,league,ENG1,2026-12-05,15:00,Manchester United,Coventry City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879210
-espn,2026-27,Premier League,1,league,ENG1,2026-12-05,17:30,Nottingham Forest,Brighton & Hove Albion,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401878747
-espn,2026-27,Premier League,1,league,ENG1,2026-12-05,20:00,Brentford,Manchester City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879214
-espn,2026-27,Premier League,1,league,ENG1,2026-12-06,14:00,Everton,Fulham,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879212
-espn,2026-27,Premier League,1,league,ENG1,2026-12-06,14:00,Newcastle United,Sunderland,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401878748
-espn,2026-27,Premier League,1,league,ENG1,2026-12-06,16:30,Tottenham Hotspur,Arsenal,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879209
+espn,2026-27,Premier League,1,league,ENG1,2026-12-05,12:30,Chelsea,Liverpool,FULL_TIME,3.0,0.0,H,,,,23.0,9.0,10.0,2.0,7.0,3.0,13.0,13.0,4.0,3.0,0.0,1.0,53.9,46.1,,,espn:401879213
+espn,2026-27,Premier League,1,league,ENG1,2026-12-05,15:00,AFC Bournemouth,Hull City,FULL_TIME,0.0,2.0,A,,,,24.0,6.0,8.0,4.0,13.0,2.0,10.0,8.0,1.0,2.0,0.0,0.0,72.8,27.2,,,espn:401879216
+espn,2026-27,Premier League,1,league,ENG1,2026-12-05,15:00,Aston Villa,Crystal Palace,FULL_TIME,3.0,3.0,D,,,,22.0,5.0,7.0,4.0,12.0,0.0,9.0,12.0,1.0,5.0,0.0,0.0,67.7,32.3,,,espn:401879215
+espn,2026-27,Premier League,1,league,ENG1,2026-12-05,15:00,Leeds United,Ipswich Town,FULL_TIME,2.0,1.0,H,,,,10.0,6.0,3.0,1.0,3.0,2.0,14.0,12.0,2.0,3.0,0.0,0.0,57.8,42.2,,,espn:401879211
+espn,2026-27,Premier League,1,league,ENG1,2026-12-05,16:35,Manchester United,Coventry City,FULL_TIME,3.0,1.0,H,,,,24.0,10.0,10.0,6.0,4.0,5.0,14.0,10.0,1.0,2.0,0.0,0.0,56.5,43.5,,,espn:401879210
+espn,2026-27,Premier League,1,league,ENG1,2026-12-05,17:30,Nottingham Forest,Brighton & Hove Albion,FULL_TIME,0.0,0.0,D,,,,14.0,16.0,2.0,1.0,5.0,4.0,9.0,10.0,1.0,2.0,0.0,0.0,36.3,63.7,,,espn:401878747
+espn,2026-27,Premier League,1,league,ENG1,2026-12-05,20:00,Brentford,Manchester City,FULL_TIME,1.0,1.0,D,,,,14.0,17.0,4.0,7.0,7.0,4.0,19.0,15.0,1.0,1.0,0.0,0.0,54.1,45.9,,,espn:401879214
+espn,2026-27,Premier League,1,league,ENG1,2026-12-06,14:00,Everton,Fulham,FULL_TIME,2.0,2.0,D,,,,20.0,15.0,6.0,6.0,11.0,5.0,5.0,12.0,1.0,2.0,0.0,0.0,48.8,51.2,,,espn:401879212
+espn,2026-27,Premier League,1,league,ENG1,2026-12-06,14:00,Newcastle United,Sunderland,FULL_TIME,0.0,1.0,A,,,,20.0,5.0,4.0,3.0,16.0,0.0,13.0,16.0,1.0,3.0,1.0,0.0,69.0,31.0,,,espn:401878748
+espn,2026-27,Premier League,1,league,ENG1,2026-12-06,16:30,Tottenham Hotspur,Arsenal,FULL_TIME,1.0,1.0,D,,,,13.0,10.0,4.0,4.0,3.0,3.0,16.0,12.0,2.0,1.0,0.0,0.0,38.9,61.1,,,espn:401879209
 espn,2026-27,Premier League,1,league,ENG1,2026-12-12,15:00,Fulham,Brentford,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879206
 espn,2026-27,Premier League,1,league,ENG1,2026-12-12,15:00,Ipswich Town,Newcastle United,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401878744
 espn,2026-27,Premier League,1,league,ENG1,2026-12-12,15:00,Liverpool,Leeds United,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401878743
@@ -478,15 +478,15 @@ espn,2026-27,Bundesliga,1,league,GER1,2026-11-28,17:30,VfB Stuttgart,Eintracht F
 espn,2026-27,Bundesliga,1,league,GER1,2026-11-29,14:30,SC Freiburg,RB Leipzig,FULL_TIME,2.0,2.0,D,,,,13.0,16.0,3.0,6.0,4.0,4.0,10.0,15.0,0.0,3.0,0.0,0.0,46.9,53.1,,,espn:401884724
 espn,2026-27,Bundesliga,1,league,GER1,2026-11-29,16:30,TSG Hoffenheim,FC Augsburg,FULL_TIME,0.0,4.0,A,,,,13.0,19.0,4.0,8.0,8.0,7.0,10.0,12.0,0.0,2.0,1.0,0.0,47.2,52.8,,,espn:401884725
 espn,2026-27,Bundesliga,1,league,GER1,2026-11-29,18:30,Borussia Dortmund,Bayer Leverkusen,FULL_TIME,1.0,2.0,A,,,,13.0,25.0,4.0,7.0,2.0,5.0,11.0,7.0,2.0,1.0,0.0,0.0,48.6,51.4,,,espn:401884727
-espn,2026-27,Bundesliga,1,league,GER1,2026-12-04,19:30,Bayern Munich,SC Paderborn 07,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401884718
-espn,2026-27,Bundesliga,1,league,GER1,2026-12-05,14:30,1. FC Union Berlin,Hamburg SV,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401884712
-espn,2026-27,Bundesliga,1,league,GER1,2026-12-05,14:30,Bayer Leverkusen,Borussia Mönchengladbach,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401884716
-espn,2026-27,Bundesliga,1,league,GER1,2026-12-05,14:30,FC Augsburg,FC Cologne,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401884713
-espn,2026-27,Bundesliga,1,league,GER1,2026-12-05,14:30,RB Leipzig,Mainz,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401884717
-espn,2026-27,Bundesliga,1,league,GER1,2026-12-05,14:30,SC Freiburg,TSG Hoffenheim,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401884715
-espn,2026-27,Bundesliga,1,league,GER1,2026-12-05,17:30,Eintracht Frankfurt,Werder Bremen,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401884714
-espn,2026-27,Bundesliga,1,league,GER1,2026-12-06,14:30,Schalke 04,Borussia Dortmund,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401884711
-espn,2026-27,Bundesliga,1,league,GER1,2026-12-06,16:30,SV Elversberg,VfB Stuttgart,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401884710
+espn,2026-27,Bundesliga,1,league,GER1,2026-12-04,19:30,Bayern Munich,SC Paderborn 07,FULL_TIME,1.0,0.0,H,,,,23.0,18.0,8.0,6.0,7.0,4.0,6.0,7.0,2.0,1.0,0.0,0.0,59.1,40.9,,,espn:401884718
+espn,2026-27,Bundesliga,1,league,GER1,2026-12-05,14:30,1. FC Union Berlin,Hamburg SV,FULL_TIME,1.0,2.0,A,,,,22.0,14.0,4.0,6.0,3.0,4.0,9.0,12.0,2.0,1.0,0.0,0.0,49.1,50.9,,,espn:401884712
+espn,2026-27,Bundesliga,1,league,GER1,2026-12-05,14:30,Bayer Leverkusen,Borussia Mönchengladbach,FULL_TIME,3.0,1.0,H,,,,27.0,11.0,10.0,5.0,14.0,2.0,10.0,10.0,1.0,1.0,0.0,0.0,71.5,28.5,,,espn:401884716
+espn,2026-27,Bundesliga,1,league,GER1,2026-12-05,14:30,FC Augsburg,FC Cologne,FULL_TIME,2.0,0.0,H,,,,17.0,7.0,7.0,3.0,7.0,2.0,7.0,9.0,2.0,2.0,0.0,0.0,45.3,54.7,,,espn:401884713
+espn,2026-27,Bundesliga,1,league,GER1,2026-12-05,14:30,RB Leipzig,Mainz,FULL_TIME,1.0,3.0,A,,,,18.0,17.0,6.0,7.0,7.0,6.0,8.0,17.0,0.0,2.0,0.0,0.0,62.3,37.7,,,espn:401884717
+espn,2026-27,Bundesliga,1,league,GER1,2026-12-05,14:30,SC Freiburg,TSG Hoffenheim,FULL_TIME,1.0,1.0,D,,,,14.0,12.0,7.0,2.0,3.0,5.0,9.0,12.0,3.0,1.0,0.0,0.0,53.2,46.8,,,espn:401884715
+espn,2026-27,Bundesliga,1,league,GER1,2026-12-05,17:30,Eintracht Frankfurt,Werder Bremen,FULL_TIME,2.0,1.0,H,,,,27.0,12.0,4.0,4.0,14.0,1.0,11.0,10.0,1.0,3.0,0.0,0.0,64.5,35.5,,,espn:401884714
+espn,2026-27,Bundesliga,1,league,GER1,2026-12-06,14:30,Schalke 04,Borussia Dortmund,FULL_TIME,0.0,1.0,A,,,,15.0,15.0,3.0,2.0,2.0,4.0,7.0,10.0,3.0,1.0,0.0,0.0,37.6,62.4,,,espn:401884711
+espn,2026-27,Bundesliga,1,league,GER1,2026-12-06,16:30,SV Elversberg,VfB Stuttgart,FULL_TIME,5.0,2.0,H,,,,24.0,21.0,10.0,4.0,6.0,7.0,12.0,10.0,3.0,2.0,0.0,0.0,35.0,65.0,,,espn:401884710
 espn,2026-27,Bundesliga,1,league,GER1,2026-12-11,19:30,Hamburg SV,Schalke 04,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401884704
 espn,2026-27,Bundesliga,1,league,GER1,2026-12-12,14:30,Borussia Dortmund,FC Augsburg,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401884709
 espn,2026-27,Bundesliga,1,league,GER1,2026-12-12,14:30,FC Cologne,RB Leipzig,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401884703
@@ -826,16 +826,16 @@ espn,2026-27,La Liga,1,league,ESP1,2026-11-29,20:00,Real Sociedad,Sevilla,FULL_T
 espn,2026-27,La Liga,1,league,ESP1,2026-11-30,20:00,Espanyol,Getafe,FULL_TIME,0.0,0.0,D,,,,12.0,11.0,3.0,3.0,4.0,3.0,12.0,20.0,2.0,3.0,0.0,0.0,70.1,29.9,,,espn:401882792
 espn,2026-27,La Liga,1,league,ESP1,2026-12-02,18:00,Real Sociedad,Real Madrid,FULL_TIME,0.0,4.0,A,,,,8.0,16.0,3.0,9.0,4.0,12.0,10.0,9.0,3.0,1.0,0.0,0.0,43.7,56.3,,,espn:401882698
 espn,2026-27,La Liga,1,league,ESP1,2026-12-02,20:30,Barcelona,Atlético Madrid,FULL_TIME,2.0,1.0,H,,,,13.0,10.0,7.0,5.0,5.0,7.0,10.0,11.0,3.0,1.0,0.0,0.0,56.9,43.1,,,espn:401882700
-espn,2026-27,La Liga,1,league,ESP1,2026-12-04,20:00,Alavés,Espanyol,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882786
-espn,2026-27,La Liga,1,league,ESP1,2026-12-05,13:00,Racing Santander,Deportivo,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882780
-espn,2026-27,La Liga,1,league,ESP1,2026-12-05,15:15,Rayo Vallecano,Levante,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882779
-espn,2026-27,La Liga,1,league,ESP1,2026-12-05,17:30,Villarreal,Real Sociedad,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882777
-espn,2026-27,La Liga,1,league,ESP1,2026-12-05,20:00,Barcelona,Celta Vigo,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882783
-espn,2026-27,La Liga,1,league,ESP1,2026-12-06,13:00,Osasuna,Elche,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882781
-espn,2026-27,La Liga,1,league,ESP1,2026-12-06,15:15,Athletic Club,Real Madrid,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882785
-espn,2026-27,La Liga,1,league,ESP1,2026-12-06,17:30,Getafe,Valencia,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882782
-espn,2026-27,La Liga,1,league,ESP1,2026-12-06,20:00,Atlético Madrid,Real Betis,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882784
-espn,2026-27,La Liga,1,league,ESP1,2026-12-07,20:00,Sevilla,Málaga,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882778
+espn,2026-27,La Liga,1,league,ESP1,2026-12-04,20:00,Alavés,Espanyol,FULL_TIME,2.0,2.0,D,,,,19.0,15.0,5.0,4.0,9.0,7.0,15.0,12.0,4.0,2.0,0.0,1.0,44.0,56.0,,,espn:401882786
+espn,2026-27,La Liga,1,league,ESP1,2026-12-05,13:00,Racing Santander,Deportivo,FULL_TIME,1.0,2.0,A,,,,21.0,13.0,6.0,5.0,7.0,11.0,10.0,10.0,0.0,2.0,0.0,0.0,55.6,44.4,,,espn:401882780
+espn,2026-27,La Liga,1,league,ESP1,2026-12-05,15:15,Rayo Vallecano,Levante,FULL_TIME,2.0,1.0,H,,,,24.0,14.0,7.0,4.0,10.0,6.0,13.0,13.0,2.0,0.0,0.0,0.0,44.8,55.2,,,espn:401882779
+espn,2026-27,La Liga,1,league,ESP1,2026-12-05,17:30,Villarreal,Real Sociedad,FULL_TIME,3.0,1.0,H,,,,19.0,12.0,7.0,2.0,8.0,6.0,6.0,9.0,1.0,1.0,0.0,0.0,51.1,48.9,,,espn:401882777
+espn,2026-27,La Liga,1,league,ESP1,2026-12-05,20:00,Barcelona,Celta Vigo,FULL_TIME,4.0,1.0,H,,,,21.0,8.0,6.0,5.0,2.0,3.0,14.0,14.0,1.0,5.0,0.0,0.0,63.9,36.1,,,espn:401882783
+espn,2026-27,La Liga,1,league,ESP1,2026-12-06,13:00,Osasuna,Elche,FULL_TIME,2.0,0.0,H,,,,11.0,15.0,4.0,4.0,1.0,11.0,15.0,12.0,1.0,1.0,0.0,0.0,28.6,71.4,,,espn:401882781
+espn,2026-27,La Liga,1,league,ESP1,2026-12-06,15:15,Athletic Club,Real Madrid,FULL_TIME,1.0,1.0,D,,,,18.0,9.0,5.0,3.0,8.0,4.0,27.0,8.0,6.0,2.0,0.0,1.0,59.3,40.7,,,espn:401882785
+espn,2026-27,La Liga,1,league,ESP1,2026-12-06,17:30,Getafe,Valencia,FULL_TIME,0.0,3.0,A,,,,19.0,5.0,4.0,3.0,6.0,1.0,14.0,15.0,2.0,1.0,1.0,0.0,59.5,40.5,,,espn:401882782
+espn,2026-27,La Liga,1,league,ESP1,2026-12-06,20:00,Atlético Madrid,Real Betis,FULL_TIME,5.0,6.0,A,,,,15.0,13.0,7.0,9.0,8.0,3.0,12.0,6.0,0.0,2.0,0.0,0.0,60.6,39.4,,,espn:401882784
+espn,2026-27,La Liga,1,league,ESP1,2026-12-07,20:00,Sevilla,Málaga,FIRST_HALF,,,,,,,,,,,,,,,,,,,,,,,espn:401882778
 espn,2026-27,La Liga,1,league,ESP1,2026-12-09,19:00,Rayo Vallecano,Athletic Club,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882849
 espn,2026-27,La Liga,1,league,ESP1,2026-12-11,20:00,Elche,Sevilla,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882773
 espn,2026-27,La Liga,1,league,ESP1,2026-12-12,13:00,Levante,Alavés,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882771
@@ -854,19 +854,19 @@ espn,2026-27,La Liga,1,league,ESP1,2026-12-19,20:00,Barcelona,Real Sociedad,SCHE
 espn,2026-27,La Liga,1,league,ESP1,2026-12-20,13:00,Rayo Vallecano,Málaga,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882759
 espn,2026-27,La Liga,1,league,ESP1,2026-12-20,15:15,Celta Vigo,Atlético Madrid,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882764
 espn,2026-27,La Liga,1,league,ESP1,2026-12-20,17:30,Alavés,Elche,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882766
+espn,2026-27,La Liga,1,league,ESP1,2026-12-20,17:30,Getafe,Levante,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882761
 espn,2026-27,La Liga,1,league,ESP1,2026-12-20,20:00,Deportivo,Real Madrid,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882763
-espn,2026-27,La Liga,1,league,ESP1,2026-12-20,20:00,Getafe,Levante,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882761
 espn,2026-27,La Liga,1,league,ESP1,2026-12-21,20:00,Athletic Club,Real Betis,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882765
+espn,2026-27,La Liga,1,league,ESP1,2027-01-02,13:00,Rayo Vallecano,Atlético Madrid,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882750
+espn,2026-27,La Liga,1,league,ESP1,2027-01-02,15:15,Levante,Valencia,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882753
+espn,2026-27,La Liga,1,league,ESP1,2027-01-02,17:30,Real Sociedad,Osasuna,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882748
+espn,2026-27,La Liga,1,league,ESP1,2027-01-02,20:00,Espanyol,Barcelona,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882754
+espn,2026-27,La Liga,1,league,ESP1,2027-01-03,13:00,Villarreal,Sevilla,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882747
+espn,2026-27,La Liga,1,league,ESP1,2027-01-03,15:15,Real Madrid,Getafe,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882749
+espn,2026-27,La Liga,1,league,ESP1,2027-01-03,17:30,Málaga,Elche,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882752
+espn,2026-27,La Liga,1,league,ESP1,2027-01-03,17:30,Racing Santander,Athletic Club,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882751
 espn,2026-27,La Liga,1,league,ESP1,2027-01-03,20:00,Celta Vigo,Deportivo,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882755
-espn,2026-27,La Liga,1,league,ESP1,2027-01-03,20:00,Espanyol,Barcelona,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882754
-espn,2026-27,La Liga,1,league,ESP1,2027-01-03,20:00,Levante,Valencia,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882753
-espn,2026-27,La Liga,1,league,ESP1,2027-01-03,20:00,Málaga,Elche,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882752
-espn,2026-27,La Liga,1,league,ESP1,2027-01-03,20:00,Racing Santander,Athletic Club,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882751
-espn,2026-27,La Liga,1,league,ESP1,2027-01-03,20:00,Rayo Vallecano,Atlético Madrid,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882750
-espn,2026-27,La Liga,1,league,ESP1,2027-01-03,20:00,Real Betis,Alavés,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882756
-espn,2026-27,La Liga,1,league,ESP1,2027-01-03,20:00,Real Madrid,Getafe,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882749
-espn,2026-27,La Liga,1,league,ESP1,2027-01-03,20:00,Real Sociedad,Osasuna,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882748
-espn,2026-27,La Liga,1,league,ESP1,2027-01-03,20:00,Villarreal,Sevilla,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882747
+espn,2026-27,La Liga,1,league,ESP1,2027-01-04,20:00,Real Betis,Alavés,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882756
 espn,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,Alavés,Real Sociedad,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882746
 espn,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,Athletic Club,Villarreal,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882745
 espn,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,Atlético Madrid,Racing Santander,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882744
@@ -1195,16 +1195,16 @@ espn,2026-27,Serie A,1,league,ITA1,2026-11-29,17:00,AS Roma,Monza,FULL_TIME,4.0,
 espn,2026-27,Serie A,1,league,ITA1,2026-11-29,19:45,Como,Juventus,FULL_TIME,3.0,0.0,H,,,,18.0,6.0,8.0,1.0,11.0,3.0,8.0,6.0,2.0,0.0,0.0,1.0,74.8,25.2,,,espn:401874994
 espn,2026-27,Serie A,1,league,ITA1,2026-11-30,17:30,Lecce,Atalanta,FULL_TIME,1.0,2.0,A,,,,20.0,8.0,8.0,4.0,10.0,2.0,13.0,10.0,3.0,1.0,0.0,0.0,41.3,58.7,,,espn:401875095
 espn,2026-27,Serie A,1,league,ITA1,2026-11-30,19:45,Cagliari,AC Milan,FULL_TIME,0.0,1.0,A,,,,13.0,14.0,3.0,4.0,2.0,7.0,9.0,11.0,2.0,1.0,0.0,0.0,52.3,47.7,,,espn:401875019
-espn,2026-27,Serie A,1,league,ITA1,2026-12-04,19:45,Bologna,AS Roma,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401874984
-espn,2026-27,Serie A,1,league,ITA1,2026-12-05,14:00,Monza,Como,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401874975
-espn,2026-27,Serie A,1,league,ITA1,2026-12-05,17:00,Frosinone,Internazionale,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401875023
-espn,2026-27,Serie A,1,league,ITA1,2026-12-05,19:45,Napoli,Lecce,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401874788
-espn,2026-27,Serie A,1,league,ITA1,2026-12-06,11:30,Genoa,Torino,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401875017
-espn,2026-27,Serie A,1,league,ITA1,2026-12-06,14:00,Lazio,Atalanta,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401875029
-espn,2026-27,Serie A,1,league,ITA1,2026-12-06,17:00,Juventus,Udinese,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401875006
-espn,2026-27,Serie A,1,league,ITA1,2026-12-06,19:45,AC Milan,Parma,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401874995
-espn,2026-27,Serie A,1,league,ITA1,2026-12-07,17:30,Venezia,Sassuolo,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401875011
-espn,2026-27,Serie A,1,league,ITA1,2026-12-07,19:45,Fiorentina,Cagliari,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401875107
+espn,2026-27,Serie A,1,league,ITA1,2026-12-04,19:45,Bologna,AS Roma,FULL_TIME,1.0,0.0,H,,,,13.0,21.0,7.0,4.0,3.0,10.0,14.0,19.0,1.0,5.0,0.0,0.0,34.6,65.4,,,espn:401874984
+espn,2026-27,Serie A,1,league,ITA1,2026-12-05,14:00,Monza,Como,FULL_TIME,2.0,0.0,H,,,,11.0,14.0,4.0,3.0,1.0,5.0,13.0,9.0,1.0,0.0,0.0,0.0,32.7,67.3,,,espn:401874975
+espn,2026-27,Serie A,1,league,ITA1,2026-12-05,17:00,Frosinone,Internazionale,FULL_TIME,4.0,4.0,D,,,,19.0,30.0,9.0,11.0,5.0,7.0,20.0,11.0,2.0,1.0,0.0,0.0,30.4,69.6,,,espn:401875023
+espn,2026-27,Serie A,1,league,ITA1,2026-12-05,19:45,Napoli,Lecce,FULL_TIME,0.0,1.0,A,,,,24.0,5.0,4.0,3.0,12.0,3.0,10.0,8.0,0.0,1.0,0.0,0.0,68.6,31.4,,,espn:401874788
+espn,2026-27,Serie A,1,league,ITA1,2026-12-06,11:30,Genoa,Torino,FULL_TIME,2.0,2.0,D,,,,12.0,15.0,3.0,4.0,5.0,2.0,13.0,12.0,1.0,3.0,0.0,0.0,53.2,46.8,,,espn:401875017
+espn,2026-27,Serie A,1,league,ITA1,2026-12-06,14:00,Lazio,Atalanta,FULL_TIME,2.0,2.0,D,,,,15.0,14.0,5.0,8.0,8.0,3.0,9.0,13.0,1.0,4.0,1.0,0.0,57.0,43.0,,,espn:401875029
+espn,2026-27,Serie A,1,league,ITA1,2026-12-06,17:00,Juventus,Udinese,FULL_TIME,4.0,0.0,H,,,,16.0,4.0,6.0,0.0,10.0,0.0,11.0,5.0,0.0,2.0,0.0,0.0,51.3,48.7,,,espn:401875006
+espn,2026-27,Serie A,1,league,ITA1,2026-12-06,19:45,AC Milan,Parma,FULL_TIME,1.0,0.0,H,,,,19.0,4.0,4.0,0.0,11.0,0.0,9.0,11.0,0.0,2.0,0.0,1.0,64.7,35.3,,,espn:401874995
+espn,2026-27,Serie A,1,league,ITA1,2026-12-07,17:30,Venezia,Sassuolo,FULL_TIME,2.0,1.0,H,,,,30.0,10.0,8.0,3.0,8.0,3.0,15.0,10.0,5.0,2.0,0.0,1.0,65.5,34.5,,,espn:401875011
+espn,2026-27,Serie A,1,league,ITA1,2026-12-07,19:45,Fiorentina,Cagliari,FIRST_HALF,,,,,,,,,,,,,,,,,,,,,,,espn:401875107
 espn,2026-27,Serie A,1,league,ITA1,2026-12-11,19:45,Udinese,Frosinone,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401874775
 espn,2026-27,Serie A,1,league,ITA1,2026-12-12,14:00,Cagliari,Venezia,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401874820
 espn,2026-27,Serie A,1,league,ITA1,2026-12-12,17:00,Lecce,Sassuolo,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401874982
@@ -1553,15 +1553,15 @@ espn,2026-27,Ligue 1,1,league,FRA1,2026-11-28,19:45,Paris Saint-Germain,Lorient,
 espn,2026-27,Ligue 1,1,league,FRA1,2026-11-29,14:00,AJ Auxerre,Marseille,FULL_TIME,0.0,2.0,A,,,,17.0,13.0,4.0,5.0,7.0,7.0,13.0,10.0,3.0,0.0,1.0,0.0,30.4,69.6,,,espn:401876393
 espn,2026-27,Ligue 1,1,league,FRA1,2026-11-29,16:15,Toulouse,Stade Rennais,FULL_TIME,3.0,2.0,H,,,,9.0,22.0,4.0,7.0,2.0,10.0,12.0,11.0,1.0,3.0,0.0,0.0,38.4,61.6,,,espn:401876386
 espn,2026-27,Ligue 1,1,league,FRA1,2026-11-29,19:45,Lyon,AS Monaco,FULL_TIME,1.0,3.0,A,,,,13.0,15.0,2.0,6.0,1.0,3.0,19.0,9.0,2.0,2.0,0.0,0.0,60.3,39.7,,,espn:401876389
-espn,2026-27,Ligue 1,1,league,FRA1,2026-12-04,19:45,Toulouse,Paris Saint-Germain,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876378
-espn,2026-27,Ligue 1,1,league,FRA1,2026-12-05,16:15,Lille,AJ Auxerre,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876384
-espn,2026-27,Ligue 1,1,league,FRA1,2026-12-05,19:45,AS Monaco,Angers,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876382
-espn,2026-27,Ligue 1,1,league,FRA1,2026-12-05,19:45,Lens,Le Havre AC,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876385
-espn,2026-27,Ligue 1,1,league,FRA1,2026-12-05,19:45,Paris FC,Le Mans,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876381
-espn,2026-27,Ligue 1,1,league,FRA1,2026-12-05,19:45,Strasbourg,Lorient,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876379
-espn,2026-27,Ligue 1,1,league,FRA1,2026-12-06,14:00,Troyes,Lyon,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876377
-espn,2026-27,Ligue 1,1,league,FRA1,2026-12-06,16:15,Stade Rennais,Brest,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876380
-espn,2026-27,Ligue 1,1,league,FRA1,2026-12-06,19:45,Marseille,Nice,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876383
+espn,2026-27,Ligue 1,1,league,FRA1,2026-12-04,19:45,Toulouse,Paris Saint-Germain,FULL_TIME,0.0,2.0,A,,,,8.0,18.0,2.0,5.0,5.0,8.0,12.0,8.0,2.0,1.0,0.0,1.0,42.6,57.4,,,espn:401876378
+espn,2026-27,Ligue 1,1,league,FRA1,2026-12-05,16:15,Lille,AJ Auxerre,FULL_TIME,1.0,1.0,D,,,,32.0,8.0,5.0,3.0,9.0,3.0,12.0,23.0,2.0,5.0,0.0,0.0,70.2,29.8,,,espn:401876384
+espn,2026-27,Ligue 1,1,league,FRA1,2026-12-05,19:45,AS Monaco,Angers,FULL_TIME,2.0,1.0,H,,,,11.0,9.0,4.0,3.0,9.0,1.0,15.0,9.0,1.0,2.0,0.0,0.0,64.9,35.1,,,espn:401876382
+espn,2026-27,Ligue 1,1,league,FRA1,2026-12-05,19:45,Lens,Le Havre AC,FULL_TIME,0.0,1.0,A,,,,25.0,9.0,5.0,3.0,9.0,4.0,10.0,20.0,3.0,1.0,0.0,0.0,63.3,36.7,,,espn:401876385
+espn,2026-27,Ligue 1,1,league,FRA1,2026-12-05,19:45,Paris FC,Le Mans,FULL_TIME,0.0,0.0,D,,,,17.0,2.0,8.0,0.0,5.0,1.0,12.0,11.0,5.0,2.0,0.0,0.0,71.7,28.3,,,espn:401876381
+espn,2026-27,Ligue 1,1,league,FRA1,2026-12-05,19:45,Strasbourg,Lorient,FULL_TIME,0.0,2.0,A,,,,20.0,10.0,5.0,5.0,10.0,3.0,9.0,11.0,0.0,1.0,0.0,0.0,66.4,33.6,,,espn:401876379
+espn,2026-27,Ligue 1,1,league,FRA1,2026-12-06,14:00,Troyes,Lyon,FULL_TIME,1.0,2.0,A,,,,16.0,9.0,5.0,4.0,7.0,1.0,12.0,15.0,1.0,2.0,0.0,0.0,38.3,61.7,,,espn:401876377
+espn,2026-27,Ligue 1,1,league,FRA1,2026-12-06,16:15,Stade Rennais,Brest,FULL_TIME,4.0,3.0,H,,,,18.0,11.0,8.0,3.0,4.0,3.0,13.0,9.0,2.0,1.0,0.0,0.0,65.7,34.3,,,espn:401876380
+espn,2026-27,Ligue 1,1,league,FRA1,2026-12-06,19:45,Marseille,Nice,FULL_TIME,1.0,0.0,H,,,,19.0,12.0,5.0,4.0,4.0,7.0,9.0,9.0,2.0,3.0,0.0,0.0,55.9,44.1,,,espn:401876383
 espn,2026-27,Ligue 1,1,league,FRA1,2026-12-11,19:45,AJ Auxerre,Toulouse,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876375
 espn,2026-27,Ligue 1,1,league,FRA1,2026-12-12,16:15,Paris Saint-Germain,Paris FC,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876370
 espn,2026-27,Ligue 1,1,league,FRA1,2026-12-12,19:45,Angers,Strasbourg,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876376
@@ -2187,26 +2187,58 @@ espn,2026-27,FA Cup,1,domestic_cup,FA,2026-11-08,14:15,Cray Wanderers,Stockport 
 espn,2026-27,FA Cup,1,domestic_cup,FA,2026-11-08,15:00,Wimborne Town,Crawley Town,FULL_TIME,2.0,0.0,H,,,,8.0,12.0,5.0,2.0,4.0,4.0,9.0,12.0,5.0,2.0,0.0,0.0,37.8,62.2,,,espn:401931093
 espn,2026-27,FA Cup,1,domestic_cup,FA,2026-11-08,17:15,Oldham Athletic,Sheffield Wednesday,FINAL_AET,2.0,1.0,H,,,,13.0,14.0,5.0,6.0,2.0,8.0,20.0,15.0,2.0,4.0,0.0,0.0,29.3,70.7,,,espn:401931108
 espn,2026-27,FA Cup,1,domestic_cup,FA,2026-11-09,19:30,Plymouth Parkway,Berkhamsted,FINAL_AET,2.0,1.0,H,,,,18.0,14.0,2.0,1.0,4.0,5.0,15.0,15.0,2.0,1.0,0.0,0.0,57.7,42.3,,,espn:401931098
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-04,19:30,Wimborne Town,Bradford City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933793
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-04,19:45,Wycombe Wanderers,Milton Keynes Dons,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933818
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Chesterfield,Cheltenham Town,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933817
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Colchester United,Mansfield Town,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933790
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Exeter City,Stevenage,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933816
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Grimsby Town,Oldham Athletic,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933797
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Port Vale,Leyton Orient,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933788
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Reading,Stockport County,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933819
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Rochdale,Newport County,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933798
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Rotherham United,Bristol Rovers,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933802
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Shrewsbury Town,Burton Albion,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933796
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Wigan Athletic,Barnsley,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933800
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,York City,Carlisle United,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933799
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,17:15,Dover Athletic,Leicester City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933789
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,20:00,Barrow,Kidderminster Harriers,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933791
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-06,12:15,Salisbury FC,Blackpool,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933795
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-06,14:30,AFC Fylde,Luton Town,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933792
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-06,15:15,Crewe Alexandra,Plymouth Argyle,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933794
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-06,17:30,Plymouth Parkway,Barnet,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933815
-espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-07,19:30,Guiseley,Notts County,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401933801
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-04,19:30,Wimborne Town,Bradford City,FULL_TIME,0.0,2.0,A,,,,3.0,21.0,1.0,6.0,3.0,10.0,10.0,11.0,1.0,2.0,0.0,0.0,34.7,65.3,,,espn:401933793
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-04,19:45,Wycombe Wanderers,Milton Keynes Dons,FULL_TIME,0.0,2.0,A,,,,15.0,12.0,0.0,0.0,9.0,2.0,7.0,8.0,0.0,2.0,0.0,0.0,54.0,46.0,,,espn:401933818
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Chesterfield,Cheltenham Town,FULL_TIME,3.0,1.0,H,,,,14.0,7.0,0.0,0.0,7.0,2.0,8.0,13.0,1.0,0.0,0.0,0.0,0.0,0.0,,,espn:401933817
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Colchester United,Mansfield Town,FULL_TIME,0.0,1.0,A,,,,14.0,21.0,0.0,0.0,5.0,10.0,7.0,11.0,1.0,4.0,0.0,0.0,0.0,0.0,,,espn:401933790
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Exeter City,Stevenage,FULL_TIME,3.0,1.0,H,,,,17.0,12.0,0.0,0.0,7.0,4.0,9.0,12.0,1.0,4.0,0.0,0.0,0.0,0.0,,,espn:401933816
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Grimsby Town,Oldham Athletic,FULL_TIME,3.0,2.0,H,,,,6.0,9.0,0.0,0.0,12.0,5.0,6.0,10.0,2.0,2.0,0.0,0.0,0.0,0.0,,,espn:401933797
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Port Vale,Leyton Orient,FINAL_PEN,2.0,2.0,D,,,,21.0,16.0,0.0,0.0,10.0,9.0,16.0,21.0,4.0,4.0,0.0,0.0,47.0,53.0,,,espn:401933788
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Reading,Stockport County,FULL_TIME,2.0,1.0,H,,,,12.0,7.0,0.0,0.0,5.0,6.0,11.0,14.0,2.0,1.0,0.0,0.0,52.0,48.0,,,espn:401933819
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Rochdale,Newport County,FINAL_AET,2.0,3.0,A,,,,12.0,17.0,0.0,0.0,2.0,12.0,11.0,12.0,1.0,3.0,0.0,0.0,63.0,37.0,,,espn:401933798
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Rotherham United,Bristol Rovers,FULL_TIME,3.0,0.0,H,,,,10.0,10.0,0.0,0.0,3.0,3.0,8.0,11.0,0.0,1.0,0.0,0.0,43.0,57.0,,,espn:401933802
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Shrewsbury Town,Burton Albion,FULL_TIME,3.0,2.0,H,,,,13.0,8.0,0.0,0.0,5.0,3.0,11.0,16.0,0.0,4.0,0.0,0.0,47.0,53.0,,,espn:401933796
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,Wigan Athletic,Barnsley,FULL_TIME,2.0,1.0,H,,,,8.0,17.0,0.0,0.0,2.0,10.0,8.0,13.0,1.0,1.0,0.0,0.0,44.0,56.0,,,espn:401933800
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,15:00,York City,Carlisle United,FULL_TIME,6.0,2.0,H,,,,20.0,10.0,0.0,0.0,5.0,3.0,5.0,7.0,1.0,0.0,0.0,0.0,62.0,38.0,,,espn:401933799
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,17:15,Dover Athletic,Leicester City,FULL_TIME,0.0,5.0,A,,,,7.0,16.0,4.0,5.0,2.0,6.0,10.0,13.0,2.0,2.0,0.0,0.0,26.6,73.4,,,espn:401933789
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-05,20:00,Barrow,Kidderminster Harriers,FINAL_PEN,3.0,3.0,D,,,,34.0,12.0,10.0,6.0,15.0,5.0,16.0,14.0,2.0,4.0,0.0,0.0,52.9,47.1,,,espn:401933791
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-06,12:15,Salisbury FC,Blackpool,FULL_TIME,0.0,3.0,A,,,,17.0,13.0,5.0,6.0,11.0,2.0,10.0,19.0,0.0,1.0,0.0,0.0,37.3,62.7,,,espn:401933795
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-06,14:30,AFC Fylde,Luton Town,FULL_TIME,2.0,4.0,A,,,,14.0,16.0,4.0,7.0,5.0,5.0,7.0,9.0,1.0,2.0,0.0,0.0,55.9,44.1,,,espn:401933792
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-06,15:15,Crewe Alexandra,Plymouth Argyle,FINAL_AET,3.0,2.0,H,,,,11.0,35.0,5.0,7.0,5.0,17.0,19.0,20.0,5.0,3.0,0.0,2.0,43.4,56.6,,,espn:401933794
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-06,17:30,Plymouth Parkway,Barnet,FINAL_AET,0.0,1.0,A,,,,6.0,30.0,0.0,6.0,2.0,20.0,24.0,10.0,4.0,0.0,0.0,0.0,25.4,74.6,,,espn:401933815
+espn,2026-27,FA Cup,1,domestic_cup,FA,2026-12-07,19:30,Guiseley,Notts County,SECOND_HALF,,,,,,,,,,,,,,,,,,,,,,,espn:401933801
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Aston Villa,Bristol City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938976
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Barnet,York City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939116
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Blackburn Rovers,Newcastle United,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939118
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Blackpool,Queens Park Rangers,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939114
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Bolton Wanderers,Burnley,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938988
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Bradford City,Arsenal,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939126
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Brentford,Hull City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938984
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Charlton Athletic,Rotherham United,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939124
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Chelsea,Manchester United,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938986
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Coventry City,Barrow,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938983
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Crewe Alexandra,TBD Away,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939123
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Exeter City,Manchester City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938981
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Fulham,Brighton & Hove Albion,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938987
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Grimsby Town,Reading,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938978
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Ipswich Town,AFC Bournemouth,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939113
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Leeds United,Crystal Palace,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939111
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Leicester City,Wigan Athletic,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939119
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Leyton Orient,Chesterfield,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938985
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Luton Town,Portsmouth,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939122
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Mansfield Town,Tottenham Hotspur,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938982
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Milton Keynes Dons,Cardiff City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939125
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Newport County,Swansea City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938979
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Norwich City,Derby County,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939117
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Nottingham Forest,Liverpool,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939112
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Preston North End,West Ham United,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939109
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Sheffield United,Lincoln City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938977
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Shrewsbury Town,Birmingham City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939120
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Southampton,Millwall,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939121
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Sunderland,Middlesbrough,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939115
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,West Bromwich Albion,Stoke City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939127
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Wolverhampton Wanderers,Everton,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401939110
+espn,2026-27,FA Cup,1,domestic_cup,FA,2027-01-09,15:00,Wrexham,Watford,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938980
 espn,2026-27,EFL Cup,1,league_cup,EFL,2026-08-01,14:00,Tranmere Rovers,Rochdale,FINAL_PEN,2.0,2.0,D,,,,15.0,10.0,6.0,2.0,4.0,3.0,18.0,11.0,3.0,0.0,0.0,0.0,28.4,71.6,,,espn:401877066
 espn,2026-27,EFL Cup,1,league_cup,EFL,2026-08-03,18:30,York City,Crawley Town,FULL_TIME,0.0,2.0,A,,,,11.0,8.0,2.0,5.0,6.0,3.0,10.0,10.0,4.0,3.0,0.0,0.0,61.2,38.8,,,espn:401877065
 espn,2026-27,EFL Cup,1,league_cup,EFL,2026-08-06,18:45,Bristol City,Walsall,FULL_TIME,0.0,1.0,A,,,,33.0,9.0,9.0,5.0,13.0,4.0,3.0,13.0,0.0,3.0,0.0,0.0,71.9,28.1,,,espn:401880618
@@ -2455,6 +2487,22 @@ espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-03,20:00,Amorebieta,Osasuna
 espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-03,20:00,Coria,Málaga,FULL_TIME,0.0,2.0,A,,,,8.0,17.0,2.0,5.0,4.0,3.0,5.0,10.0,0.0,0.0,0.0,0.0,34.8,65.2,,,espn:401936407
 espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-03,20:00,Real Jaen CF,Valencia,FULL_TIME,0.0,2.0,A,,,,16.0,6.0,5.0,1.0,6.0,3.0,8.0,17.0,1.0,1.0,0.0,0.0,36.8,63.2,,,espn:401936410
 espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-03,20:00,Real Zaragoza,Burgos,FULL_TIME,5.0,0.0,H,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,,espn:401936419
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-15,18:00,CE Europa,Málaga,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938086
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-15,18:00,Zamora CF,Real Betis,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938071
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-15,20:00,Antequera CF,Villarreal,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938087
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-15,20:00,FC Cartagena,Sevilla,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938072
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-15,20:00,Real Zaragoza,Barcelona,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938080
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,18:00,Castellón,Albacete,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938088
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,18:00,Girona,Alavés,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938085
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,18:00,Reus FC Reddis,Real Sociedad,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938082
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,20:00,Arosa,Atlético Madrid,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938081
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,20:00,FC Andorra,Tenerife,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938073
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,20:00,Mirandés,Deportivo,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938084
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,20:00,Rayo Majadahonda,Osasuna,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938067
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,20:00,Sant Andreu,Valencia,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938069
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-17,18:00,Cádiz,Sporting Gijón,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938068
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-17,20:00,Granada,Athletic Club,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938070
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-17,20:00,Real Ávila,Real Madrid,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938083
 espn,2026-27,Coppa Italia,1,domestic_cup,CI,2026-08-08,18:00,Vicenza,Catania,FINAL_PEN,1.0,1.0,D,,,,,,,,,,,,,,,,,,,,espn:401881688
 espn,2026-27,Coppa Italia,1,domestic_cup,CI,2026-08-08,18:30,Ascoli,Potenza,FULL_TIME,3.0,1.0,H,,,,,,,,,,,,,,,,,,,,espn:401881689
 espn,2026-27,Coppa Italia,1,domestic_cup,CI,2026-08-09,17:45,Arezzo,Union Brescia,FULL_TIME,2.0,0.0,H,,,,,,,,,,,,,,,,,,,,espn:401881690
@@ -2644,6 +2692,7 @@ espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-18,19:45,Oberlauterbach,
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-18,19:45,Stade Bordelais,Lorient,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401937579
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-18,19:45,Versailles 78,Nantes,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401937593
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-18,20:00,Pontarlier,Saint-Étienne,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401937563
+espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-19,12:00,ES Thaon,US Quevilly,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401937594
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-19,12:00,Les Ulis,St-Ouen L'Aumone,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401937598
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-19,14:30,FC Chambly,Epinal,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401937595
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-19,14:30,FC Limonest,Annecy,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401937575
@@ -2663,7 +2712,6 @@ espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-20,13:45,Paris FC,Sochau
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-20,13:45,Sablé FC,Stade Rennais,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401937568
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-20,13:45,Valenciennes,Lille,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401937596
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-20,16:30,Bressuire,Anglet Genets,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401937570
-espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-20,16:30,ES Thaon,US Quevilly,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401937594
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-20,16:30,FC Fleury 91,Concarneau,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401937578
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-20,16:30,Pays de Saint-Omer,Racing Besancon,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401937583
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-20,16:30,Riviera,AS Monaco,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401937573
