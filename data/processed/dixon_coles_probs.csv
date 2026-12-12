@@ -11036,6 +11036,7 @@ season,Date,HomeTeam,AwayTeam,FTR,dc_pA,dc_pD,dc_pH
 2026-27,2026-10-10,Real Madrid,Villarreal,H,0.196,0.1928,0.6112
 2026-27,2026-10-10,Sunderland,Brighton,A,0.4801,0.2794,0.2405
 2026-27,2026-10-10,Union Berlin,Elversberg,H,0.3855,0.2007,0.4138
+2026-27,2026-10-10,Vallecano,Ath Bilbao,A,0.3189,0.264,0.4171
 2026-27,2026-10-11,1. FC Köln,Borussia Mönchengladbach,H,0.1973,0.1592,0.6435
 2026-27,2026-10-11,Betis,Osasuna,H,0.2834,0.231,0.4856
 2026-27,2026-10-11,Cagliari,Juventus,D,0.5182,0.2566,0.2252
@@ -11492,3 +11493,7 @@ season,Date,HomeTeam,AwayTeam,FTR,dc_pA,dc_pD,dc_pH
 2026-27,2026-12-07,Venezia,Sassuolo,H,0.46,0.2471,0.2929
 2026-27,2026-12-07,Venezia FC,US Sassuolo Calcio,H,0.4604,0.247,0.2926
 2026-27,2026-12-09,Rayo Vallecano de Madrid,Athletic Club,A,0.3144,0.2632,0.4224
+2026-27,2026-12-11,AJ Auxerre,Toulouse FC,D,0.4142,0.2607,0.325
+2026-27,2026-12-11,Elche CF,Sevilla FC,D,0.2948,0.2366,0.4686
+2026-27,2026-12-11,Hamburger SV,FC Schalke 04,A,0.2385,0.2932,0.4683
+2026-27,2026-12-11,Udinese Calcio,Frosinone Calcio,A,0.5526,0.208,0.2394

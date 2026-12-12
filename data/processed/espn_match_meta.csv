@@ -29,6 +29,7 @@ espn:401874771,2026-27,ITA1,2026-10-18,Udinese,Lecce,0,3,1
 espn:401874772,2026-27,ITA1,2026-10-25,Lecce,Juventus,0,2,1
 espn:401874773,2026-27,ITA1,2026-10-28,Venezia,Internazionale,0,2,1
 espn:401874774,2026-27,ITA1,2026-10-18,Fiorentina,Como,1,3,1
+espn:401874775,2026-27,ITA1,2026-12-11,Udinese,Frosinone,2,3,1
 espn:401874776,2026-27,ITA1,2026-10-11,Lecce,Bologna,1,2,1
 espn:401874779,2026-27,ITA1,2026-10-25,Udinese,AC Milan,0,2,1
 espn:401874780,2026-27,ITA1,2026-10-27,AS Roma,Cagliari,4,2,1
@@ -139,6 +140,7 @@ espn:401875067,2026-27,ITA1,2026-11-21,Napoli,Torino,1,0,1
 espn:401875081,2026-27,ITA1,2026-11-28,Frosinone,Parma,3,0,1
 espn:401875095,2026-27,ITA1,2026-11-30,Lecce,Atalanta,1,2,1
 espn:401875107,2026-27,ITA1,2026-12-07,Fiorentina,Cagliari,3,1,1
+espn:401876375,2026-27,FRA1,2026-12-11,AJ Auxerre,Toulouse,1,1,1
 espn:401876377,2026-27,FRA1,2026-12-06,Troyes,Lyon,1,2,1
 espn:401876378,2026-27,FRA1,2026-12-04,Toulouse,Paris Saint-Germain,0,2,1
 espn:401876379,2026-27,FRA1,2026-12-05,Strasbourg,Lorient,0,2,1
@@ -398,6 +400,7 @@ espn:401879321,2026-27,ENG1,2026-08-22,Brentford,Tottenham Hotspur,3,0,1
 espn:401879322,2026-27,ENG1,2026-08-22,Hull City,Manchester United,2,0,1
 espn:401882698,2026-27,ESP1,2026-12-02,Real Sociedad,Real Madrid,0,4,1
 espn:401882700,2026-27,ESP1,2026-12-02,Barcelona,Atlético Madrid,2,1,1
+espn:401882773,2026-27,ESP1,2026-12-11,Elche,Sevilla,0,0,1
 espn:401882777,2026-27,ESP1,2026-12-05,Villarreal,Real Sociedad,3,1,1
 espn:401882778,2026-27,ESP1,2026-12-07,Sevilla,Málaga,6,1,1
 espn:401882779,2026-27,ESP1,2026-12-05,Rayo Vallecano,Levante,2,1,1
@@ -548,6 +551,7 @@ espn:401882923,2026-27,ESP1,2026-08-17,Deportivo,Elche,1,1,1
 espn:401882924,2026-27,ESP1,2026-08-27,Celta Vigo,Osasuna,1,2,1
 espn:401882925,2026-27,ESP1,2026-08-19,Atlético Madrid,Málaga,2,0,1
 espn:401882926,2026-27,ESP1,2026-08-15,Alavés,Getafe,3,0,1
+espn:401884704,2026-27,GER1,2026-12-11,Hamburg SV,Schalke 04,1,3,1
 espn:401884710,2026-27,GER1,2026-12-06,SV Elversberg,VfB Stuttgart,5,2,1
 espn:401884711,2026-27,GER1,2026-12-06,Schalke 04,Borussia Dortmund,0,1,1
 espn:401884712,2026-27,GER1,2026-12-05,1. FC Union Berlin,Hamburg SV,1,2,1
