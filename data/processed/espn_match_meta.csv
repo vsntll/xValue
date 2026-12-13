@@ -18,10 +18,12 @@ espn:401874757,2026-27,ITA1,2026-09-20,Juventus,Atalanta,2,0,1
 espn:401874758,2026-27,ITA1,2026-08-28,AC Milan,Venezia,2,0,1
 espn:401874759,2026-27,ITA1,2026-09-11,Venezia,Fiorentina,2,4,1
 espn:401874760,2026-27,ITA1,2026-10-17,Venezia,Napoli,1,0,1
+espn:401874761,2026-27,ITA1,2026-12-13,Parma,Fiorentina,1,0,1
 espn:401874762,2026-27,ITA1,2026-10-19,Monza,Cagliari,4,0,1
 espn:401874763,2026-27,ITA1,2026-10-12,Torino,Udinese,2,1,1
 espn:401874764,2026-27,ITA1,2026-10-11,Cagliari,Juventus,1,1,1
 espn:401874765,2026-27,ITA1,2026-10-18,Juventus,Lazio,0,3,1
+espn:401874766,2026-27,ITA1,2026-12-13,Internazionale,Torino,3,3,1
 espn:401874767,2026-27,ITA1,2026-09-19,Bologna,Torino,1,1,1
 espn:401874768,2026-27,ITA1,2026-09-06,Frosinone,Venezia,3,2,1
 espn:401874769,2026-27,ITA1,2026-11-29,AS Roma,Monza,4,0,1
@@ -51,6 +53,8 @@ espn:401874808,2026-27,ITA1,2026-11-08,Internazionale,Como,2,0,1
 espn:401874810,2026-27,ITA1,2026-11-08,Napoli,Lazio,1,1,1
 espn:401874811,2026-27,ITA1,2026-11-07,Torino,Lecce,1,1,1
 espn:401874815,2026-27,ITA1,2026-11-06,Venezia,Udinese,2,1,1
+espn:401874820,2026-27,ITA1,2026-12-12,Cagliari,Venezia,0,0,1
+espn:401874821,2026-27,ITA1,2026-12-12,Como,Bologna,2,1,1
 espn:401874826,2026-27,ITA1,2026-11-28,Torino,Lazio,1,2,1
 espn:401874927,2026-27,ITA1,2026-08-24,Bologna,Lazio,0,1,1
 espn:401874928,2026-27,ITA1,2026-08-24,AS Roma,Fiorentina,4,0,1
@@ -106,6 +110,7 @@ espn:401874978,2026-27,ITA1,2026-10-18,AC Milan,Atalanta,3,2,1
 espn:401874979,2026-27,ITA1,2026-09-12,Atalanta,Cagliari,1,2,1
 espn:401874980,2026-27,ITA1,2026-10-27,Sassuolo,Lazio,2,6,1
 espn:401874981,2026-27,ITA1,2026-11-21,Lazio,Lecce,3,0,1
+espn:401874982,2026-27,ITA1,2026-12-12,Lecce,Sassuolo,0,1,1
 espn:401874983,2026-27,ITA1,2026-11-01,Lazio,Cagliari,2,1,1
 espn:401874984,2026-27,ITA1,2026-12-04,Bologna,AS Roma,1,0,1
 espn:401874987,2026-27,ITA1,2026-09-06,Parma,Monza,1,1,1
@@ -123,6 +128,7 @@ espn:401875003,2026-27,ITA1,2026-11-08,Fiorentina,Juventus,2,2,1
 espn:401875004,2026-27,ITA1,2026-11-27,Venezia,Bologna,0,0,1
 espn:401875005,2026-27,ITA1,2026-10-12,Atalanta,Venezia,3,1,1
 espn:401875006,2026-27,ITA1,2026-12-06,Juventus,Udinese,4,0,1
+espn:401875007,2026-27,ITA1,2026-12-13,Lazio,AS Roma,2,1,1
 espn:401875008,2026-27,ITA1,2026-11-22,Juventus,Venezia,4,0,1
 espn:401875009,2026-27,ITA1,2026-11-23,Monza,Fiorentina,3,0,1
 espn:401875011,2026-27,ITA1,2026-12-07,Venezia,Sassuolo,2,1,1
@@ -131,6 +137,7 @@ espn:401875018,2026-27,ITA1,2026-11-08,Genoa,AC Milan,1,2,1
 espn:401875019,2026-27,ITA1,2026-11-30,Cagliari,AC Milan,0,1,1
 espn:401875021,2026-27,ITA1,2026-10-10,Internazionale,Parma,3,0,1
 espn:401875023,2026-27,ITA1,2026-12-05,Frosinone,Internazionale,4,4,1
+espn:401875028,2026-27,ITA1,2026-12-13,Napoli,AC Milan,1,1,1
 espn:401875029,2026-27,ITA1,2026-12-06,Lazio,Atalanta,2,2,1
 espn:401875031,2026-27,ITA1,2026-11-29,Udinese,Fiorentina,1,0,1
 espn:401875036,2026-27,ITA1,2026-10-25,Internazionale,Fiorentina,2,1,1
@@ -140,7 +147,15 @@ espn:401875067,2026-27,ITA1,2026-11-21,Napoli,Torino,1,0,1
 espn:401875081,2026-27,ITA1,2026-11-28,Frosinone,Parma,3,0,1
 espn:401875095,2026-27,ITA1,2026-11-30,Lecce,Atalanta,1,2,1
 espn:401875107,2026-27,ITA1,2026-12-07,Fiorentina,Cagliari,3,1,1
+espn:401876368,2026-27,FRA1,2026-12-13,Lyon,Marseille,1,2,1
+espn:401876369,2026-27,FRA1,2026-12-13,Stade Rennais,AS Monaco,4,2,1
+espn:401876370,2026-27,FRA1,2026-12-12,Paris Saint-Germain,Paris FC,2,0,1
+espn:401876371,2026-27,FRA1,2026-12-12,Nice,Lens,1,2,1
+espn:401876372,2026-27,FRA1,2026-12-13,Lorient,Lille,2,0,1
+espn:401876373,2026-27,FRA1,2026-12-12,Le Havre AC,Le Mans,2,0,1
+espn:401876374,2026-27,FRA1,2026-12-12,Brest,Troyes,0,1,1
 espn:401876375,2026-27,FRA1,2026-12-11,AJ Auxerre,Toulouse,1,1,1
+espn:401876376,2026-27,FRA1,2026-12-12,Angers,Strasbourg,1,0,1
 espn:401876377,2026-27,FRA1,2026-12-06,Troyes,Lyon,1,2,1
 espn:401876378,2026-27,FRA1,2026-12-04,Toulouse,Paris Saint-Germain,0,2,1
 espn:401876379,2026-27,FRA1,2026-12-05,Strasbourg,Lorient,0,2,1
@@ -258,6 +273,12 @@ espn:401876490,2026-27,FRA1,2026-08-22,Lens,AJ Auxerre,5,2,1
 espn:401876491,2026-27,FRA1,2026-08-22,Le Mans,Brest,2,2,1
 espn:401876492,2026-27,FRA1,2026-08-23,Le Havre AC,AS Monaco,0,1,1
 espn:401876493,2026-27,FRA1,2026-08-23,Angers,Lille,0,2,1
+espn:401878741,2026-27,ENG1,2026-12-13,Sunderland,Nottingham Forest,2,2,1
+espn:401878742,2026-27,ENG1,2026-12-12,Manchester City,Chelsea,3,3,1
+espn:401878743,2026-27,ENG1,2026-12-12,Liverpool,Leeds United,0,0,1
+espn:401878744,2026-27,ENG1,2026-12-12,Ipswich Town,Newcastle United,0,3,1
+espn:401878745,2026-27,ENG1,2026-12-13,Brighton & Hove Albion,Everton,2,1,1
+espn:401878746,2026-27,ENG1,2026-12-13,Arsenal,AFC Bournemouth,4,1,1
 espn:401878747,2026-27,ENG1,2026-12-05,Nottingham Forest,Brighton & Hove Albion,0,0,1
 espn:401878748,2026-27,ENG1,2026-12-06,Newcastle United,Sunderland,0,1,1
 espn:401878749,2026-27,ENG1,2026-12-03,Tottenham Hotspur,Fulham,1,1,1
@@ -293,6 +314,9 @@ espn:401878778,2026-27,ENG1,2026-09-19,Everton,Ipswich Town,1,0,1
 espn:401878779,2026-27,ENG1,2026-09-12,Sunderland,Arsenal,0,2,1
 espn:401878780,2026-27,ENG1,2026-09-05,Nottingham Forest,Tottenham Hotspur,0,0,1
 espn:401878781,2026-27,ENG1,2026-09-05,Hull City,Aston Villa,0,0,1
+espn:401879206,2026-27,ENG1,2026-12-12,Fulham,Brentford,0,2,1
+espn:401879207,2026-27,ENG1,2026-12-13,Crystal Palace,Manchester United,2,1,1
+espn:401879208,2026-27,ENG1,2026-12-13,Coventry City,Aston Villa,0,6,1
 espn:401879209,2026-27,ENG1,2026-12-06,Tottenham Hotspur,Arsenal,1,1,1
 espn:401879210,2026-27,ENG1,2026-12-05,Manchester United,Coventry City,3,1,1
 espn:401879211,2026-27,ENG1,2026-12-05,Leeds United,Ipswich Town,2,1,1
@@ -400,7 +424,15 @@ espn:401879321,2026-27,ENG1,2026-08-22,Brentford,Tottenham Hotspur,3,0,1
 espn:401879322,2026-27,ENG1,2026-08-22,Hull City,Manchester United,2,0,1
 espn:401882698,2026-27,ESP1,2026-12-02,Real Sociedad,Real Madrid,0,4,1
 espn:401882700,2026-27,ESP1,2026-12-02,Barcelona,Atlético Madrid,2,1,1
+espn:401882767,2026-27,ESP1,2026-12-12,Villarreal,Rayo Vallecano,2,0,1
+espn:401882768,2026-27,ESP1,2026-12-13,Real Sociedad,Getafe,2,0,1
+espn:401882769,2026-27,ESP1,2026-12-13,Real Madrid,Osasuna,5,0,1
+espn:401882770,2026-27,ESP1,2026-12-12,Málaga,Barcelona,0,6,1
+espn:401882771,2026-27,ESP1,2026-12-12,Levante,Alavés,3,3,1
 espn:401882773,2026-27,ESP1,2026-12-11,Elche,Sevilla,0,0,1
+espn:401882774,2026-27,ESP1,2026-12-13,Deportivo,Athletic Club,1,1,1
+espn:401882775,2026-27,ESP1,2026-12-12,Real Betis,Racing Santander,1,1,1
+espn:401882776,2026-27,ESP1,2026-12-13,Atlético Madrid,Valencia,2,2,1
 espn:401882777,2026-27,ESP1,2026-12-05,Villarreal,Real Sociedad,3,1,1
 espn:401882778,2026-27,ESP1,2026-12-07,Sevilla,Málaga,6,1,1
 espn:401882779,2026-27,ESP1,2026-12-05,Rayo Vallecano,Levante,2,1,1
@@ -551,7 +583,15 @@ espn:401882923,2026-27,ESP1,2026-08-17,Deportivo,Elche,1,1,1
 espn:401882924,2026-27,ESP1,2026-08-27,Celta Vigo,Osasuna,1,2,1
 espn:401882925,2026-27,ESP1,2026-08-19,Atlético Madrid,Málaga,2,0,1
 espn:401882926,2026-27,ESP1,2026-08-15,Alavés,Getafe,3,0,1
+espn:401884701,2026-27,GER1,2026-12-12,SC Paderborn 07,SV Elversberg,1,4,1
+espn:401884702,2026-27,GER1,2026-12-13,Werder Bremen,Bayer Leverkusen,0,3,1
+espn:401884703,2026-27,GER1,2026-12-12,FC Cologne,RB Leipzig,4,1,1
 espn:401884704,2026-27,GER1,2026-12-11,Hamburg SV,Schalke 04,1,3,1
+espn:401884705,2026-27,GER1,2026-12-12,Borussia Mönchengladbach,Eintracht Frankfurt,2,2,1
+espn:401884706,2026-27,GER1,2026-12-13,Mainz,SC Freiburg,1,4,1
+espn:401884707,2026-27,GER1,2026-12-13,TSG Hoffenheim,Bayern Munich,3,1,1
+espn:401884708,2026-27,GER1,2026-12-12,VfB Stuttgart,1. FC Union Berlin,2,1,1
+espn:401884709,2026-27,GER1,2026-12-12,Borussia Dortmund,FC Augsburg,4,2,1
 espn:401884710,2026-27,GER1,2026-12-06,SV Elversberg,VfB Stuttgart,5,2,1
 espn:401884711,2026-27,GER1,2026-12-06,Schalke 04,Borussia Dortmund,0,1,1
 espn:401884712,2026-27,GER1,2026-12-05,1. FC Union Berlin,Hamburg SV,1,2,1

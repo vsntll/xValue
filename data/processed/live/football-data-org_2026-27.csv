@@ -139,15 +139,15 @@ football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-05,20:00,Brentfor
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-06,14:00,Newcastle United FC,Sunderland AFC,FINISHED,0.0,1.0,A,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:560675
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-06,14:00,Everton FC,Fulham FC,FINISHED,2.0,2.0,D,1.0,1.0,,,,,,,,,,,,,,,,,,fdorg:560681
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-06,16:30,Tottenham Hotspur FC,Arsenal FC,FINISHED,1.0,1.0,D,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560672
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-12,15:00,Ipswich Town FC,Newcastle United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560686
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-12,15:00,Liverpool FC,Leeds United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560690
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-12,15:00,Fulham FC,Brentford FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560691
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-12,17:30,Manchester City FC,Chelsea FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560689
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,14:00,Sunderland AFC,Nottingham Forest FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560682
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,14:00,Brighton & Hove Albion FC,Everton FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560685
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,14:00,Arsenal FC,AFC Bournemouth,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560688
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,16:30,Coventry City FC,Aston Villa FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560687
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,19:00,Crystal Palace FC,Manchester United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560683
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-12,15:00,Ipswich Town FC,Newcastle United FC,FINISHED,0.0,3.0,A,0.0,3.0,,,,,,,,,,,,,,,,,,fdorg:560686
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-12,15:00,Liverpool FC,Leeds United FC,FINISHED,0.0,0.0,D,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560690
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-12,15:00,Fulham FC,Brentford FC,FINISHED,0.0,2.0,A,0.0,2.0,,,,,,,,,,,,,,,,,,fdorg:560691
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-12,17:30,Manchester City FC,Chelsea FC,FINISHED,3.0,3.0,D,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:560689
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,14:00,Sunderland AFC,Nottingham Forest FC,FINISHED,2.0,2.0,D,1.0,1.0,,,,,,,,,,,,,,,,,,fdorg:560682
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,14:00,Brighton & Hove Albion FC,Everton FC,FINISHED,2.0,1.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560685
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,14:00,Arsenal FC,AFC Bournemouth,FINISHED,4.0,1.0,H,1.0,1.0,,,,,,,,,,,,,,,,,,fdorg:560688
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,16:30,Coventry City FC,Aston Villa FC,FINISHED,0.0,6.0,A,0.0,2.0,,,,,,,,,,,,,,,,,,fdorg:560687
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,19:00,Crystal Palace FC,Manchester United FC,FINISHED,2.0,1.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560683
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-14,20:00,Hull City AFC,Tottenham Hotspur FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560684
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-19,12:30,Brentford FC,Newcastle United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560695
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-19,15:00,Leeds United FC,Fulham FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560692
@@ -488,14 +488,14 @@ football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-05,17:30,Eintracht Fr
 football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-06,14:30,FC Schalke 04,Borussia Dortmund,FINISHED,0.0,1.0,A,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:565876
 football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-06,16:30,SV 07 Elversberg,VfB Stuttgart,FINISHED,5.0,2.0,H,3.0,0.0,,,,,,,,,,,,,,,,,,fdorg:565880
 football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-11,19:30,Hamburger SV,FC Schalke 04,FINISHED,1.0,3.0,A,0.0,3.0,,,,,,,,,,,,,,,,,,fdorg:565888
-football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-12,14:30,SC Paderborn 07,SV 07 Elversberg,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565884
-football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-12,14:30,VfB Stuttgart,1. FC Union Berlin,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565886
-football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-12,14:30,Borussia Dortmund,FC Augsburg,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565887
-football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-12,14:30,1. FC Köln,RB Leipzig,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565890
-football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-12,17:30,Borussia Mönchengladbach,Eintracht Frankfurt,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565892
-football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-13,14:30,1. FSV Mainz 05,SC Freiburg,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565889
-football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-13,16:30,TSG 1899 Hoffenheim,FC Bayern München,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565891
-football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-13,18:30,SV Werder Bremen,Bayer 04 Leverkusen,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565885
+football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-12,14:30,SC Paderborn 07,SV 07 Elversberg,FINISHED,1.0,4.0,A,0.0,2.0,,,,,,,,,,,,,,,,,,fdorg:565884
+football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-12,14:30,VfB Stuttgart,1. FC Union Berlin,FINISHED,2.0,1.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:565886
+football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-12,14:30,Borussia Dortmund,FC Augsburg,FINISHED,4.0,2.0,H,4.0,0.0,,,,,,,,,,,,,,,,,,fdorg:565887
+football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-12,14:30,1. FC Köln,RB Leipzig,FINISHED,4.0,1.0,H,3.0,1.0,,,,,,,,,,,,,,,,,,fdorg:565890
+football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-12,17:30,Borussia Mönchengladbach,Eintracht Frankfurt,FINISHED,2.0,2.0,D,1.0,1.0,,,,,,,,,,,,,,,,,,fdorg:565892
+football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-13,14:30,1. FSV Mainz 05,SC Freiburg,FINISHED,1.0,4.0,A,1.0,2.0,,,,,,,,,,,,,,,,,,fdorg:565889
+football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-13,16:30,TSG 1899 Hoffenheim,FC Bayern München,FINISHED,3.0,1.0,H,1.0,1.0,,,,,,,,,,,,,,,,,,fdorg:565891
+football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-13,18:30,SV Werder Bremen,Bayer 04 Leverkusen,FINISHED,0.0,3.0,A,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:565885
 football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-18,19:30,FC Bayern München,SV Werder Bremen,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565894
 football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-19,14:30,SV 07 Elversberg,Hamburger SV,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565895
 football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-19,14:30,Bayer 04 Leverkusen,Eintracht Frankfurt,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565896
@@ -838,14 +838,14 @@ football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-06,20:00,Club Atlético 
 football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-07,20:00,Sevilla FC,Málaga CF,FINISHED,6.0,1.0,H,2.0,1.0,,,,,,,,,,,,,,,,,,fdorg:564769
 football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-09,19:00,Rayo Vallecano de Madrid,Athletic Club,FINISHED,0.0,5.0,A,0.0,2.0,,,,,,,,,,,,,,,,,,fdorg:564698
 football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-11,20:00,Elche CF,Sevilla FC,FINISHED,0.0,0.0,D,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:564783
-football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-12,13:00,Levante UD,Deportivo Alavés,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564782
-football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-12,15:15,Villarreal CF,Rayo Vallecano de Madrid,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564784
-football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-12,17:30,Málaga CF,FC Barcelona,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564779
-football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-12,20:00,Real Betis Balompié,Real Racing Club de Santander,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564785
-football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-13,13:00,Club Atlético de Madrid,Valencia CF,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564787
-football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-13,15:15,RC Deportivo La Coruña,Athletic Club,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564781
-football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-13,17:30,Real Sociedad de Fútbol,Getafe CF,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564786
-football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-13,20:00,Real Madrid CF,CA Osasuna,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564780
+football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-12,13:00,Levante UD,Deportivo Alavés,FINISHED,3.0,3.0,D,2.0,0.0,,,,,,,,,,,,,,,,,,fdorg:564782
+football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-12,15:15,Villarreal CF,Rayo Vallecano de Madrid,FINISHED,2.0,0.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:564784
+football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-12,17:30,Málaga CF,FC Barcelona,FINISHED,0.0,6.0,A,0.0,3.0,,,,,,,,,,,,,,,,,,fdorg:564779
+football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-12,20:00,Real Betis Balompié,Real Racing Club de Santander,FINISHED,1.0,1.0,D,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:564785
+football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-13,13:00,Club Atlético de Madrid,Valencia CF,FINISHED,2.0,2.0,D,2.0,2.0,,,,,,,,,,,,,,,,,,fdorg:564787
+football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-13,15:15,RC Deportivo La Coruña,Athletic Club,FINISHED,1.0,1.0,D,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:564781
+football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-13,17:30,Real Sociedad de Fútbol,Getafe CF,FINISHED,2.0,0.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:564786
+football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-13,20:00,Real Madrid CF,CA Osasuna,FINISHED,5.0,0.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:564780
 football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-14,20:00,RCD Espanyol de Barcelona,RC Celta de Vigo,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564778
 football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-19,13:00,Sevilla FC,Real Racing Club de Santander,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564797
 football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-19,15:15,Valencia CF,RCD Espanyol de Barcelona,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564791
@@ -1206,13 +1206,13 @@ football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-06,19:45,AC Milan,Parma 
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-07,17:30,Venezia FC,US Sassuolo Calcio,FINISHED,2.0,1.0,H,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:558506
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-07,19:45,ACF Fiorentina,Cagliari Calcio,FINISHED,3.0,1.0,H,2.0,1.0,,,,,,,,,,,,,,,,,,fdorg:558503
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-11,19:45,Udinese Calcio,Frosinone Calcio,FINISHED,2.0,3.0,A,1.0,2.0,,,,,,,,,,,,,,,,,,fdorg:558491
-football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-12,14:00,Cagliari Calcio,Venezia FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558494
-football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-12,17:00,US Lecce,US Sassuolo Calcio,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558492
-football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-12,19:45,Como 1907,Bologna FC 1909,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558490
-football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-13,11:30,SS Lazio,AS Roma,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558498
-football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-13,14:00,FC Internazionale Milano,Torino FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558495
-football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-13,17:00,Parma Calcio 1913,ACF Fiorentina,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558493
-football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-13,19:45,SSC Napoli,AC Milan,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558489
+football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-12,14:00,Cagliari Calcio,Venezia FC,FINISHED,0.0,0.0,D,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:558494
+football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-12,17:00,US Lecce,US Sassuolo Calcio,FINISHED,0.0,1.0,A,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:558492
+football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-12,19:45,Como 1907,Bologna FC 1909,FINISHED,2.0,1.0,H,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:558490
+football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-13,11:30,SS Lazio,AS Roma,FINISHED,2.0,1.0,H,1.0,1.0,,,,,,,,,,,,,,,,,,fdorg:558498
+football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-13,14:00,FC Internazionale Milano,Torino FC,FINISHED,3.0,3.0,D,1.0,2.0,,,,,,,,,,,,,,,,,,fdorg:558495
+football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-13,17:00,Parma Calcio 1913,ACF Fiorentina,FINISHED,1.0,0.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:558493
+football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-13,19:45,SSC Napoli,AC Milan,FINISHED,1.0,1.0,D,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:558489
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-14,17:30,Atalanta BC,Genoa CFC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558497
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-14,19:45,Juventus FC,AC Monza,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558496
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-18,17:30,Frosinone Calcio,SS Lazio,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558482
@@ -1563,14 +1563,14 @@ football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-06,14:00,ES Troyes AC,Ol
 football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-06,16:15,Stade Rennais FC 1901,Stade Brestois 29,FINISHED,4.0,3.0,H,2.0,1.0,,,,,,,,,,,,,,,,,,fdorg:559608
 football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-06,19:45,Olympique de Marseille,OGC Nice,FINISHED,1.0,0.0,H,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:559607
 football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-11,19:45,AJ Auxerre,Toulouse FC,FINISHED,1.0,1.0,D,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:559602
-football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-12,16:15,Paris Saint-Germain FC,Paris FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:559596
-football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-12,19:45,OGC Nice,Racing Club de Lens,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:559595
-football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-12,19:45,Angers SCO,RC Strasbourg Alsace,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:559597
-football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-12,19:45,Stade Brestois 29,ES Troyes AC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:559598
-football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-12,19:45,Le Havre AC,Le Mans FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:559599
-football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-13,14:00,FC Lorient,Lille OSC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:559601
-football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-13,16:15,Stade Rennais FC 1901,AS Monaco FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:559600
-football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-13,19:45,Olympique Lyonnais,Olympique de Marseille,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:559594
+football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-12,16:15,Paris Saint-Germain FC,Paris FC,FINISHED,2.0,0.0,H,2.0,0.0,,,,,,,,,,,,,,,,,,fdorg:559596
+football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-12,19:45,OGC Nice,Racing Club de Lens,FINISHED,1.0,2.0,A,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:559595
+football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-12,19:45,Angers SCO,RC Strasbourg Alsace,FINISHED,1.0,0.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:559597
+football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-12,19:45,Stade Brestois 29,ES Troyes AC,FINISHED,0.0,1.0,A,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:559598
+football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-12,19:45,Le Havre AC,Le Mans FC,FINISHED,2.0,0.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:559599
+football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-13,14:00,FC Lorient,Lille OSC,FINISHED,2.0,0.0,H,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:559601
+football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-13,16:15,Stade Rennais FC 1901,AS Monaco FC,FINISHED,4.0,2.0,H,2.0,1.0,,,,,,,,,,,,,,,,,,fdorg:559600
+football-data.org,2026-27,Ligue 1,1,league,FRA1,2026-12-13,19:45,Olympique Lyonnais,Olympique de Marseille,FINISHED,1.0,2.0,A,1.0,2.0,,,,,,,,,,,,,,,,,,fdorg:559594
 football-data.org,2026-27,Ligue 1,1,league,FRA1,2027-01-02,16:00,Stade Brestois 29,Olympique de Marseille,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:559587
 football-data.org,2026-27,Ligue 1,1,league,FRA1,2027-01-02,20:00,ES Troyes AC,Stade Rennais FC 1901,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:559588
 football-data.org,2026-27,Ligue 1,1,league,FRA1,2027-01-02,20:00,Toulouse FC,Angers SCO,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:559589
