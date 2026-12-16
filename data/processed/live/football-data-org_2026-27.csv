@@ -148,7 +148,7 @@ football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,14:00,Brighton
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,14:00,Arsenal FC,AFC Bournemouth,FINISHED,4.0,1.0,H,1.0,1.0,,,,,,,,,,,,,,,,,,fdorg:560688
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,16:30,Coventry City FC,Aston Villa FC,FINISHED,0.0,6.0,A,0.0,2.0,,,,,,,,,,,,,,,,,,fdorg:560687
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,19:00,Crystal Palace FC,Manchester United FC,FINISHED,2.0,1.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560683
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-14,20:00,Hull City AFC,Tottenham Hotspur FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560684
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-14,20:00,Hull City AFC,Tottenham Hotspur FC,FINISHED,2.0,0.0,H,2.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560684
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-19,12:30,Brentford FC,Newcastle United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560695
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-19,15:00,Leeds United FC,Fulham FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560692
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-19,15:00,Manchester City FC,Hull City AFC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560696
@@ -846,7 +846,7 @@ football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-13,13:00,Club Atlético 
 football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-13,15:15,RC Deportivo La Coruña,Athletic Club,FINISHED,1.0,1.0,D,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:564781
 football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-13,17:30,Real Sociedad de Fútbol,Getafe CF,FINISHED,2.0,0.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:564786
 football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-13,20:00,Real Madrid CF,CA Osasuna,FINISHED,5.0,0.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:564780
-football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-14,20:00,RCD Espanyol de Barcelona,RC Celta de Vigo,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564778
+football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-14,20:00,RCD Espanyol de Barcelona,RC Celta de Vigo,FINISHED,1.0,1.0,D,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:564778
 football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-19,13:00,Sevilla FC,Real Racing Club de Santander,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564797
 football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-19,15:15,Valencia CF,RCD Espanyol de Barcelona,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564791
 football-data.org,2026-27,La Liga,1,league,ESP1,2026-12-19,17:30,CA Osasuna,Villarreal CF,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564792
@@ -1213,8 +1213,8 @@ football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-13,11:30,SS Lazio,AS Rom
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-13,14:00,FC Internazionale Milano,Torino FC,FINISHED,3.0,3.0,D,1.0,2.0,,,,,,,,,,,,,,,,,,fdorg:558495
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-13,17:00,Parma Calcio 1913,ACF Fiorentina,FINISHED,1.0,0.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:558493
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-13,19:45,SSC Napoli,AC Milan,FINISHED,1.0,1.0,D,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:558489
-football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-14,17:30,Atalanta BC,Genoa CFC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558497
-football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-14,19:45,Juventus FC,AC Monza,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558496
+football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-14,17:30,Atalanta BC,Genoa CFC,FINISHED,3.0,0.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:558497
+football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-14,19:45,Juventus FC,AC Monza,FINISHED,1.0,2.0,A,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:558496
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-18,17:30,Frosinone Calcio,SS Lazio,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558482
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-18,19:45,US Lecce,FC Internazionale Milano,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558486
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-19,14:00,US Sassuolo Calcio,Parma Calcio 1913,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558480

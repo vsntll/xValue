@@ -11,34 +11,34 @@
       "n": 3476
     },
     "hgb": {
-      "acc": 0.5245,
-      "log_loss": 0.9945,
+      "acc": 0.523,
+      "log_loss": 0.9949,
       "n": 3476
     },
     "hybrid": {
-      "acc": 0.5331,
-      "log_loss": 0.9735,
+      "acc": 0.5325,
+      "log_loss": 0.9736,
       "n": 3476
     },
     "logreg": {
-      "acc": 0.5224,
+      "acc": 0.5239,
       "log_loss": 0.996,
       "n": 3476
     },
     "n_test": 3476,
     "poisson": {
-      "acc": 0.5288,
+      "acc": 0.5293,
       "log_loss": 0.9815,
       "n": 3476
     },
     "poisson_xg": {
-      "acc": 0.5296,
+      "acc": 0.5288,
       "log_loss": 0.9806,
       "n": 3476
     },
     "pure": {
-      "acc": 0.5276,
-      "log_loss": 0.9815,
+      "acc": 0.5299,
+      "log_loss": 0.9817,
       "n": 3476
     },
     "test_seasons": [
