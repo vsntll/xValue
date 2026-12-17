@@ -867,16 +867,16 @@ football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-03,17:30,Real Racing Clu
 football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-03,17:30,Málaga CF,Elche CF,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564802
 football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-03,20:00,RC Celta de Vigo,RC Deportivo La Coruña,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564804
 football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-04,20:00,Real Betis Balompié,Deportivo Alavés,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564803
-football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-10,00:00,Athletic Club,Villarreal CF,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564808
-football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-10,00:00,Elche CF,Getafe CF,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564809
-football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-10,00:00,Real Madrid CF,Levante UD,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564810
-football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-10,00:00,CA Osasuna,FC Barcelona,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564811
-football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-10,00:00,RC Deportivo La Coruña,Rayo Vallecano de Madrid,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564812
-football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-10,00:00,Club Atlético de Madrid,Real Racing Club de Santander,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564813
-football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-10,00:00,Deportivo Alavés,Real Sociedad de Fútbol,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564814
-football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-10,00:00,Sevilla FC,RC Celta de Vigo,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564815
-football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-10,00:00,RCD Espanyol de Barcelona,Real Betis Balompié,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564816
-football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-10,00:00,Valencia CF,Málaga CF,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564817
+football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-08,20:00,Elche CF,Getafe CF,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564809
+football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-09,13:00,Club Atlético de Madrid,Real Racing Club de Santander,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564813
+football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-09,15:15,RC Deportivo La Coruña,Rayo Vallecano de Madrid,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564812
+football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-09,17:30,Valencia CF,Málaga CF,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564817
+football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-09,20:00,Real Madrid CF,Levante UD,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564810
+football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-10,13:00,Deportivo Alavés,Real Sociedad de Fútbol,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564814
+football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-10,15:15,RCD Espanyol de Barcelona,Real Betis Balompié,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564816
+football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-10,17:30,Athletic Club,Villarreal CF,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564808
+football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,CA Osasuna,FC Barcelona,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564811
+football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-11,20:00,Sevilla FC,RC Celta de Vigo,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564815
 football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-17,00:00,Málaga CF,Real Madrid CF,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564818
 football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-17,00:00,FC Barcelona,Elche CF,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564819
 football-data.org,2026-27,La Liga,1,league,ESP1,2027-01-17,00:00,Villarreal CF,Deportivo Alavés,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:564820
@@ -1255,26 +1255,26 @@ football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-10,17:00,Torino FC,Atala
 football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-10,19:45,FC Internazionale Milano,Juventus FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558453
 football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-11,17:30,Cagliari Calcio,US Sassuolo Calcio,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558456
 football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-11,19:45,Udinese Calcio,SSC Napoli,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558450
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-17,00:00,AC Milan,Torino FC,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558439
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-17,00:00,Parma Calcio 1913,FC Internazionale Milano,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558440
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-17,00:00,Juventus FC,Genoa CFC,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558441
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-17,00:00,US Lecce,Udinese Calcio,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558442
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-17,00:00,Cagliari Calcio,Como 1907,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558443
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-17,00:00,US Sassuolo Calcio,AC Monza,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558444
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-17,00:00,SSC Napoli,ACF Fiorentina,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558445
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-17,00:00,SS Lazio,Bologna FC 1909,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558446
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-17,00:00,Venezia FC,Frosinone Calcio,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558447
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-17,00:00,Atalanta BC,AS Roma,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558448
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-24,00:00,US Lecce,Torino FC,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558429
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-24,00:00,Juventus FC,Cagliari Calcio,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558430
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-24,00:00,FC Internazionale Milano,Venezia FC,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558431
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-24,00:00,ACF Fiorentina,US Sassuolo Calcio,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558432
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-24,00:00,Frosinone Calcio,AC Milan,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558433
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-24,00:00,AS Roma,Udinese Calcio,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558434
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-24,00:00,Bologna FC 1909,Atalanta BC,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558435
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-24,00:00,Genoa CFC,Parma Calcio 1913,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558436
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-24,00:00,Como 1907,SSC Napoli,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558437
-football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-24,00:00,AC Monza,SS Lazio,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558438
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-15,17:30,Parma Calcio 1913,FC Internazionale Milano,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558440
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-15,19:45,Atalanta BC,AS Roma,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558448
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-16,14:00,Cagliari Calcio,Como 1907,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558443
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-16,17:00,SS Lazio,Bologna FC 1909,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558446
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-16,19:45,SSC Napoli,ACF Fiorentina,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558445
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-17,11:30,US Lecce,Udinese Calcio,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558442
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-17,14:00,US Sassuolo Calcio,AC Monza,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558444
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-17,17:00,AC Milan,Torino FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558439
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-17,19:45,Juventus FC,Genoa CFC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558441
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-18,19:45,Venezia FC,Frosinone Calcio,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558447
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-22,19:45,Bologna FC 1909,Atalanta BC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558435
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-23,14:00,US Lecce,Torino FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558429
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-23,14:00,Genoa CFC,Parma Calcio 1913,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558436
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-23,17:00,FC Internazionale Milano,Venezia FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558431
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-23,19:45,AS Roma,Udinese Calcio,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558434
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-24,11:30,ACF Fiorentina,US Sassuolo Calcio,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558432
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-24,14:00,Como 1907,SSC Napoli,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558437
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-24,17:00,Frosinone Calcio,AC Milan,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558433
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-24,19:45,Juventus FC,Cagliari Calcio,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558430
+football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-25,19:45,AC Monza,SS Lazio,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558438
 football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-31,00:00,AC Milan,Juventus FC,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558419
 football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-31,00:00,AC Monza,AS Roma,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558420
 football-data.org,2026-27,Serie A,1,league,ITA1,2027-01-31,00:00,Torino FC,Frosinone Calcio,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558421

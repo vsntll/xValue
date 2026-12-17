@@ -867,16 +867,16 @@ espn,2026-27,La Liga,1,league,ESP1,2027-01-03,17:30,Málaga,Elche,SCHEDULED,,,,,
 espn,2026-27,La Liga,1,league,ESP1,2027-01-03,17:30,Racing Santander,Athletic Club,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882751
 espn,2026-27,La Liga,1,league,ESP1,2027-01-03,20:00,Celta Vigo,Deportivo,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882755
 espn,2026-27,La Liga,1,league,ESP1,2027-01-04,20:00,Real Betis,Alavés,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882756
-espn,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,Alavés,Real Sociedad,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882746
-espn,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,Athletic Club,Villarreal,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882745
-espn,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,Atlético Madrid,Racing Santander,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882744
-espn,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,Deportivo,Rayo Vallecano,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882743
-espn,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,Elche,Getafe,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882742
-espn,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,Espanyol,Real Betis,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882741
+espn,2026-27,La Liga,1,league,ESP1,2027-01-08,20:00,Elche,Getafe,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882742
+espn,2026-27,La Liga,1,league,ESP1,2027-01-09,13:00,Atlético Madrid,Racing Santander,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882744
+espn,2026-27,La Liga,1,league,ESP1,2027-01-09,15:15,Deportivo,Rayo Vallecano,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882743
+espn,2026-27,La Liga,1,league,ESP1,2027-01-09,17:30,Valencia,Málaga,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882737
+espn,2026-27,La Liga,1,league,ESP1,2027-01-09,20:00,Real Madrid,Levante,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882739
+espn,2026-27,La Liga,1,league,ESP1,2027-01-10,13:00,Alavés,Real Sociedad,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882746
+espn,2026-27,La Liga,1,league,ESP1,2027-01-10,15:15,Espanyol,Real Betis,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882741
+espn,2026-27,La Liga,1,league,ESP1,2027-01-10,17:30,Athletic Club,Villarreal,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882745
 espn,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,Osasuna,Barcelona,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882740
-espn,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,Real Madrid,Levante,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882739
-espn,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,Sevilla,Celta Vigo,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882738
-espn,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,Valencia,Málaga,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882737
+espn,2026-27,La Liga,1,league,ESP1,2027-01-11,20:00,Sevilla,Celta Vigo,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882738
 espn,2026-27,La Liga,1,league,ESP1,2027-01-17,20:00,Atlético Madrid,Real Sociedad,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882736
 espn,2026-27,La Liga,1,league,ESP1,2027-01-17,20:00,Barcelona,Elche,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882733
 espn,2026-27,La Liga,1,league,ESP1,2027-01-17,20:00,Celta Vigo,Valencia,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882734
@@ -2324,8 +2324,8 @@ espn,2026-27,EFL Cup,1,league_cup,EFL,2026-10-28,19:45,Sunderland,Brentford,FULL
 espn,2026-27,EFL Cup,1,league_cup,EFL,2026-10-28,20:00,Liverpool,Chelsea,FINAL_PEN,1.0,1.0,D,,,,10.0,11.0,4.0,4.0,7.0,5.0,12.0,9.0,2.0,2.0,0.0,0.0,51.7,48.3,,,espn:401921842
 espn,2026-27,EFL Cup,1,league_cup,EFL,2026-10-29,19:45,Everton,Newcastle United,FULL_TIME,3.0,1.0,H,,,,11.0,28.0,5.0,9.0,4.0,10.0,18.0,15.0,5.0,3.0,0.0,0.0,43.2,56.8,,,espn:401921844
 espn,2026-27,EFL Cup,1,league_cup,EFL,2026-12-15,20:00,Manchester City,Bradford City,FULL_TIME,5.0,0.0,H,,,,19.0,3.0,6.0,0.0,7.0,1.0,9.0,7.0,0.0,0.0,0.0,1.0,87.1,12.9,,,espn:401932185
-espn,2026-27,EFL Cup,1,league_cup,EFL,2026-12-16,19:30,Crystal Palace,Sunderland,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401932163
-espn,2026-27,EFL Cup,1,league_cup,EFL,2026-12-16,20:00,Liverpool,AFC Bournemouth,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401932187
+espn,2026-27,EFL Cup,1,league_cup,EFL,2026-12-16,19:30,Crystal Palace,Sunderland,FULL_TIME,1.0,0.0,H,,,,10.0,7.0,5.0,3.0,8.0,5.0,14.0,12.0,4.0,1.0,0.0,0.0,53.6,46.4,,,espn:401932163
+espn,2026-27,EFL Cup,1,league_cup,EFL,2026-12-16,20:00,Liverpool,AFC Bournemouth,FULL_TIME,4.0,2.0,H,,,,17.0,22.0,5.0,7.0,3.0,6.0,14.0,6.0,3.0,2.0,0.0,0.0,41.5,58.5,,,espn:401932187
 espn,2026-27,EFL Cup,1,league_cup,EFL,2026-12-17,20:00,Fleetwood Town,Everton,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401932186
 espn,2026-27,DFB-Pokal,1,domestic_cup,DFB,2026-08-21,16:00,Preußen Münster,Karlsruher SC,FULL_TIME,1.0,2.0,A,,,,8.0,15.0,3.0,6.0,3.0,8.0,13.0,8.0,0.0,1.0,1.0,0.0,44.2,55.8,,,espn:401874895
 espn,2026-27,DFB-Pokal,1,domestic_cup,DFB,2026-08-21,16:00,SC St. Tönis,Eintracht Frankfurt,FULL_TIME,0.0,11.0,A,,,,3.0,29.0,0.0,19.0,2.0,8.0,6.0,10.0,0.0,1.0,0.0,0.0,25.4,74.6,,,espn:401875189
@@ -2383,10 +2383,10 @@ espn,2026-27,DFB-Pokal,1,domestic_cup,DFB,2026-12-02,17:00,Bayer Leverkusen,RB L
 espn,2026-27,DFB-Pokal,1,domestic_cup,DFB,2026-12-02,17:00,Kaiserslautern,SC Freiburg,FULL_TIME,1.0,2.0,A,,,,8.0,17.0,3.0,6.0,6.0,4.0,14.0,7.0,4.0,2.0,0.0,0.0,46.0,54.0,,,espn:401932917
 espn,2026-27,DFB-Pokal,1,domestic_cup,DFB,2026-12-02,19:45,Eintracht Frankfurt,Borussia Dortmund,FULL_TIME,5.0,2.0,H,,,,16.0,17.0,9.0,6.0,4.0,9.0,18.0,6.0,2.0,0.0,0.0,0.0,42.1,57.9,,,espn:401932916
 espn,2026-27,DFB-Pokal,1,domestic_cup,DFB,2026-12-02,19:45,VfL Bochum,FC Augsburg,FULL_TIME,1.0,2.0,A,,,,7.0,15.0,1.0,5.0,2.0,4.0,11.0,8.0,3.0,3.0,0.0,0.0,44.0,56.0,,,espn:401932918
-espn,2026-27,DFB-Pokal,1,domestic_cup,DFB,2027-02-02,20:00,Eintracht Frankfurt,SC Freiburg,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401942272
-espn,2026-27,DFB-Pokal,1,domestic_cup,DFB,2027-02-02,20:00,FC Augsburg,Bayern Munich,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401942285
-espn,2026-27,DFB-Pokal,1,domestic_cup,DFB,2027-02-02,20:00,Holstein Kiel,VfB Stuttgart,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401942286
-espn,2026-27,DFB-Pokal,1,domestic_cup,DFB,2027-02-02,20:00,SV Darmstadt 98,RB Leipzig,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401942293
+espn,2026-27,DFB-Pokal,1,domestic_cup,DFB,2027-02-02,19:45,Eintracht Frankfurt,SC Freiburg,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401942272
+espn,2026-27,DFB-Pokal,1,domestic_cup,DFB,2027-02-03,19:45,FC Augsburg,Bayern Munich,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401942285
+espn,2026-27,DFB-Pokal,1,domestic_cup,DFB,2027-02-09,19:45,Holstein Kiel,VfB Stuttgart,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401942286
+espn,2026-27,DFB-Pokal,1,domestic_cup,DFB,2027-02-10,19:45,SV Darmstadt 98,RB Leipzig,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401942293
 espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-09-26,16:00,Anaitasuna,CD Tedeón,FULL_TIME,5.0,0.0,H,,,,,,,,,,,,,,,,,,,,espn:401918750
 espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-09-26,16:00,Atlético Calatayud,CD Baztán,FULL_TIME,2.0,0.0,H,,,,,,,,,,,,,,,,,,,,espn:401918755
 espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-09-26,16:00,UB Lebrijana,Ceuta 6 de Junio,FULL_TIME,5.0,0.0,H,,,,,,,,,,,,,,,,,,,,espn:401918765
@@ -2496,13 +2496,13 @@ espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-15,18:00,Zamora CF,Real Bet
 espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-15,20:00,Antequera CF,Villarreal,FINAL_PEN,1.0,1.0,D,,,,16.0,22.0,5.0,6.0,6.0,5.0,17.0,24.0,3.0,3.0,0.0,0.0,37.7,62.3,,,espn:401938087
 espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-15,20:00,FC Cartagena,Sevilla,FINAL_PEN,1.0,1.0,D,,,,17.0,31.0,5.0,12.0,4.0,7.0,23.0,18.0,5.0,3.0,0.0,0.0,41.4,58.6,,,espn:401938072
 espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-15,20:00,Real Zaragoza,Barcelona,FULL_TIME,0.0,3.0,A,,,,14.0,9.0,3.0,6.0,7.0,5.0,12.0,14.0,4.0,1.0,0.0,1.0,34.3,65.7,,,espn:401938080
-espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,18:00,Castellón,Albacete,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938088
-espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,18:00,Girona,Alavés,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938085
-espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,18:00,Reus FC Reddis,Real Sociedad,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938082
-espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,20:00,Arosa,Atlético Madrid,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938081
-espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,20:00,Mirandés,Deportivo,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938084
-espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,20:00,Rayo Majadahonda,Osasuna,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938067
-espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,20:00,Sant Andreu,Valencia,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938069
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,18:00,Castellón,Albacete,FULL_TIME,3.0,1.0,H,,,,10.0,14.0,6.0,2.0,6.0,8.0,15.0,22.0,1.0,4.0,1.0,0.0,45.4,54.6,,,espn:401938088
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,18:00,Girona,Alavés,FULL_TIME,0.0,3.0,A,,,,5.0,13.0,3.0,5.0,3.0,0.0,14.0,24.0,2.0,2.0,0.0,0.0,49.4,50.6,,,espn:401938085
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,18:00,Reus FC Reddis,Real Sociedad,FULL_TIME,1.0,2.0,A,,,,7.0,21.0,2.0,6.0,3.0,5.0,13.0,13.0,1.0,2.0,0.0,0.0,44.1,55.9,,,espn:401938082
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,20:00,Arosa,Atlético Madrid,FULL_TIME,0.0,5.0,A,,,,7.0,20.0,1.0,10.0,3.0,4.0,11.0,13.0,0.0,0.0,0.0,0.0,36.4,63.6,,,espn:401938081
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,20:00,Mirandés,Deportivo,FULL_TIME,1.0,2.0,A,,,,11.0,19.0,6.0,8.0,6.0,6.0,9.0,15.0,2.0,3.0,0.0,0.0,48.9,51.1,,,espn:401938084
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,20:00,Rayo Majadahonda,Osasuna,FULL_TIME,2.0,1.0,H,,,,6.0,21.0,2.0,4.0,3.0,6.0,12.0,9.0,4.0,2.0,0.0,0.0,33.3,66.7,,,espn:401938067
+espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-16,20:00,Sant Andreu,Valencia,FULL_TIME,1.0,2.0,A,,,,19.0,16.0,6.0,6.0,5.0,7.0,10.0,15.0,0.0,0.0,0.0,0.0,40.0,60.0,,,espn:401938069
 espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-17,18:00,Cádiz,Sporting Gijón,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938068
 espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-17,18:00,FC Andorra,Tenerife,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938073
 espn,2026-27,Copa del Rey,1,domestic_cup,CDR,2026-12-17,20:00,Granada,Athletic Club,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401938070
@@ -2539,12 +2539,12 @@ espn,2026-27,Coppa Italia,1,domestic_cup,CI,2026-12-01,20:00,Internazionale,Geno
 espn,2026-27,Coppa Italia,1,domestic_cup,CI,2026-12-02,20:00,Como,Cremonese,FULL_TIME,0.0,2.0,A,,,,21.0,10.0,3.0,5.0,11.0,4.0,7.0,14.0,1.0,2.0,0.0,0.0,73.7,26.3,,,espn:401912495
 espn,2026-27,Coppa Italia,1,domestic_cup,CI,2026-12-03,20:00,Juventus,Sassuolo,FULL_TIME,2.0,1.0,H,,,,12.0,16.0,5.0,3.0,4.0,5.0,11.0,12.0,1.0,2.0,0.0,0.0,58.8,41.2,,,espn:401912261
 espn,2026-27,Coppa Italia,1,domestic_cup,CI,2026-12-15,20:00,Bologna,Palermo,FINAL_PEN,1.0,1.0,D,,,,15.0,15.0,5.0,6.0,1.0,3.0,14.0,13.0,3.0,1.0,0.0,0.0,47.4,52.6,,,espn:401912258
-espn,2026-27,Coppa Italia,1,domestic_cup,CI,2026-12-16,20:00,Napoli,Fiorentina,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401912251
+espn,2026-27,Coppa Italia,1,domestic_cup,CI,2026-12-16,20:00,Napoli,Fiorentina,FINAL_PEN,1.0,1.0,D,,,,22.0,18.0,7.0,6.0,10.0,4.0,5.0,4.0,0.0,1.0,1.0,1.0,59.8,40.2,,,espn:401912251
 espn,2026-27,Coppa Italia,1,domestic_cup,CI,2027-01-12,20:00,AS Roma,Hellas Verona,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401912496
 espn,2026-27,Coppa Italia,1,domestic_cup,CI,2027-01-13,20:00,AC Milan,Monza,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401912252
 espn,2026-27,Coppa Italia,1,domestic_cup,CI,2027-01-26,20:00,Atalanta,Udinese,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401912239
 espn,2026-27,Coppa Italia,1,domestic_cup,CI,2027-02-03,20:00,Internazionale,Bologna,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401912498
-espn,2026-27,Coppa Italia,1,domestic_cup,CI,2027-02-03,20:00,TBD Home,TBD Away,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401912254
+espn,2026-27,Coppa Italia,1,domestic_cup,CI,2027-02-03,20:00,TBD Home,Fiorentina,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401912254
 espn,2026-27,Coppa Italia,1,domestic_cup,CI,2027-02-03,20:00,TBD Home,Juventus,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401912259
 espn,2026-27,Coppa Italia,1,domestic_cup,CI,2027-02-03,20:00,TBD Home,Cremonese,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401912499
 espn,2026-27,Coppa Italia,1,domestic_cup,CI,2027-03-03,20:00,TBD Home,TBD Away,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401912253
