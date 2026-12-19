@@ -149,7 +149,7 @@ football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,14:00,Arsenal 
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,16:30,Coventry City FC,Aston Villa FC,FINISHED,0.0,6.0,A,0.0,2.0,,,,,,,,,,,,,,,,,,fdorg:560687
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-13,19:00,Crystal Palace FC,Manchester United FC,FINISHED,2.0,1.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560683
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-14,20:00,Hull City AFC,Tottenham Hotspur FC,FINISHED,2.0,0.0,H,2.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560684
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-19,12:30,Brentford FC,Newcastle United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560695
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-19,12:30,Brentford FC,Newcastle United FC,IN_PLAY,1.0,0.0,H,,,,,,,,,,,,,,,,,,,,fdorg:560695
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-19,15:00,Leeds United FC,Fulham FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560692
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-19,15:00,Manchester City FC,Hull City AFC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560696
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-19,15:00,AFC Bournemouth,Coventry City FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560698
@@ -496,7 +496,7 @@ football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-12,17:30,Borussia Mö
 football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-13,14:30,1. FSV Mainz 05,SC Freiburg,FINISHED,1.0,4.0,A,1.0,2.0,,,,,,,,,,,,,,,,,,fdorg:565889
 football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-13,16:30,TSG 1899 Hoffenheim,FC Bayern München,FINISHED,3.0,1.0,H,1.0,1.0,,,,,,,,,,,,,,,,,,fdorg:565891
 football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-13,18:30,SV Werder Bremen,Bayer 04 Leverkusen,FINISHED,0.0,3.0,A,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:565885
-football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-18,19:30,FC Bayern München,SV Werder Bremen,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565894
+football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-18,19:30,FC Bayern München,SV Werder Bremen,FINISHED,2.0,0.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:565894
 football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-19,14:30,SV 07 Elversberg,Hamburger SV,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565895
 football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-19,14:30,Bayer 04 Leverkusen,Eintracht Frankfurt,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565896
 football-data.org,2026-27,Bundesliga,1,league,GER1,2026-12-19,14:30,1. FSV Mainz 05,1. FC Köln,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565899
@@ -541,42 +541,42 @@ football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-23,17:30,Hamburger SV
 football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-24,14:30,Eintracht Frankfurt,1. FC Union Berlin,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565936
 football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-24,16:30,Bayer 04 Leverkusen,SV 07 Elversberg,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565937
 football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-24,18:30,TSG 1899 Hoffenheim,1. FC Köln,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565933
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-30,00:00,SV 07 Elversberg,Borussia Mönchengladbach,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565938
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-30,00:00,FC Augsburg,Eintracht Frankfurt,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565939
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-30,00:00,1. FSV Mainz 05,Hamburger SV,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565940
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-30,00:00,RB Leipzig,SV Werder Bremen,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565941
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-30,00:00,1. FC Köln,VfB Stuttgart,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565942
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-30,00:00,1. FC Union Berlin,Bayer 04 Leverkusen,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565943
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-30,00:00,SC Freiburg,SC Paderborn 07,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565944
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-30,00:00,Borussia Dortmund,TSG 1899 Hoffenheim,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565945
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-30,00:00,FC Bayern München,FC Schalke 04,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565946
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,00:00,Eintracht Frankfurt,1. FSV Mainz 05,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565947
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,00:00,Borussia Mönchengladbach,SC Freiburg,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565948
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,00:00,FC Schalke 04,1. FC Union Berlin,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565949
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,00:00,Hamburger SV,RB Leipzig,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565950
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,00:00,Bayer 04 Leverkusen,FC Augsburg,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565951
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,00:00,SV Werder Bremen,1. FC Köln,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565952
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,00:00,VfB Stuttgart,TSG 1899 Hoffenheim,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565953
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,00:00,FC Bayern München,SV 07 Elversberg,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565954
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,00:00,SC Paderborn 07,Borussia Dortmund,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565955
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,00:00,1. FC Köln,Hamburger SV,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565956
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,00:00,1. FSV Mainz 05,Borussia Mönchengladbach,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565957
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,00:00,1. FC Union Berlin,FC Bayern München,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565958
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,00:00,SV 07 Elversberg,FC Schalke 04,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565959
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,00:00,Borussia Dortmund,VfB Stuttgart,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565960
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,00:00,TSG 1899 Hoffenheim,SC Paderborn 07,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565961
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,00:00,SC Freiburg,Eintracht Frankfurt,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565962
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,00:00,FC Augsburg,SV Werder Bremen,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565963
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,00:00,RB Leipzig,Bayer 04 Leverkusen,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565964
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-20,00:00,FC Schalke 04,SC Freiburg,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565965
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-20,00:00,VfB Stuttgart,SC Paderborn 07,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565966
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-20,00:00,Borussia Mönchengladbach,1. FC Köln,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565967
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-20,00:00,SV Werder Bremen,Borussia Dortmund,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565968
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-20,00:00,Hamburger SV,TSG 1899 Hoffenheim,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565969
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-20,00:00,Bayer 04 Leverkusen,1. FSV Mainz 05,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565970
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-20,00:00,Eintracht Frankfurt,RB Leipzig,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565971
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-20,00:00,FC Bayern München,FC Augsburg,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565972
-football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-20,00:00,SV 07 Elversberg,1. FC Union Berlin,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565973
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-29,19:30,FC Augsburg,Eintracht Frankfurt,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565939
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-30,14:30,SV 07 Elversberg,Borussia Mönchengladbach,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565938
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-30,14:30,1. FSV Mainz 05,Hamburger SV,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565940
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-30,14:30,RB Leipzig,SV Werder Bremen,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565941
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-30,14:30,SC Freiburg,SC Paderborn 07,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565944
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-30,17:30,FC Bayern München,FC Schalke 04,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565946
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-31,14:30,1. FC Union Berlin,Bayer 04 Leverkusen,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565943
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-31,16:30,Borussia Dortmund,TSG 1899 Hoffenheim,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565945
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-01-31,18:30,1. FC Köln,VfB Stuttgart,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565942
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-05,19:30,SV Werder Bremen,1. FC Köln,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565952
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,14:30,Eintracht Frankfurt,1. FSV Mainz 05,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565947
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,14:30,Borussia Mönchengladbach,SC Freiburg,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565948
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,14:30,FC Schalke 04,1. FC Union Berlin,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565949
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,14:30,Bayer 04 Leverkusen,FC Augsburg,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565951
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,14:30,VfB Stuttgart,TSG 1899 Hoffenheim,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565953
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-06,17:30,Hamburger SV,RB Leipzig,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565950
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-07,14:30,FC Bayern München,SV 07 Elversberg,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565954
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-07,16:30,SC Paderborn 07,Borussia Dortmund,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565955
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-12,19:30,SV 07 Elversberg,FC Schalke 04,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565959
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,14:30,1. FSV Mainz 05,Borussia Mönchengladbach,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565957
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,14:30,1. FC Union Berlin,FC Bayern München,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565958
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,14:30,Borussia Dortmund,VfB Stuttgart,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565960
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,14:30,TSG 1899 Hoffenheim,SC Paderborn 07,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565961
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,14:30,RB Leipzig,Bayer 04 Leverkusen,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565964
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-13,17:30,1. FC Köln,Hamburger SV,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565956
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-14,14:30,FC Augsburg,SV Werder Bremen,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565963
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-14,16:30,SC Freiburg,Eintracht Frankfurt,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565962
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-19,19:30,FC Schalke 04,SC Freiburg,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565965
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-20,14:30,VfB Stuttgart,SC Paderborn 07,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565966
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-20,14:30,SV Werder Bremen,Borussia Dortmund,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565968
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-20,14:30,FC Bayern München,FC Augsburg,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565972
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-20,14:30,SV 07 Elversberg,1. FC Union Berlin,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565973
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-20,17:30,Eintracht Frankfurt,RB Leipzig,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565971
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-21,14:30,Borussia Mönchengladbach,1. FC Köln,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565967
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-21,16:30,Hamburger SV,TSG 1899 Hoffenheim,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565969
+football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-21,18:30,Bayer 04 Leverkusen,1. FSV Mainz 05,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565970
 football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-27,00:00,VfB Stuttgart,Hamburger SV,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565974
 football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-27,00:00,1. FC Köln,Eintracht Frankfurt,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565975
 football-data.org,2026-27,Bundesliga,1,league,GER1,2027-02-27,00:00,SC Freiburg,Bayer 04 Leverkusen,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,fdorg:565976
@@ -1215,8 +1215,8 @@ football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-13,17:00,Parma Calcio 19
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-13,19:45,SSC Napoli,AC Milan,FINISHED,1.0,1.0,D,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:558489
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-14,17:30,Atalanta BC,Genoa CFC,FINISHED,3.0,0.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:558497
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-14,19:45,Juventus FC,AC Monza,FINISHED,1.0,2.0,A,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:558496
-football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-18,17:30,Frosinone Calcio,SS Lazio,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558482
-football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-18,19:45,US Lecce,FC Internazionale Milano,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558486
+football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-18,17:30,Frosinone Calcio,SS Lazio,FINISHED,2.0,6.0,A,0.0,2.0,,,,,,,,,,,,,,,,,,fdorg:558482
+football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-18,19:45,US Lecce,FC Internazionale Milano,FINISHED,1.0,5.0,A,0.0,3.0,,,,,,,,,,,,,,,,,,fdorg:558486
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-19,14:00,US Sassuolo Calcio,Parma Calcio 1913,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558480
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-19,17:00,AC Milan,Como 1907,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558479
 football-data.org,2026-27,Serie A,1,league,ITA1,2026-12-19,19:45,AS Roma,Juventus FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:558481
