@@ -2111,3 +2111,87 @@ snapshot_at,model_version,data_asof,league,kickoff_date,home,away,home_key,away_
 2026-12-21T16:52:25Z,clf-0ce25ef5fe,2026-12-21,Premier League,2026-12-30,Manchester United FC,Sunderland AFC,manchester united,sunderland,0.4786,0.2914,0.2301,,
 2026-12-21T16:52:25Z,clf-0ce25ef5fe,2026-12-21,Premier League,2026-12-30,Crystal Palace FC,AFC Bournemouth,crystal palace,bournemouth,0.4344,0.277,0.2885,,
 2026-12-21T16:52:25Z,clf-0ce25ef5fe,2026-12-21,Premier League,2026-12-30,Ipswich Town FC,Chelsea FC,ipswich town,chelsea,0.1619,0.2403,0.5977,,
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-26,Aston Villa FC,Leeds United FC,aston villa,leeds united,0.452,0.2581,0.2899,1.459,1.113
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-26,Everton FC,Sunderland AFC,everton,sunderland,0.5295,0.2799,0.1906,1.35,0.684
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-26,Fulham FC,Brighton & Hove Albion FC,fulham,brighton hove albion,0.2526,0.2605,0.4869,0.978,1.47
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-26,Tottenham Hotspur FC,AFC Bournemouth,tottenham hotspur,bournemouth,0.3903,0.2443,0.3654,1.486,1.43
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-26,Ipswich Town FC,Brentford FC,ipswich town,brentford,0.1038,0.1395,0.7568,1.0,2.862
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-26,Hull City AFC,Liverpool FC,hull city,liverpool,0.2459,0.2667,0.4874,0.924,1.422
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-26,Newcastle United FC,Manchester City FC,newcastle united,manchester city,0.3167,0.2377,0.4457,1.353,1.648
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-27,Coventry City FC,Chelsea FC,coventry,chelsea,0.0789,0.1108,0.8103,1.036,3.345
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-27,Manchester United FC,Nottingham Forest FC,manchester united,nottingham forest,0.4693,0.236,0.2946,1.692,1.293
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-27,Crystal Palace FC,Arsenal FC,crystal palace,arsenal,0.2017,0.2453,0.5529,0.867,1.62
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-29,Everton FC,Manchester City FC,everton,manchester city,0.2571,0.2572,0.4857,1.012,1.497
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-29,Tottenham Hotspur FC,Brighton & Hove Albion FC,tottenham hotspur,brighton hove albion,0.319,0.254,0.427,1.228,1.462
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-29,Hull City AFC,Leeds United FC,hull city,leeds united,0.305,0.3023,0.3927,0.925,1.094
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-30,Fulham FC,Arsenal FC,fulham,arsenal,0.1831,0.2596,0.5573,0.728,1.496
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-30,Coventry City FC,Brentford FC,coventry,brentford,0.0769,0.1136,0.8095,0.96,3.22
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-30,Newcastle United FC,Nottingham Forest FC,newcastle united,nottingham forest,0.5048,0.2362,0.259,1.713,1.158
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-30,Manchester United FC,Sunderland AFC,manchester united,sunderland,0.5983,0.227,0.1746,1.783,0.841
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-30,Crystal Palace FC,AFC Bournemouth,crystal palace,bournemouth,0.3464,0.2413,0.4123,1.409,1.558
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-30,Aston Villa FC,Liverpool FC,aston villa,liverpool,0.3795,0.245,0.3755,1.457,1.447
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2026-12-30,Ipswich Town FC,Chelsea FC,ipswich town,chelsea,0.107,0.1364,0.7566,1.079,2.973
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2027-01-01,Leeds United FC,Everton FC,leeds united,everton,0.4382,0.2793,0.2825,1.286,0.972
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2027-01-02,AFC Bournemouth,Aston Villa FC,bournemouth,aston villa,0.4476,0.2386,0.3137,1.64,1.335
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2027-01-02,Nottingham Forest FC,Fulham FC,nottingham forest,fulham,0.4636,0.2688,0.2676,1.386,0.982
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2027-01-02,Sunderland AFC,Hull City AFC,sunderland,hull city,0.3193,0.3339,0.3468,0.84,0.889
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2027-01-02,Liverpool FC,Coventry City FC,liverpool,coventry,0.8999,0.0669,0.0332,3.864,0.743
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2027-01-02,Brentford FC,Crystal Palace FC,brentford,crystal palace,0.5706,0.2135,0.2159,1.989,1.144
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2027-01-02,Brighton & Hove Albion FC,Manchester United FC,brighton hove albion,manchester united,0.5635,0.2145,0.222,1.981,1.167
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Premier League,2027-01-02,Arsenal FC,Ipswich Town FC,arsenal,ipswich town,0.8952,0.0752,0.0296,3.368,0.525
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,La Liga,2027-01-02,Rayo Vallecano de Madrid,Club Atlético de Madrid,rayo vallecano,atletico madrid,0.2688,0.2376,0.4936,1.185,1.692
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,La Liga,2027-01-02,Levante UD,Valencia CF,levante,valencia,0.3037,0.2435,0.4528,1.262,1.595
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,La Liga,2027-01-02,Real Sociedad de Fútbol,CA Osasuna,real sociedad,osasuna,0.4736,0.2223,0.3042,1.867,1.461
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,La Liga,2027-01-02,RCD Espanyol de Barcelona,FC Barcelona,espanyol,barcelona,0.0925,0.1366,0.7709,0.896,2.814
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Serie A,2027-01-02,Cagliari Calcio,Genoa CFC,cagliari,genoa,0.3404,0.3155,0.3441,0.945,0.952
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Serie A,2027-01-02,Torino FC,Venezia FC,torino,venezia,0.5922,0.2386,0.1693,1.666,0.758
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Serie A,2027-01-02,ACF Fiorentina,SS Lazio,fiorentina,lazio,0.3126,0.235,0.4524,1.364,1.686
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Serie A,2027-01-02,AS Roma,Frosinone Calcio,roma,frosinone,0.6741,0.1484,0.1775,3.247,1.728
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Serie A,2027-01-02,AC Monza,AC Milan,monza,milan,0.1851,0.1942,0.6207,1.138,2.226
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Ligue 1,2027-01-02,Stade Brestois 29,Olympique de Marseille,brest,marseille,0.317,0.2277,0.4553,1.451,1.778
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Ligue 1,2027-01-02,ES Troyes AC,Stade Rennais FC 1901,troyes,rennes,0.3107,0.2103,0.4789,1.63,2.052
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Ligue 1,2027-01-02,Toulouse FC,Angers SCO,toulouse,angers,0.6496,0.2198,0.1306,1.79,0.65
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Ligue 1,2027-01-02,AS Monaco FC,OGC Nice,monaco,nice,0.5999,0.1962,0.2039,2.234,1.238
+2026-12-23T14:54:56Z,8af1ee5678,2026-12-22,Ligue 1,2027-01-02,FC Lorient,AJ Auxerre,lorient,auxerre,0.5649,0.2509,0.1843,1.567,0.769
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-26,Aston Villa FC,Leeds United FC,aston villa,leeds united,0.4513,0.2766,0.2721,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-26,Everton FC,Sunderland AFC,everton,sunderland,0.4619,0.297,0.241,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-26,Fulham FC,Brighton & Hove Albion FC,fulham,brighton hove albion,0.2618,0.296,0.4421,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-26,Tottenham Hotspur FC,AFC Bournemouth,tottenham hotspur,bournemouth,0.4748,0.2785,0.2466,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-26,Ipswich Town FC,Brentford FC,ipswich town,brentford,0.2144,0.2615,0.5241,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-26,Hull City AFC,Liverpool FC,hull city,liverpool,0.1952,0.245,0.5598,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-26,Newcastle United FC,Manchester City FC,newcastle united,manchester city,0.1429,0.2291,0.6281,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-27,Manchester United FC,Nottingham Forest FC,manchester united,nottingham forest,0.5695,0.2521,0.1785,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-27,Crystal Palace FC,Arsenal FC,crystal palace,arsenal,0.2433,0.2628,0.4939,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-27,Coventry City FC,Chelsea FC,coventry,chelsea,0.1765,0.254,0.5695,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-29,Hull City AFC,Leeds United FC,hull city,leeds united,0.2413,0.2676,0.4911,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-29,Tottenham Hotspur FC,Brighton & Hove Albion FC,tottenham hotspur,brighton hove albion,0.3633,0.2987,0.338,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-29,Everton FC,Manchester City FC,everton,manchester city,0.1875,0.2553,0.5571,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-30,Aston Villa FC,Liverpool FC,aston villa,liverpool,0.338,0.2688,0.3932,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-30,Fulham FC,Arsenal FC,fulham,arsenal,0.1855,0.2511,0.5634,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-30,Coventry City FC,Brentford FC,coventry,brentford,0.1888,0.2505,0.5607,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-30,Newcastle United FC,Nottingham Forest FC,newcastle united,nottingham forest,0.469,0.2819,0.2491,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-30,Manchester United FC,Sunderland AFC,manchester united,sunderland,0.4889,0.2884,0.2228,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-30,Crystal Palace FC,AFC Bournemouth,crystal palace,bournemouth,0.4349,0.2762,0.289,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2026-12-30,Ipswich Town FC,Chelsea FC,ipswich town,chelsea,0.1762,0.2523,0.5715,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2027-01-01,Leeds United FC,Everton FC,leeds united,everton,0.4861,0.2761,0.2378,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2027-01-02,Brighton & Hove Albion FC,Manchester United FC,brighton hove albion,manchester united,0.5464,0.246,0.2076,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Serie A,2027-01-02,ACF Fiorentina,SS Lazio,fiorentina,lazio,0.3302,0.2816,0.3882,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Serie A,2027-01-02,Torino FC,Venezia FC,torino,venezia,0.4593,0.3031,0.2376,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Serie A,2027-01-02,Cagliari Calcio,Genoa CFC,cagliari,genoa,0.3324,0.326,0.3416,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Ligue 1,2027-01-02,FC Lorient,AJ Auxerre,lorient,auxerre,0.4847,0.2989,0.2163,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Ligue 1,2027-01-02,AS Monaco FC,OGC Nice,monaco,nice,0.6591,0.2061,0.1348,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Ligue 1,2027-01-02,Toulouse FC,Angers SCO,toulouse,angers,0.5538,0.2702,0.176,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Ligue 1,2027-01-02,ES Troyes AC,Stade Rennais FC 1901,troyes,rennes,0.2058,0.237,0.5572,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Ligue 1,2027-01-02,Stade Brestois 29,Olympique de Marseille,brest,marseille,0.2999,0.2762,0.4239,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Serie A,2027-01-02,AS Roma,Frosinone Calcio,roma,frosinone,0.6859,0.1946,0.1195,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,La Liga,2027-01-02,RCD Espanyol de Barcelona,FC Barcelona,espanyol,barcelona,0.105,0.1812,0.7138,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,La Liga,2027-01-02,Levante UD,Valencia CF,levante,valencia,0.2503,0.2704,0.4794,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,La Liga,2027-01-02,Rayo Vallecano de Madrid,Club Atlético de Madrid,rayo vallecano,atletico madrid,0.1617,0.2342,0.6041,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2027-01-02,AFC Bournemouth,Aston Villa FC,bournemouth,aston villa,0.3506,0.2885,0.3609,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2027-01-02,Nottingham Forest FC,Fulham FC,nottingham forest,fulham,0.2978,0.3085,0.3936,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2027-01-02,Liverpool FC,Coventry City FC,liverpool,coventry,0.713,0.1949,0.0921,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2027-01-02,Sunderland AFC,Hull City AFC,sunderland,hull city,0.4767,0.2722,0.2511,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2027-01-02,Arsenal FC,Ipswich Town FC,arsenal,ipswich town,0.7589,0.1623,0.0788,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Premier League,2027-01-02,Brentford FC,Crystal Palace FC,brentford,crystal palace,0.4133,0.2993,0.2873,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,La Liga,2027-01-02,Real Sociedad de Fútbol,CA Osasuna,real sociedad,osasuna,0.4837,0.2782,0.2381,,
+2026-12-23T14:54:56Z,clf-0ce25ef5fe,2026-12-22,Serie A,2027-01-02,AC Monza,AC Milan,monza,milan,0.1858,0.2381,0.576,,

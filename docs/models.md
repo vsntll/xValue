@@ -5,7 +5,7 @@
 
 | | value model | outcome (pure) | outcome (hybrid) |
 | --- | --- | --- | --- |
-| metric | R²(log) **0.89**, MAE **€4.2M**, within-2x **91%**, medAPE 22% | log-loss **0.981**, acc **0.529** | log-loss **0.973**, acc **0.534** |
+| metric | R²(log) **0.89**, MAE **€4.2M**, within-2x **91%**, medAPE 22% | log-loss **0.981**, acc **0.530** | log-loss **0.973**, acc **0.534** |
 | v1 was | 0.70 / €9.1M / 68% | 1.014 / 0.511 | — |
 | reference | — | Bet365 closing 0.971 / 0.539 | (uses market opening odds as a feature) |
 <!-- /metrics:models-summary -->
@@ -198,10 +198,10 @@ Pre-match home-win / draw / away-win on `matches_all.csv` league rows.
   | --- | --- | --- |
   | base rate | 0.429 | 1.075 |
   | logreg | 0.524 | 0.996 |
-  | hgb | 0.527 | 0.993 |
+  | hgb | 0.525 | 0.993 |
   | poisson-Skellam | 0.528 | 0.982 |
   | poisson + xG | 0.529 | 0.981 |
-  | blend {poisson, logreg, hgb} (**pure**) | 0.529 | 0.981 |
+  | blend {poisson, logreg, hgb} (**pure**) | 0.530 | 0.981 |
   | **hybrid (+ market opening odds)** | 0.534 | 0.973 |
   | Bet365 closing | 0.539 | 0.971 |
 
