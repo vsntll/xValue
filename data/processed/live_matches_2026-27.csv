@@ -335,6 +335,7 @@ espn,2026-27,Coupe de France,1,domestic_cup,CDF,2026-12-20,20:00,Lens,Reipertswi
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-08,19:45,Nimes,Montpellier,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401947475
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-08,20:00,US Marseille Endoume,Lyon,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401947461
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-09,14:00,Anglet Genets,Annecy,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401947455
+espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-09,14:00,Clermont Foot,Le Mans,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401947460
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-09,14:00,Strasbourg,Le Havre AC,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401947453
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-09,17:00,Brest,Stade Rennais,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401947471
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-09,17:00,Lens,AJ Auxerre,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401947454
@@ -342,7 +343,6 @@ espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-09,17:00,Lille,Troyes,SC
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-09,17:00,Racing Besancon,Saint-Étienne,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401947458
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-09,17:00,Stade de Reims,Versailles 78,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401947459
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-09,20:00,Concarneau,Paris Saint-Germain,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401947452
-espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-09,20:00,TBD Home,Le Mans,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401947460
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-10,14:00,Bayonne,Nice,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401947473
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-10,14:00,FC Chambly,AS Monaco,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401947476
 espn,2026-27,Coupe de France,1,domestic_cup,CDF,2027-01-10,14:00,Lorient,Les Ulis,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401947474
@@ -901,46 +901,46 @@ espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-01-31
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-01-31,14:00,AFC Bournemouth,Fulham FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560767
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-01-31,16:30,Manchester City FC,Arsenal FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560770
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-01,20:00,Brentford FC,Manchester United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560763
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-06,15:00,Arsenal FC,Liverpool FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560772
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-05,20:00,Leeds United FC,AFC Bournemouth,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560779
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-06,12:30,Ipswich Town FC,Tottenham Hotspur FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560776
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-06,15:00,Brighton & Hove Albion FC,Hull City AFC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560773
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-06,15:00,Sunderland AFC,Aston Villa FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560774
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-06,15:00,Crystal Palace FC,Coventry City FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560775
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-06,15:00,Ipswich Town FC,Tottenham Hotspur FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560776
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-06,15:00,Everton FC,Newcastle United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560777
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-06,15:00,Fulham FC,Manchester City FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560778
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-06,15:00,Leeds United FC,AFC Bournemouth,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560779
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-06,15:00,Manchester United FC,Chelsea FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560780
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-06,15:00,Nottingham Forest FC,Brentford FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560781
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,20:00,Everton FC,Leeds United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560782
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,20:00,Coventry City FC,Liverpool FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560783
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,20:00,Hull City AFC,Sunderland AFC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560784
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,20:00,Aston Villa FC,AFC Bournemouth,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560785
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,20:00,Crystal Palace FC,Brentford FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560786
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,20:00,Newcastle United FC,Chelsea FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560787
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,20:00,Fulham FC,Nottingham Forest FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560788
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,20:00,Tottenham Hotspur FC,Manchester City FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560789
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,20:00,Manchester United FC,Brighton & Hove Albion FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560790
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,20:00,Ipswich Town FC,Arsenal FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560791
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-20,15:00,Manchester City FC,Newcastle United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560792
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-06,17:30,Manchester United FC,Chelsea FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560780
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-07,14:00,Everton FC,Newcastle United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560777
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-07,14:00,Fulham FC,Manchester City FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560778
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-07,16:30,Arsenal FC,Liverpool FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560772
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-09,19:30,Hull City AFC,Sunderland AFC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560784
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-09,19:30,Aston Villa FC,AFC Bournemouth,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560785
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-09,19:30,Crystal Palace FC,Brentford FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560786
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-09,20:15,Manchester United FC,Brighton & Hove Albion FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560790
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,19:30,Everton FC,Leeds United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560782
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,19:30,Coventry City FC,Liverpool FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560783
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,19:30,Newcastle United FC,Chelsea FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560787
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,19:30,Fulham FC,Nottingham Forest FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560788
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-10,20:15,Tottenham Hotspur FC,Manchester City FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560789
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-11,20:00,Ipswich Town FC,Arsenal FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560791
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-20,12:30,Arsenal FC,Fulham FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560797
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-20,15:00,AFC Bournemouth,Crystal Palace FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560793
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-20,15:00,Brentford FC,Coventry City FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560794
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-20,15:00,Chelsea FC,Ipswich Town FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560795
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-20,15:00,Liverpool FC,Hull City AFC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560796
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-20,15:00,Arsenal FC,Fulham FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560797
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-20,15:00,Nottingham Forest FC,Manchester United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560798
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-20,15:00,Brighton & Hove Albion FC,Tottenham Hotspur FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560799
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-20,15:00,Sunderland AFC,Everton FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560800
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-20,15:00,Leeds United FC,Aston Villa FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560801
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-20,17:30,Manchester City FC,Newcastle United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560792
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-21,14:00,Liverpool FC,Hull City AFC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560796
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-21,16:30,Nottingham Forest FC,Manchester United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560798
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-22,20:00,Brighton & Hove Albion FC,Tottenham Hotspur FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560799
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-26,20:00,Fulham FC,Leeds United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560807
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-27,12:30,Hull City AFC,Manchester City FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560811
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-27,15:00,Crystal Palace FC,Sunderland AFC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560802
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-27,15:00,Manchester United FC,Arsenal FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560803
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-27,15:00,Ipswich Town FC,Brighton & Hove Albion FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560804
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-27,15:00,Coventry City FC,AFC Bournemouth,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560805
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-27,15:00,Everton FC,Nottingham Forest FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560806
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-27,15:00,Fulham FC,Leeds United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560807
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-27,15:00,Aston Villa FC,Chelsea FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560808
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-27,15:00,Tottenham Hotspur FC,Liverpool FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560809
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-27,15:00,Newcastle United FC,Brentford FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560810
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-27,15:00,Hull City AFC,Manchester City FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560811
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-27,17:30,Tottenham Hotspur FC,Liverpool FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560809
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-28,14:00,Aston Villa FC,Chelsea FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560808
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-02-28,16:30,Manchester United FC,Arsenal FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560803
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-03-03,20:00,Nottingham Forest FC,Newcastle United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560812
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-03-03,20:00,AFC Bournemouth,Tottenham Hotspur FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560813
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-03-03,20:00,Manchester City FC,Everton FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560814
