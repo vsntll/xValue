@@ -159,14 +159,14 @@ espn,2026-27,Premier League,1,league,ENG1,2026-12-20,14:00,Nottingham Forest,Eve
 espn,2026-27,Premier League,1,league,ENG1,2026-12-20,14:00,Sunderland,Crystal Palace,FULL_TIME,2.0,2.0,D,,,,16.0,7.0,5.0,4.0,7.0,2.0,14.0,14.0,2.0,2.0,0.0,0.0,52.9,47.1,,,espn:401878738
 espn,2026-27,Premier League,1,league,ENG1,2026-12-20,16:30,Arsenal,Manchester United,FULL_TIME,3.0,2.0,H,,,,11.0,16.0,6.0,6.0,4.0,6.0,11.0,12.0,2.0,4.0,0.0,0.0,49.1,50.9,,,espn:401879204
 espn,2026-27,Premier League,1,league,ENG1,2026-12-21,20:00,Chelsea,Aston Villa,FULL_TIME,0.0,2.0,A,,,,19.0,8.0,5.0,3.0,8.0,0.0,12.0,24.0,2.0,3.0,0.0,1.0,68.1,31.9,,,espn:401879202
-espn,2026-27,Premier League,1,league,ENG1,2026-12-26,12:30,Aston Villa,Leeds United,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401878737
-espn,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Everton,Sunderland,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879197
-espn,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Fulham,Brighton & Hove Albion,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401878734
-espn,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Ipswich Town,Brentford,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879196
-espn,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Tottenham Hotspur,AFC Bournemouth,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401878731
-espn,2026-27,Premier League,1,league,ENG1,2026-12-26,17:30,Hull City,Liverpool,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401878733
-espn,2026-27,Premier League,1,league,ENG1,2026-12-26,20:00,Newcastle United,Manchester City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401878732
-espn,2026-27,Premier League,1,league,ENG1,2026-12-27,14:00,Coventry City,Chelsea,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401878736
+espn,2026-27,Premier League,1,league,ENG1,2026-12-26,12:30,Aston Villa,Leeds United,FULL_TIME,2.0,0.0,H,,,,19.0,9.0,6.0,4.0,5.0,5.0,9.0,13.0,3.0,2.0,0.0,0.0,58.9,41.1,,,espn:401878737
+espn,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Everton,Sunderland,FULL_TIME,0.0,2.0,A,,,,18.0,11.0,2.0,5.0,11.0,4.0,10.0,8.0,3.0,2.0,0.0,0.0,62.7,37.3,,,espn:401879197
+espn,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Fulham,Brighton & Hove Albion,FULL_TIME,0.0,4.0,A,,,,4.0,21.0,3.0,8.0,4.0,11.0,7.0,18.0,3.0,3.0,0.0,0.0,49.9,50.1,,,espn:401878734
+espn,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Ipswich Town,Brentford,FULL_TIME,0.0,0.0,D,,,,11.0,13.0,1.0,1.0,2.0,3.0,10.0,14.0,1.0,0.0,0.0,0.0,40.9,59.1,,,espn:401879196
+espn,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Tottenham Hotspur,AFC Bournemouth,FULL_TIME,1.0,0.0,H,,,,14.0,11.0,4.0,3.0,5.0,4.0,18.0,12.0,2.0,2.0,0.0,0.0,48.9,51.1,,,espn:401878731
+espn,2026-27,Premier League,1,league,ENG1,2026-12-26,17:30,Hull City,Liverpool,FULL_TIME,1.0,1.0,D,,,,11.0,21.0,3.0,7.0,2.0,8.0,8.0,10.0,3.0,1.0,0.0,0.0,31.5,68.5,,,espn:401878733
+espn,2026-27,Premier League,1,league,ENG1,2026-12-26,20:00,Newcastle United,Manchester City,FULL_TIME,1.0,2.0,A,,,,12.0,12.0,5.0,6.0,6.0,4.0,14.0,15.0,0.0,1.0,0.0,0.0,50.3,49.7,,,espn:401878732
+espn,2026-27,Premier League,1,league,ENG1,2026-12-27,14:00,Coventry City,Chelsea,FIRST_HALF,,,,,,,,,,,,,,,,,,,,,,,espn:401878736
 espn,2026-27,Premier League,1,league,ENG1,2026-12-27,16:30,Manchester United,Nottingham Forest,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879195
 espn,2026-27,Premier League,1,league,ENG1,2026-12-27,19:00,Crystal Palace,Arsenal,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401878735
 espn,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Hull City,Leeds United,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879190

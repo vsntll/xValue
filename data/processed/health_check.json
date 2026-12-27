@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T14:30:26+00:00",
+  "checked_at": "2026-12-27T14:12:24+00:00",
   "results": {
     "fbref (browser scrape)": {
       "status": "blocked (known)",
@@ -9,7 +9,7 @@
     "transfermarkt (browser scrape)": {
       "status": "blocked (known)",
       "detail": "HTTP 202 - the standing non-browser block",
-      "seconds": 0.0
+      "seconds": 0.2
     },
     "worldfootballR mirror": {
       "status": "ok",
@@ -20,7 +20,7 @@
       "status": "ok",
       "detail": "380 rows",
       "n": 380,
-      "seconds": 4.9
+      "seconds": 6.4
     },
     "fotmob": {
       "status": "unreachable",
@@ -30,23 +30,23 @@
     "understat (live match schema)": {
       "status": "unreachable",
       "detail": "returned 0 rows for the current top flight - upstream hiccup, transient",
-      "seconds": 3.5
+      "seconds": 3.2
     },
     "football-data.org": {
       "status": "ok",
       "detail": "380 rows",
       "n": 380,
-      "seconds": 7.7
+      "seconds": 7.5
     },
     "football-data.co.uk": {
       "status": "ok",
       "detail": "78241 bytes",
-      "seconds": 1.2
+      "seconds": 0.7
     },
     "sofascore (values API)": {
       "status": "blocked (known)",
       "detail": "403 even with a browser TLS fingerprint - IP block on this network",
-      "seconds": 0.0
+      "seconds": 0.1
     }
   }
 }

@@ -159,14 +159,14 @@ football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-20,14:00,Nottingh
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-20,14:00,Sunderland AFC,Crystal Palace FC,FINISHED,2.0,2.0,D,0.0,2.0,,,,,,,,,,,,,,,,,,fdorg:560697
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-20,16:30,Arsenal FC,Manchester United FC,FINISHED,3.0,2.0,H,2.0,1.0,,,,,,,,,,,,,,,,,,fdorg:560699
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-21,20:00,Chelsea FC,Aston Villa FC,FINISHED,0.0,2.0,A,0.0,2.0,,,,,,,,,,,,,,,,,,fdorg:560701
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,12:30,Aston Villa FC,Leeds United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560702
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Everton FC,Sunderland AFC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560705
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Fulham FC,Brighton & Hove Albion FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560708
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Tottenham Hotspur FC,AFC Bournemouth,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560709
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Ipswich Town FC,Brentford FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560711
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,17:30,Hull City AFC,Liverpool FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560710
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,20:00,Newcastle United FC,Manchester City FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560707
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-27,14:00,Coventry City FC,Chelsea FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560706
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,12:30,Aston Villa FC,Leeds United FC,FINISHED,2.0,0.0,H,2.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560702
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Everton FC,Sunderland AFC,FINISHED,0.0,2.0,A,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:560705
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Fulham FC,Brighton & Hove Albion FC,FINISHED,0.0,4.0,A,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:560708
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Tottenham Hotspur FC,AFC Bournemouth,FINISHED,1.0,0.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560709
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Ipswich Town FC,Brentford FC,FINISHED,0.0,0.0,D,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560711
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,17:30,Hull City AFC,Liverpool FC,FINISHED,1.0,1.0,D,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:560710
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,20:00,Newcastle United FC,Manchester City FC,FINISHED,1.0,2.0,A,1.0,2.0,,,,,,,,,,,,,,,,,,fdorg:560707
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-27,14:00,Coventry City FC,Chelsea FC,IN_PLAY,0.0,1.0,A,,,,,,,,,,,,,,,,,,,,fdorg:560706
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-27,16:30,Manchester United FC,Nottingham Forest FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560703
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-27,19:00,Crystal Palace FC,Arsenal FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560704
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Hull City AFC,Leeds United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560716
