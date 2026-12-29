@@ -166,9 +166,9 @@ espn,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Ipswich Town,Brentfor
 espn,2026-27,Premier League,1,league,ENG1,2026-12-26,15:00,Tottenham Hotspur,AFC Bournemouth,FULL_TIME,1.0,0.0,H,,,,14.0,11.0,4.0,3.0,5.0,4.0,18.0,12.0,2.0,2.0,0.0,0.0,48.9,51.1,,,espn:401878731
 espn,2026-27,Premier League,1,league,ENG1,2026-12-26,17:30,Hull City,Liverpool,FULL_TIME,1.0,1.0,D,,,,11.0,21.0,3.0,7.0,2.0,8.0,8.0,10.0,3.0,1.0,0.0,0.0,31.5,68.5,,,espn:401878733
 espn,2026-27,Premier League,1,league,ENG1,2026-12-26,20:00,Newcastle United,Manchester City,FULL_TIME,1.0,2.0,A,,,,12.0,12.0,5.0,6.0,6.0,4.0,14.0,15.0,0.0,1.0,0.0,0.0,50.3,49.7,,,espn:401878732
-espn,2026-27,Premier League,1,league,ENG1,2026-12-27,14:00,Coventry City,Chelsea,FIRST_HALF,,,,,,,,,,,,,,,,,,,,,,,espn:401878736
-espn,2026-27,Premier League,1,league,ENG1,2026-12-27,16:30,Manchester United,Nottingham Forest,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879195
-espn,2026-27,Premier League,1,league,ENG1,2026-12-27,19:00,Crystal Palace,Arsenal,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401878735
+espn,2026-27,Premier League,1,league,ENG1,2026-12-27,14:00,Coventry City,Chelsea,FULL_TIME,1.0,3.0,A,,,,11.0,13.0,4.0,4.0,5.0,1.0,15.0,11.0,2.0,3.0,0.0,0.0,28.1,71.9,,,espn:401878736
+espn,2026-27,Premier League,1,league,ENG1,2026-12-27,16:30,Manchester United,Nottingham Forest,FULL_TIME,2.0,0.0,H,,,,16.0,13.0,3.0,4.0,7.0,2.0,9.0,14.0,2.0,2.0,0.0,0.0,55.1,44.9,,,espn:401879195
+espn,2026-27,Premier League,1,league,ENG1,2026-12-27,19:00,Crystal Palace,Arsenal,FULL_TIME,1.0,1.0,D,,,,6.0,9.0,1.0,7.0,1.0,9.0,14.0,13.0,2.0,3.0,0.0,0.0,33.5,66.5,,,espn:401878735
 espn,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Hull City,Leeds United,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879190
 espn,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Tottenham Hotspur,Brighton & Hove Albion,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879186
 espn,2026-27,Premier League,1,league,ENG1,2026-12-29,20:15,Everton,Manchester City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879192
@@ -877,16 +877,16 @@ espn,2026-27,La Liga,1,league,ESP1,2027-01-10,15:15,Valencia,Málaga,SCHEDULED,,
 espn,2026-27,La Liga,1,league,ESP1,2027-01-10,17:30,Athletic Club,Villarreal,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882745
 espn,2026-27,La Liga,1,league,ESP1,2027-01-10,20:00,Osasuna,Barcelona,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882740
 espn,2026-27,La Liga,1,league,ESP1,2027-01-11,20:00,Sevilla,Celta Vigo,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882738
-espn,2026-27,La Liga,1,league,ESP1,2027-01-17,20:00,Atlético Madrid,Real Sociedad,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882736
-espn,2026-27,La Liga,1,league,ESP1,2027-01-17,20:00,Barcelona,Elche,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882733
+espn,2026-27,La Liga,1,league,ESP1,2027-01-15,20:00,Levante,Espanyol,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882731
+espn,2026-27,La Liga,1,league,ESP1,2027-01-16,13:00,Villarreal,Alavés,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882727
+espn,2026-27,La Liga,1,league,ESP1,2027-01-16,15:15,Atlético Madrid,Real Sociedad,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882736
+espn,2026-27,La Liga,1,league,ESP1,2027-01-16,17:30,Real Betis,Deportivo,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882735
+espn,2026-27,La Liga,1,league,ESP1,2027-01-16,20:00,Málaga,Real Madrid,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882730
+espn,2026-27,La Liga,1,league,ESP1,2027-01-17,13:00,Getafe,Athletic Club,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882732
+espn,2026-27,La Liga,1,league,ESP1,2027-01-17,15:15,Barcelona,Elche,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882733
+espn,2026-27,La Liga,1,league,ESP1,2027-01-17,17:30,Rayo Vallecano,Sevilla,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882728
 espn,2026-27,La Liga,1,league,ESP1,2027-01-17,20:00,Celta Vigo,Valencia,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882734
-espn,2026-27,La Liga,1,league,ESP1,2027-01-17,20:00,Getafe,Athletic Club,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882732
-espn,2026-27,La Liga,1,league,ESP1,2027-01-17,20:00,Levante,Espanyol,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882731
-espn,2026-27,La Liga,1,league,ESP1,2027-01-17,20:00,Málaga,Real Madrid,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882730
-espn,2026-27,La Liga,1,league,ESP1,2027-01-17,20:00,Racing Santander,Osasuna,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882729
-espn,2026-27,La Liga,1,league,ESP1,2027-01-17,20:00,Rayo Vallecano,Sevilla,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882728
-espn,2026-27,La Liga,1,league,ESP1,2027-01-17,20:00,Real Betis,Deportivo,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882735
-espn,2026-27,La Liga,1,league,ESP1,2027-01-17,20:00,Villarreal,Alavés,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882727
+espn,2026-27,La Liga,1,league,ESP1,2027-01-18,20:00,Racing Santander,Osasuna,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882729
 espn,2026-27,La Liga,1,league,ESP1,2027-01-24,20:00,Alavés,Barcelona,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882726
 espn,2026-27,La Liga,1,league,ESP1,2027-01-24,20:00,Athletic Club,Levante,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882725
 espn,2026-27,La Liga,1,league,ESP1,2027-01-24,20:00,Deportivo,Atlético Madrid,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401882724
