@@ -768,8 +768,6 @@
   var FERMIN = false;                        // easter egg — see the bottom of this script
   var FERMIN_NAME = 'Fermin López', FERMIN_KEY = 'barcelona';
 
-  document.getElementById('asofLabel').textContent = 'Data as of ' + DATA.generated_asof;
-
   var leagueState = { league: 'ALL' };
   var leagueChips = document.getElementById('leagueChips');
   var leagueOpts = ['ALL'].concat(leagues);
@@ -828,7 +826,7 @@
   var tabInd = document.querySelector('.tab-ind');
   function moveInd(){
     var a = document.querySelector('.tab-btn.active');
-    if(a && tabInd){ tabInd.style.width = a.offsetWidth+'px'; tabInd.style.transform = 'translateX('+a.offsetLeft+'px)';
+    if(a && tabInd){ tabInd.style.transform = 'translateX('+(a.offsetLeft + a.offsetWidth/2)+'px)';
       a.parentNode.scrollLeft = a.offsetLeft - (a.parentNode.clientWidth - a.offsetWidth)/2; }
     tabFades();
   }
@@ -860,7 +858,7 @@
         // bring the new page into view under the sticky tabs
         var nav = document.querySelector('.nav');
         var anchor = document.querySelector('.toolbar') || sec;   // keep the league filter in view above the page
-        var top = anchor.getBoundingClientRect().top + window.scrollY - (nav ? nav.offsetHeight : 0) - 8;
+        var top = anchor.getBoundingClientRect().top + window.scrollY - (nav ? nav.offsetHeight : 0);
         if(window.scrollY > top || window.scrollY < top - 40)
           window.scrollTo({top: top, behavior:'auto'});
       }
@@ -1139,8 +1137,8 @@
       '<div class="prop-row">' +
         '<div class="pn"><button type="button" class="playerlink" data-player="'+esc(pr.player)+'" data-team="'+esc(teamKey)+'">'+esc(pr.player)+'</button>'+eloTag(pr.player,teamKey)+'</div>' +
         '<span class="pos-badge">'+esc(pr.pos)+'</span>' +
-        '<div class="prop-cell"><div class="prop-bar"><b style="width:'+Math.min(100,(pr.p_anytime_goal||0)*100)+'%"></b></div><span class="pp">'+pct(pr.p_anytime_goal)+'</span></div>' +
-        '<div class="prop-cell assist"><div class="prop-bar assist"><b style="width:'+Math.min(100,(pr.p_anytime_assist||0)*100)+'%"></b></div><span class="pp">'+pct(pr.p_anytime_assist)+'</span></div>' +
+        '<div class="prop-cell"><div class="prop-bar"><b style="width:'+Math.min(100,(pr.p_anytime_goal||0)*100)+'%"></b></div><span class="prop-pct">'+pct(pr.p_anytime_goal)+'</span></div>' +
+        '<div class="prop-cell assist"><div class="prop-bar assist"><b style="width:'+Math.min(100,(pr.p_anytime_assist||0)*100)+'%"></b></div><span class="prop-pct">'+pct(pr.p_anytime_assist)+'</span></div>' +
       '</div>'
     );
   }
@@ -1166,7 +1164,7 @@
           '<div class="side"><div class="st">'+esc(teamShort(fx.home))+' &mdash; anytime goal / assist</div>' + propListHtml(fx.home_props, fx.home_key, fx.home) + '</div>' +
           '<div class="side"><div class="st">'+esc(teamShort(fx.away))+' &mdash; anytime goal / assist</div>' + propListHtml(fx.away_props, fx.away_key, fx.away) + '</div>' +
         '</div>' +
-        '<div class="prop-legend" style="padding:0 20px 16px;">'+esc(notes.player_props)+'</div>' +
+        '<div class="prop-legend" >'+esc(notes.player_props)+'</div>' +
       '</div>'
     );
   }
@@ -1338,7 +1336,7 @@
 
     var html = '<div class="team-header"><div style="display:flex;align-items:center;gap:12px;">'+crest(team.team_key,team.name,44)+
       '<div><h2>'+esc(team.name)+'</h2><div class="lg">'+esc(team.league)+'</div>'+formPills(matches)+'</div></div>';
-    if(cur) html += '<div class="tile" style="margin:0;min-width:180px;"><div class="k">'+esc(cur.season)+' position</div>' +
+    if(cur) html += '<div class="tile" style="min-width:180px;"><div class="k">'+esc(cur.season)+' position</div>' +
       '<div class="v">#'+cur.row.rank+'</div><div class="d">'+cur.row.played+' played &middot; '+cur.row.pts+' pts</div></div>';
     html += '</div>';
 
@@ -1352,7 +1350,7 @@
     html += '</div>';
 
     if(mySeasons.length){
-      html += '<div class="team-card" style="margin-bottom:14px;"><h3>League position by season</h3>' +
+      html += '<div class="team-card"><h3>League position by season</h3>' +
         '<div class="table-wrap" style="border:none;box-shadow:none;"><table><thead><tr>' +
         '<th>Season</th><th class="num-col">Pos</th><th class="num-col">Pld</th><th class="num-col">W</th>' +
         '<th class="num-col">D</th><th class="num-col">L</th><th class="num-col">GD</th><th class="num-col">Pts</th></tr></thead><tbody>' +
@@ -1365,8 +1363,8 @@
 
     var projTable = projectedTable.find(function(t){ return t.league===team.league; });
     if(projTable){
-      html += '<div class="team-card" style="margin-bottom:14px;"><h3>Projected final table</h3>' +
-        '<div class="sub" style="margin:-4px 0 10px;font-size:11.5px;color:var(--text-faint);">Current points + expected points from remaining fixtures, via the match-odds model &mdash; not a simulation.</div>' +
+      html += '<div class="team-card"><h3>Projected final table</h3>' +
+        '<div class="sub" style="margin:4px 0 10px;font-size:var(--fs-label);color:var(--text-faint);">Current points + expected points from remaining fixtures, via the match-odds model &mdash; not a simulation.</div>' +
         '<div class="table-wrap" style="border:none;box-shadow:none;"><table><thead><tr>' +
         '<th class="num-col">Proj.</th><th>Club</th><th class="num-col">Now</th><th class="num-col">GP left</th>' +
         '<th class="num-col">Proj. pts</th></tr></thead><tbody>' +
@@ -1677,7 +1675,7 @@
              'The first snapshot is taken on the next refresh.') + '</div>';
     } else {
       var keys = ['classifier','dixon_coles','close','open'].filter(function(k){ return L.ll[k]!=null; });
-      out += '<div class="tiles" style="margin:6px 0 12px;">' +
+      out += '<div class="tiles">' +
         keys.map(function(k){
           var d = k==='open' ? (L.n_open + ' with an opening price') : (L.acc && L.acc[k]!=null ? 'accuracy ' + pct(L.acc[k]) : '');
           return '<div class="tile"><div class="k">'+LBL[k]+'</div><div class="v num">'+L.ll[k].toFixed(3)+'</div><div class="d">'+d+'</div></div>';
@@ -1903,7 +1901,7 @@
           '<select id="simHome">'+opts(homeSel)+'</select>' +
           '<span style="color:var(--text-faint);font-weight:700;">vs</span>' +
           '<select id="simAway">'+opts(awaySel)+'</select>' +
-          '<label style="font-size:12.5px;color:var(--text-dim);display:flex;align-items:center;gap:5px;">' +
+          '<label style="font-size:var(--fs-label);color:var(--text-dim);display:flex;align-items:center;gap:5px;">' +
             '<input type="checkbox" id="simHomeAdv" checked> home advantage</label>' +
           '<button class="game-btn" id="simRun">Kick off</button>' +
           '<button class="game-btn ghost" id="simRun1k">Simulate &times;1,000</button>' +
@@ -2101,7 +2099,7 @@
           '<button class="pick-btn'+(v.modelPick==='D'?' model':'')+'" data-p="D">Draw</button>' +
           '<button class="pick-btn'+(v.modelPick==='L'?' model':'')+'" data-p="L">Loss</button>' +
         '</div>' +
-        '<div class="venue" style="text-align:center;font-size:11px;">dashed outline = the model’s pick</div>' +
+        '<div class="venue" style="text-align:center;">dashed outline = the model’s pick</div>' +
         historyHtml();
       out.querySelectorAll('.pick-btn').forEach(function(btn){
         btn.addEventListener('click', function(){ submitPick(btn.getAttribute('data-p'), v, btn); });
