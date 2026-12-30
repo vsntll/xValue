@@ -388,21 +388,15 @@
   .foot-notes div{ break-inside:avoid; margin-bottom:var(--s3); } .foot-notes b{ color:var(--on-night); }
 
   /* ---------- Fermín mode easter egg ---------- */
-  body.fermin .arch{ box-shadow:0 0 0 1px rgba(255,255,255,.06), 0 0 90px -10px rgba(165,0,68,.6), 0 0 120px -20px rgba(0,77,152,.5); }
-  .fermin-row{ background:rgba(165,0,68,.18); }
-  .fermin-row .pname{ color:#ff7ab1; }
-  .fermin-splash{ position:fixed; inset:0; z-index:1000; display:flex; align-items:center; justify-content:center;
-      background:rgba(8,9,10,.9); animation:settle .3s var(--ease) backwards; cursor:pointer; }
-  .fermin-splash.out{ visibility:hidden; pointer-events:none; }
-  .fermin-card{ text-align:center; color:#fff; }
-  .fermin-card .kick{ font-family:var(--font-black); font-size:64px; line-height:1; margin-top:14px; }
-  .fermin-card .sub2{ font-size:14px; color:var(--ink-2); margin-top:6px; }
-  .fermin-portrait{ width:190px; height:230px; border-radius:14px; }
-  img.fermin-portrait{ object-fit:cover; }
-  .fermin-badge{ position:fixed; right:14px; bottom:14px; z-index:900; display:flex; align-items:center; gap:8px; border-radius:8px;
-      background:#a50044; color:#fff; font-size:12.5px; font-weight:600; padding:6px 12px 6px 6px; }
-  .fermin-badge-img{ width:26px; height:26px; flex:none; border-radius:6px; }
-  img.fermin-badge-img{ object-fit:cover; }
+  body.fermin{ --c:#a50044; --tint:#f9dfe9; --c-night:#ff7ab1; }
+  .fermin-row{ background:var(--tint); }
+  .fermin-splash{ position:fixed; inset:0; z-index:70; display:grid; place-items:center; background:var(--night); color:var(--white); text-align:center; cursor:pointer; animation:settle .3s var(--ease) backwards; }
+  .fermin-splash.out{ visibility:hidden; }
+  .fermin-card .kick{ font-weight:900; font-size:clamp(2.4rem, 9vw, 4.25rem); letter-spacing:-.035em; line-height:1; margin:var(--s4) 0 var(--s2); }
+  .fermin-card .sub2{ color:var(--on-night-2); padding:0 var(--s4); }
+  .fermin-portrait{ width:190px; height:230px; margin:0 auto; border-radius:var(--r-md); object-fit:cover; }
+  .fermin-badge{ position:fixed; right:var(--s4); bottom:var(--s4); z-index:40; display:flex; align-items:center; gap:var(--s2); border-radius:var(--r-pill); background:#a50044; color:#fff; font-size:var(--fs-caption); font-weight:700; padding:6px 14px 6px 6px; }
+  .fermin-badge-img{ width:28px; height:28px; border-radius:50%; object-fit:cover; }
 
   @media (max-width:860px){
     .band-head, .sec-head{ grid-template-columns:1fr; }
