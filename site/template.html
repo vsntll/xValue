@@ -329,22 +329,18 @@
   .tr-note{ font-size:var(--fs-label); color:var(--ink-2); margin-top:var(--s3); max-width:70ch; }
 
   /* ---------- how it works ---------- */
-  #methodBody{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr)); gap:16px; }
-  .method-card{ padding:0 22px 24px; }
-  .method-card h3{ display:flex; align-items:center; gap:12px; }
-  .method-card .num-tag{ display:inline-grid; place-items:center; width:28px; height:28px; border-radius:7px; background:var(--panel-3);
-                         color:var(--ink-2); font-family:var(--font-mono); font-size:13px; flex:none; box-shadow:0 0 0 1px var(--line-2) inset; }
-  .method-card p{ color:var(--ink-2); font-size:15px; max-width:70ch; margin-top:12px; margin-bottom:0; line-height:1.65; }
-  .method-card p code{ font-family:var(--font-mono); background:var(--panel-3); padding:1px 6px; border-radius:5px; font-size:12.5px; color:var(--ink); }
-  .worked{ margin-top:16px; background:var(--bg-2); padding:16px 18px; border-radius:10px; box-shadow:0 0 0 1px var(--line) inset; }
-  .worked .wt{ font-size:13.5px; font-weight:600; color:var(--cool); margin-bottom:10px; }
-  .wrow{ display:flex; justify-content:space-between; align-items:baseline; gap:14px; padding:6px 0; font-size:13.5px; border-bottom:1px solid var(--line); }
-  .wrow:last-child{ border-bottom:none; }
-  .wrow .wl{ color:var(--ink-3); }
-  .wrow .wv{ font-weight:600; white-space:nowrap; }
-  .wrow.hl .wv{ color:var(--cool); }
-  .wrow.result .wv{ color:var(--ember-hi); font-size:22px; letter-spacing:-.02em; line-height:1; }
-  .method-note{ font-size:13px; color:var(--ink-3); margin-top:12px; }
+  #methodBody{ display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 32rem), 1fr)); gap:var(--s7); align-items:start; }
+  .method-card h3{ display:flex; align-items:center; gap:var(--s3); }
+  .num-tag{ display:inline-grid; place-items:center; width:2rem; height:2rem; padding-top:.1em; border-radius:50%; background:var(--c); color:var(--on); font-size:var(--fs-label); letter-spacing:0; flex:none; }
+  .method-card p{ color:var(--ink-2); max-width:68ch; margin-top:var(--s3); overflow-wrap:break-word; }
+  .method-card code{ font-family:var(--mono); font-size:.88em; background:var(--tint); padding:.1em .35em; border-radius:var(--r-sm); color:var(--ink); }
+  .worked{ margin-top:var(--s4); border:2px solid var(--ink); border-radius:var(--r-md); background:var(--white); padding:var(--s4); }
+  .worked .wt{ font-weight:800; margin-bottom:var(--s2); }
+  .wrow{ display:flex; justify-content:space-between; align-items:baseline; gap:var(--s4); padding:.35rem 0; font-size:var(--fs-label); border-bottom:1px solid var(--rule); }
+  .wrow:last-child{ border-bottom:0; }
+  .wrow .wl{ color:var(--ink-2); } .wrow .wv{ font-weight:800; white-space:nowrap; }
+  .wrow.hl .wv{ color:var(--c); } .wrow.result .wv{ color:var(--c); font-weight:900; font-size:var(--fs-h3); letter-spacing:-.02em; line-height:1; }
+  .method-note{ font-size:var(--fs-label); color:var(--ink-3); margin-top:var(--s3); max-width:70ch; }
 
   /* ---------- games ---------- */
   .game-wrap{ padding:22px; }
