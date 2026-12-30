@@ -303,19 +303,15 @@
   .proj-move{ font-size:var(--fs-label); font-weight:800; } .proj-move.up{ color:var(--c); } .proj-move.same{ color:var(--ink-3); }
 
   /* ---------- rankings ---------- */
-  .rk-layout{ display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:16px; align-items:start; }
-  .rk-col{ padding:0 16px 10px; }
-  .rk-col .chipset{ margin-bottom:12px; width:max-content; max-width:100%; }
-  .rk-col .table-wrap{ margin:0; box-shadow:none; background:none; }
-  .rk-col thead th{ background:var(--panel); }
-  .rk-sub{ display:block; font-size:13px; font-weight:400; line-height:1.4; margin-top:4px; color:var(--ink-3); letter-spacing:0; }
-  .rk-toolbar{ display:flex; align-items:center; gap:12px; margin-bottom:14px; flex-wrap:wrap; }
-  table.elo-table tbody td{ padding:8px 10px; font-size:13.5px; }
-  table.elo-table thead th{ padding:10px 10px 7px; }
-  table.elo-table tbody td:first-child{ font-family:var(--font-mono); font-size:12.5px; color:var(--ink-3); }
-  table.elo-table tbody tr:nth-child(-n+3) td:first-child{ color:var(--ink); font-weight:600; }
-  .elo-note{ font-size:13px; color:var(--ink-3); margin:0 0 10px; }
-  .spark{ display:block; } .spark-empty{ color:var(--ink-3); }
+  .rk-layout{ display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 21rem), 1fr)); gap:var(--s7); align-items:start; }
+  .rk-col .chipset{ margin:var(--s3) 0; }
+  .rk-sub{ display:block; font-size:var(--fs-label); font-weight:400; line-height:1.4; margin-top:var(--s1); color:var(--ink-3); letter-spacing:0; }
+  .rk-toolbar{ display:flex; align-items:center; gap:var(--s3); margin-bottom:var(--s6); flex-wrap:wrap; }
+  .elo-table td:first-child{ font-family:var(--mono); color:var(--ink-3); }
+  .elo-table tbody tr:nth-child(-n+3) td:first-child{ color:var(--c); font-weight:700; }
+  .elo-table th, .elo-table td{ padding-left:.4rem; padding-right:.4rem; }
+  .elo-note{ font-size:var(--fs-label); color:var(--ink-3); }
+  .spark-empty{ color:var(--ink-3); }
 
   /* ---------- track record: frozen predictions sit in solid panels ---------- */
   .tr-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr)); gap:16px; margin-bottom:16px; align-items:start; }
