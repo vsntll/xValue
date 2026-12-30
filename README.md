@@ -1,5 +1,7 @@
 # xValue — a football predictor
 
+Project page: [vsntll.github.io/p/xvalue](https://vsntll.github.io/p/xvalue/)
+
 Two models over a shared data layer for the **big-5 top flights — England,
 Spain, Germany, Italy, France, 2020-21 → 2026-27** (+ the cups those clubs play in):
 
