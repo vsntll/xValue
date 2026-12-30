@@ -431,12 +431,35 @@
 </style>
 </head>
 <body>
-<canvas class="field" id="field" aria-hidden="true"></canvas>
 <div class="boot" id="boot" role="status" aria-label="Loading xValue">
-  <div class="boot-word" id="bootWord" aria-hidden="true"><span class="wx">x</span>Value</div>
-  <div class="boot-count" id="bootCount" aria-hidden="true">000%</div>
-  <div class="boot-skip">Click or press any key to skip</div>
+  <p class="boot__label"><span class="bullet" aria-hidden="true">M</span>Now approaching</p>
+  <p class="boot__name">xValue</p>
+  <div class="boot__rail" aria-hidden="true"><span class="boot__train"></span></div>
+  <p class="boot__skip">Click or press any key to skip</p>
 </div>
+<a class="skip" href="#stars">Skip to content</a>
+
+<header class="topbar">
+  <a class="brand" href="https://vsntll.github.io/" aria-label="Avie Vasantlal, home">
+    <span class="bullet bullet--ink" aria-hidden="true">AV</span>
+    <span class="brand__name">Avie Vasantlal</span>
+  </a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="topmenu" aria-label="Sections menu" data-slot="menu">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="5" width="14" height="2" rx="1"/><rect x="3" y="9" width="14" height="2" rx="1"/><rect x="3" y="13" width="14" height="2" rx="1"/></svg>
+  </button>
+  <div class="topbar__menu" id="topmenu">
+    <nav class="topnav" id="topnav" aria-label="Sections">
+      <a href="https://vsntll.github.io/#/about">About</a>
+      <a href="https://vsntll.github.io/#/projects">Projects</a>
+      <a href="https://vsntll.github.io/#/experience">Experience</a>
+    </nav>
+    <div class="contact" data-slot="contact"><a class="btn btn--solid" href="https://vsntll.github.io/assets/resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="icon icon--doc"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><span>Resume</span></a><a class="btn" href="https://github.com/vsntll" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="icon icon--github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg><span>GitHub</span></a><a class="btn" href="https://www.linkedin.com/in/avasantlal" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="icon icon--linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><path d="M2 9h4v12H2z"/><path d="M4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span>LinkedIn</span></a><a class="btn" href="mailto:avasantlal@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="icon icon--mail"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M22 6l-10 7L2 6"/></svg><span>Email</span></a></div>
+  </div>
+  <button class="motion-toggle" type="button" aria-pressed="false" data-slot="motion">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><rect class="i-pause" x="5" y="4" width="3.5" height="12" rx="1"/><rect class="i-pause" x="11.5" y="4" width="3.5" height="12" rx="1"/><path class="i-play" d="M6 4.5v11l9-5.5z"/></svg>
+    <span class="motion-toggle__label">Pause motion</span>
+  </button>
+</header>
 
 <header class="hero" id="top">
   <a class="hero-logo" href="#top" aria-label="xValue"><span class="wx">x</span>Value</a>
