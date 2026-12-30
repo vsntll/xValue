@@ -1,5 +1,8 @@
 # Player / odds website ("xValue"; `src/export_site_data.py`, `site/`)
 
+The look is the portfolio's: the page links the stylesheets, fonts and top-bar script at `vsntll.github.io/css/` and
+`/js/topbar.js`, so a change to the top bar, tokens, `.sign` or `.terminus` there shows up here too.
+
 A single self-contained HTML page (`site/index.html`) with the season's player
 stats, the value model's predictions, next-fixture odds, and club pages, across
 the Premier League, La Liga, Bundesliga, Serie A and Ligue 1 — no server, no

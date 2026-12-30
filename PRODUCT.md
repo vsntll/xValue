@@ -25,7 +25,7 @@ What makes xValue different, all of it true and checkable in the repo:
 
 ## Operating Context
 
-- The site is a single self-contained HTML page with its data embedded inline. There is no server and no fetch. `src/export_site_data.py` builds it from `site/template.html`, and it is published to `docs/` for GitHub Pages.
+- The site is a single self-contained HTML page with its data embedded inline. There is no server; its look comes from the portfolio's live stylesheets, fonts and top-bar script. `src/export_site_data.py` builds it from `site/template.html`, and it is published to `docs/` for GitHub Pages.
 - A pipeline refreshes it twice a week (Mon/Thu): fixtures, stats, values and model scores. The headline numbers come from `data/processed/model_metrics.json`.
 - Tabs: Players, Fixtures & Odds, Teams, Value Screen, Rankings, Match Sim, Streak, Track Record, How It Works. A league chip filter scopes the views.
 
