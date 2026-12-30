@@ -272,7 +272,8 @@ jobs:
 
   # publishes the page the refresh just packed into the latest-build release.
   # Runs after a master refresh whose commit went through (a health-check
-  # failure at the very end still deploys), or on its own via task=deploy.
+  # failure at the very end still deploys), or on its own via task=deploy
+  # (design changes go live that way, without a refresh).
   deploy:
     needs: refresh
     if: >-
@@ -291,11 +292,11 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: actions/configure-pages@v6
-      - name: Fetch the built page from the latest-build release
+      - name: Fetch the built page and put its data in the current template
         run: |
           python3 src/sync_build.py fetch
           mkdir -p _site
-          cp site/index.html _site/index.html
+          python3 src/rebuild_page.py site/index.html _site/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
