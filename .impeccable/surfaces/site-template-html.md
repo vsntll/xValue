@@ -5,20 +5,20 @@ primary_target: "site/template.html"
 related_targets: ["docs/index.html"]
 ---
 
-Scope: the whole xValue site (site/template.html, published to docs/index.html). Mode: Persuade on the landing (hero, stars window, proof); the tabs below behave as Operate views.
-Audience: casual football fans and non-technical recruiters equally; technical proof one click away, never in front of the visitor. Job: be impressed, then believe it. Primary action: open Track Record.
-Constraints: premium and grown-up, not kiddie (no chunky rounded type, no toy colours, no bouncy motion); no teletext, no block graphics; no stats on the first screen; startup screen kept and skippable every visit; games and Fermin egg stay in the tabs; must not read as a betting site; the reference's visual language only, never its name, logo, copy or imagery.
+Scope: the whole xValue site (site/template.html, built to site/index.html). Mode: Persuade on the landing (sign, stars, proof); the tabs below behave as Operate views.
+Audience: casual football fans and non-technical recruiters equally, many arriving from Avie's portfolio. Job: be impressed, then believe it. Primary action: open Track Record.
+Constraints: one site with the portfolio (vsntll.github.io) in look and links; startup screen kept and skippable; no figures on the first screen; games and Fermin egg stay in the tabs; must not read as a betting site. Replaces "The Night Match" (blackletter arch).
 
 ## Direction contract
 
-THESIS: xValue as a cinematic night-match broadcast of a model: a floodlit tunnel arch opens the page with blackletter terrace lettering, and the proof is the product itself shown in dark app windows. It refuses the neon analytics dashboard and the cartoon fan site.
+THESIS: xValue is a stop on the portfolio's Machine learning line, not a separate brand. The site's pages are stations and its tabs are the line. It refuses the standalone dark showcase and the neon analytics dashboard.
 
-OWN-WORLD: near-black ground (#08090a) with a faint grid and scattered points of light; one arched tunnel frame lit cold blue from the left and ember from the right, a floodlit striped pitch receding at its foot. Display: blackletter for the hero words and wordmark, an italic and small-caps Garamond for the linking words, Geist for everything else, tabular figures for data. Panels are #121317 windows with 1px hairline borders and soft depth; one ember action colour (#b8462a); data in cool blue with ember for the line that matters.
+OWN-WORLD: the portfolio's System Map: night #0b0e13 bar, proof band and footer; ML purple #7b3fe4 sign; map paper #fbfbf8 under all data; Overpass heavy and tight, Overpass Mono for codes only. Rails, white stops, sharp corners, no shadows. Data uses purple for the model and ink for the market or the other side, with filled against hollow marks so colour is never the only signal.
 
-STORY: the visitor walks up the tunnel ("Every Player has a Price"), sees the ten most expensive players priced in a real app window, believes it from one held-out sentence beside a scatter of model value against price, and presses the ember Track Record button.
+STORY: the visitor comes from the portfolio, recognises the same bar and purple sign, sees what the site does as a map of stops, checks ten famous players' price tags against the model, believes it from one held-out sentence, and opens Track Record. The portfolio is one click away at the top, in the sign and in the footer.
 
-FIRST VIEWPORT: black page, small xValue wordmark top left (italic Garamond x, blackletter Value); centred arch about 80% of the viewport tall, rim lit blue to ember, pitch glowing at its floor; inside it, stacked: italic "Every", blackletter "Player", small caps "HAS A", blackletter "Price"; one plain sentence; the ember "See the track record" button with a quiet "Meet the stars" text link under it. No figures.
+FIRST VIEWPORT: portfolio top bar; purple sign filling the rest. Left: back pill, xValue at sign scale, "Every player has a price.", one sentence, solid white "See the track record" and outlined links. Right: white rail map of nine stops branching from How it works, trains running. Phone: text, then map.
 
-FORM: seed: none (pinned) — "make it something like this: https://getfactura.app/". Signature interaction (busybox.io blend): the startup counts to 100% on a crosshair while strands of blue and ember light fall behind it; the wordmark then flies to its corner and the arch opens out of the horizontal line, title lines resolving from blur. Afterwards light keeps running along the crosshair, the strands keep flowing behind the landing and stop once the tabs are in use, and the stars rows and proof dots arrive in sequence. Motion grammar: slow exponential ease-out, light and focus rather than movement, no bounce, still under reduced motion.
+FORM: seed: none (pinned) — "i want xvalue to match the theme of my portfolio and to link properly as well so redesign it". Signature interaction: the sticky tab strip is a line diagram and its train rides to the page you open. Motion grammar: lines draw, trains glide; pausable from the shared bar and off under reduced motion.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
