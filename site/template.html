@@ -147,17 +147,16 @@
             border:3px solid var(--white); outline:2px solid var(--ink); pointer-events:none; transition:transform .7s var(--ease-io); }
 
   /* ---------- shell + page heads ---------- */
-  .shell{ max-width:1240px; margin:0 auto; padding:0 clamp(14px,2.4vw,32px) 80px; }
-  .toolbar{ display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding:28px 0 0; }
-  .toolbar-label, .rk-tb-label{ font-size:13px; font-weight:500; color:var(--ink-3); }
-  .sec-head{ margin:36px 0 26px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px 48px; align-items:end; }
-  .sec-head h2{ font-size:clamp(36px,4.4vw,56px); line-height:1.02; letter-spacing:-.035em; }
-  .method-intro{ color:var(--ink-2); font-size:15.5px; line-height:1.6; margin:0; max-width:62ch; }
-  .method-intro a, .src-links a{ color:var(--ink); font-weight:500; text-decoration-color:rgba(255,255,255,.3); text-underline-offset:3px; }
-  .method-intro a:hover, .src-links a:hover{ color:var(--cool); }
-  .method-intro .src-links{ display:block; margin-top:10px; font-size:13.5px; color:var(--ink-3); }
+  .shell{ max-width:var(--wrap); margin:0 auto; padding:0 var(--s5) var(--s9); min-height:70svh; }
+  .toolbar{ display:flex; align-items:center; gap:var(--s3); flex-wrap:wrap; padding-top:var(--s5); }
+  .toolbar-label, .rk-tb-label{ font-size:var(--fs-label); font-weight:700; color:var(--ink-3); }
+  .sec-head{ margin:var(--s7) 0 var(--s6); display:grid; grid-template-columns:1fr 1fr; gap:var(--s4) var(--s7); align-items:end; }
+  .sec-head h2{ font-weight:900; font-size:clamp(2.4rem, 5vw, 4.25rem); line-height:.95; letter-spacing:-.035em; }
+  #validationHead{ margin-top:var(--s8); } #validationHead h2{ font-size:var(--fs-figure); }
+  .method-intro{ color:var(--ink-2); max-width:62ch; }
+  .method-intro .src-links{ display:block; margin-top:var(--s2); font-size:var(--fs-label); }
+  .src-links a{ font-weight:700; } .src-links a:hover{ color:var(--c); }
   section.enter{ animation:settle .5s var(--ease) backwards; }
-  #screenTitle2{ font-size:clamp(28px,3.4vw,40px); }
 
   /* ---------- modules ---------- */
   .lb-card, .rk-col, .tr-card, .team-card, .method-card, .game-wrap, .fx-card, .table-wrap, .fx-expand, .tiles{
