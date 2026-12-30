@@ -82,51 +82,29 @@
   .sign.go .rail{ stroke-dasharray:1; animation:drawRail 1.3s var(--ease) both; }
   @keyframes drawRail{ from{ stroke-dashoffset:1; } to{ stroke-dashoffset:0; } }
 
-  /* ---------- section intros ---------- */
-  .band{ max-width:1200px; margin:0 auto; padding:clamp(80px, 11vw, 150px) clamp(16px, 3vw, 40px) 0; }
-  .band-head{ display:grid; grid-template-columns:minmax(0, 1.15fr) minmax(0, 1fr); gap:24px 48px; align-items:end; margin-bottom:clamp(28px, 4vw, 44px); }
-  .band-head h2{ font-size:clamp(36px, 4.6vw, 60px); line-height:1.02; letter-spacing:-.035em; }
-  .band-head h2 .soft{ color:rgba(255,143,102,.78); }
-  @media (prefers-reduced-motion: no-preference){
-    .rv{ opacity:0; filter:blur(10px); transform:translateY(14px); transition:opacity 1s var(--ease), filter 1s var(--ease), transform 1s var(--ease); }
-    .rv.in{ opacity:1; filter:none; transform:none; }
-    .rv.in .stars-table tbody tr{ animation:settle .7s var(--ease) backwards; }
-    .rv.in .proof-chart circle{ animation:dotIn .9s var(--ease) backwards; }
-    .rv.in .proof-chart .fair{ stroke-dasharray:800; animation:drawLine 1.6s .2s var(--ease) backwards; }
-  }
-  @keyframes dotIn{ from{ opacity:0; transform:scale(0); } }
-  @keyframes drawLine{ from{ stroke-dashoffset:800; } }
-  .proof-chart circle{ transform-box:fill-box; transform-origin:center; }
-  .band-head p{ margin:0; font-size:clamp(16px, 1.35vw, 18.5px); line-height:1.5; color:var(--ink-2); max-width:44ch; }
-
-  /* ---------- an app window ---------- */
-  .window{ background:linear-gradient(180deg, rgba(139,156,255,.06), transparent 120px), var(--panel); border-radius:var(--r);
-           box-shadow:0 0 0 1px var(--line-2), var(--depth); overflow:hidden; position:relative; }
-  .window::before{ content:""; position:absolute; left:10%; right:10%; top:0; height:1px;
-                   background:linear-gradient(90deg, transparent, var(--cool), #fff, var(--ember-hi), transparent); opacity:.7; }
-  .win-bar{ display:flex; align-items:center; gap:14px; padding:14px 18px; border-bottom:1px solid var(--line); }
-  .win-title{ font-weight:600; font-size:14px; }
-  .win-seg{ margin-left:auto; display:flex; gap:2px; padding:3px; border-radius:8px; background:var(--bg-2); box-shadow:0 0 0 1px var(--line) inset; }
-  .win-seg span{ font-size:13px; color:var(--ink-3); padding:5px 10px; border-radius:6px; }
-  .win-seg span.on{ background:var(--panel-3); color:var(--ink); }
-  .win-foot{ display:flex; justify-content:space-between; align-items:center; gap:12px; padding:13px 18px; border-top:1px solid var(--line);
-             font-size:13px; color:var(--ink-3); }
-  .win-foot button{ border:0; background:none; color:var(--ink); font:inherit; font-weight:600; cursor:pointer; padding:0; }
-  .win-foot button:hover{ color:var(--cool); }
-  .stars-table{ width:100%; }
-  .stars-table th{ position:static; background:none; cursor:default; }
-  .stars-table td{ padding:12px 18px; }
-  .stars-table th{ padding:12px 18px 10px; }
-  .stars-table tbody tr{ cursor:pointer; transition:background-color .2s; }
-  .stars-table tbody tr:hover{ background:rgba(255,255,255,.03); }
-  .star-id{ display:flex; align-items:center; gap:12px; }
-  .star-id .player-photo{ border-radius:50%; background:var(--panel-3); }
-  .star-id b{ font-weight:600; }
-  .star-club{ display:flex; align-items:center; gap:8px; color:var(--ink-2); }
-  .star-worth{ font-weight:600; }
-  .verdict{ font-size:13.5px; font-weight:500; white-space:nowrap; }
-  .verdict.up{ color:var(--cool); } .verdict.down{ color:var(--ember-hi); } .verdict.even{ color:var(--ink-3); }
-  .verdict small{ font-size:12px; color:var(--ink-3); margin-left:6px; font-weight:400; }
+  /* ---------- the ten stars: each row is a line from price tag to model value ---------- */
+  .band{ max-width:var(--wrap); margin:0 auto; padding:var(--s9) var(--s5) var(--s8); }
+  .band-head{ display:grid; grid-template-columns:1fr 1fr; gap:var(--s5) var(--s7); align-items:end; margin-bottom:var(--s6); }
+  .band-head p{ color:var(--ink-2); max-width:50ch; }
+  .stars-key{ display:flex; flex-wrap:wrap; gap:var(--s2) var(--s5); font-weight:700; font-size:var(--fs-label); margin-bottom:var(--s3); }
+  .stars-key span{ display:inline-flex; align-items:center; gap:var(--s2); }
+  .stop{ display:inline-block; width:16px; height:16px; border-radius:50%; background:var(--white); border:4px solid var(--ink); flex:none; }
+  .stop--model{ background:var(--c); border-color:var(--c); }
+  .stars-table{ border-top:2px solid var(--ink); }
+  .stars-table tbody tr{ cursor:pointer; }
+  .stars-table td{ padding:var(--s3); }
+  .star-id{ display:flex; align-items:center; gap:var(--s3); }
+  .star-id b{ display:block; font-weight:800; line-height:1.2; }
+  .star-club{ display:flex; align-items:center; gap:.4rem; color:var(--ink-3); font-size:var(--fs-label); }
+  .star-worth{ font-weight:800; color:var(--c); }
+  .gap{ position:relative; display:block; height:16px; min-width:15rem; }
+  .gap::before{ content:""; position:absolute; inset:7px 0; background:var(--rule); }
+  .gap b{ position:absolute; top:5px; height:6px; left:var(--from); width:calc(var(--to) - var(--from)); background:var(--c); }
+  .gap .stop{ position:absolute; top:0; left:var(--at); margin-left:-8px; }
+  .rv.in .gap b{ animation:grow .9s var(--ease) backwards; animation-delay:inherit; transform-origin:var(--o); }
+  .verdict{ font-weight:700; white-space:nowrap; }
+  .verdict.up{ color:var(--c); } .verdict.even{ color:var(--ink-3); }
+  .win-foot{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:var(--s3); padding-top:var(--s4); color:var(--ink-3); font-size:var(--fs-label); }
 
   /* ---------- proof: one sentence beside the scatter ---------- */
   .proof{ display:grid; grid-template-columns:minmax(0, .9fr) minmax(0, 1.1fr); background:var(--panel); border-radius:var(--r);
