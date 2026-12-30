@@ -273,17 +273,15 @@
 
   /* ---------- crests, photos, form ---------- */
   .crest{ display:inline-flex; align-items:center; justify-content:center; color:#fff; font-weight:700; flex:none; border-radius:50%; }
-  .crest-img{ object-fit:contain; flex:none; vertical-align:middle; }
-  .player-photo{ object-fit:cover; flex:none; vertical-align:middle; background:var(--panel-3); }
-  span.player-photo{ border-radius:50%; background:radial-gradient(circle at 50% 38%, #3a3c45 22%, transparent 23%),
-                     radial-gradient(ellipse at 50% 100%, #3a3c45 45%, transparent 46%), var(--panel-3); }
-  .form-pills{ display:inline-flex; gap:3px; vertical-align:middle; }
-  .form-pill{ width:18px; height:18px; border-radius:4px; display:inline-flex; align-items:center; justify-content:center; font-size:10px;
-              font-weight:600; flex:none; font-family:var(--font-mono); }
-  .form-pill.W, .result-badge.W, .streak-history .pip.hit{ background:rgba(139,156,255,.18); color:var(--cool); }
-  .form-pill.L, .result-badge.L, .streak-history .pip.miss{ background:rgba(255,143,102,.16); color:var(--ember-hi); }
-  .form-pill.D, .result-badge.D{ background:var(--panel-3); color:var(--ink-2); }
-  .form-empty{ font-size:12.5px; color:var(--ink-3); }
+  .crest-img{ display:inline-block; object-fit:contain; flex:none; vertical-align:middle; }
+  .player-photo{ display:inline-block; object-fit:cover; flex:none; vertical-align:middle; border-radius:50%; background:var(--paper-2); }
+  span.player-photo{ background:radial-gradient(circle at 50% 38%, var(--ink-3) 22%, transparent 23%), radial-gradient(ellipse at 50% 100%, var(--ink-3) 45%, transparent 46%), var(--rule); }
+  .form-pills{ display:inline-flex; gap:3px; }
+  .form-pill, .result-badge, .pip{ width:1.4rem; height:1.4rem; border-radius:50%; display:inline-grid; place-items:center; flex:none; font-size:var(--fs-caption); font-weight:800; line-height:1; border:2px solid var(--ink-3); }
+  .form-pill.W, .result-badge.W, .pip.hit{ background:var(--c); border-color:var(--c); color:var(--on); }
+  .form-pill.D, .result-badge.D{ background:var(--rule); border-color:var(--rule); color:var(--ink); }
+  .form-pill.L, .result-badge.L, .pip.miss{ background:var(--white); border-color:var(--ink); color:var(--ink); }
+  .form-empty{ font-size:var(--fs-label); font-weight:400; color:var(--ink-3); }
 
   /* ---------- teams ---------- */
   .team-header{ display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:16px; flex-wrap:wrap;
