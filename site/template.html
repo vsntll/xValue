@@ -24,64 +24,24 @@
 <link rel="stylesheet" href="https://vsntll.github.io/css/project.css">
 <script type="module" src="https://vsntll.github.io/js/topbar.js"></script>
 <style>
-  /* Night match: a floodlit tunnel arch on black, the product shown in dark windows. */
+  /* xValue is a stop on the portfolio's Machine learning line. Colours, type and spacing are the portfolio's tokens;
+     purple is the model, ink is the market or the other side, and filled against hollow says it without colour. */
   :root{
-    color-scheme:dark;
-    --bg:#08090a; --bg-2:#0c0d10; --panel:#121317; --panel-2:#17181d; --panel-3:#1d1e24;
-    --line:rgba(255,255,255,.08); --line-2:rgba(255,255,255,.14);
-    --ink:#f5f4fa; --ink-2:#b6b8c4; --ink-3:#868996;
-    --cool:#8b9cff; --cool-deep:#4b63ff; --ember:#b8462a; --ember-hi:#ff8f66; --gold:#c9cbd6;
-    --band:var(--cool);
-    --hit:#8b9cff; --hit-ink:#8b9cff; --miss:#ff8f66; --miss-ink:#ff8f66;
-    --ln-model:#8b9cff; --ln-dc:#c9d1ff; --ln-close:#f5f4fa; --ln-open:#6b6e7a;
-    --ln-home:#8b9cff; --ln-draw:#9a9daa; --ln-away:#ff8f66;
+    --c:var(--line-ml); --on:var(--on-ml); --tint:#ece4fc; --c-night:#a98cf5;   /* --c-night: the line's own light, for marks on night */
+    --hit-ink:var(--c); --miss-ink:var(--ink);
+    --ln-model:var(--c); --ln-dc:#b397f3; --ln-close:var(--ink); --ln-open:#8d939c;
+    --ln-home:var(--c); --ln-draw:#8d939c; --ln-away:var(--ink);
     /* names the script still uses */
-    --text:var(--ink); --text-dim:var(--ink-2); --text-faint:var(--ink-3); --muted:var(--ink-3);
-    --border:var(--line-2); --surface:var(--panel); --surface-2:var(--panel-2); --surface-3:var(--panel-3);
-    --accent:var(--cool); --accent-2:var(--cool); --win:var(--hit); --draw:var(--gold); --loss:var(--miss);
-    --font-black:'UnifrakturMaguntia', 'Old English Text MT', serif;
-    --font-serif:'EB Garamond', Garamond, Georgia, serif;
-    --font-body:'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
-    --font-mono:'Geist Mono', ui-monospace, Consolas, monospace;
-    --r:14px; --r-sm:8px;
-    --depth:0 1px 0 rgba(255,255,255,.04) inset, 0 30px 60px -30px rgba(0,0,0,.8);
-    --ease:cubic-bezier(.16,1,.3,1);
+    --text-dim:var(--ink-2); --text-faint:var(--ink-3); --border:var(--rule); --surface-3:var(--tint); --accent-2:var(--c);
   }
-
-  *{ box-sizing:border-box; }
-  html{ scrollbar-color:#2a2c33 var(--bg);
-        background:
-          linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px) 0 0/64px 64px,
-          linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px) 0 0/64px 64px,
-          var(--bg); background-attachment:fixed; }
-  @media (prefers-reduced-motion: no-preference){ html{ scroll-behavior:smooth; } }
-  body{ margin:0; color:var(--ink); font-family:var(--font-body); font-size:15px; line-height:1.55; -webkit-font-smoothing:antialiased; }
-  /* strands of floodlight that run behind the landing, blue from the left and ember from the right */
-  .field{ position:fixed; inset:0; z-index:-1; width:100%; height:100%; pointer-events:none; transition:opacity .8s var(--ease); }
-  ::selection{ background:rgba(139,156,255,.35); color:#fff; }
-  ::-webkit-scrollbar{ width:10px; height:10px; }
-  ::-webkit-scrollbar-thumb{ background:#2a2c33; border-radius:10px; border:2px solid var(--bg); }
-  ::-webkit-scrollbar-track{ background:var(--bg); }
-  input{ caret-color:var(--ember-hi); }
-  h1,h2,h3,h4{ margin:0; font-weight:500; line-height:1.1; letter-spacing:-.02em; text-wrap:balance; color:var(--ink); }
-  .num, table, .wrow .wv, .ratio-badge, .elo-tag{ font-variant-numeric:tabular-nums; }
-  button{ font-family:inherit; }
-  a{ color:inherit; }
-  :focus-visible{ outline:2px solid var(--cool); outline-offset:3px; border-radius:6px; }
-  [hidden]{ display:none !important; }
-  .sr-only{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
-  .wx{ font-family:var(--font-serif); font-style:italic; font-weight:400; margin-right:.04em; }   /* a blackletter x reads as r */
+  body{ caret-color:var(--c); }
+  ::selection{ background:var(--c); color:var(--on); }
+  :focus-visible{ outline-color:var(--c); }
+  .sign :focus-visible, .trunk :focus-visible, .terminus :focus-visible{ outline-color:var(--white); }
+  h2,h3,h4{ text-wrap:balance; }
+  .topbar{ position:relative; }   /* the line strip below is the bar that sticks here */
   @keyframes settle{ from{ opacity:0; transform:translateY(8px); } }
   @keyframes grow{ from{ transform:scaleX(0); } }
-
-  /* ---------- buttons ---------- */
-  .btn{ display:inline-flex; align-items:center; gap:8px; font-weight:600; font-size:14.5px; line-height:1; text-decoration:none;
-        padding:13px 20px; border-radius:6px; border:0; cursor:pointer; transition:background-color .25s, box-shadow .25s, transform .25s var(--ease); }
-  .btn svg{ width:15px; height:15px; flex:none; }
-  .btn-ember{ background:var(--ember); color:#fff; box-shadow:0 0 0 1px rgba(255,160,120,.25) inset, 0 10px 30px -10px rgba(201,80,47,.7); }
-  .btn-ember:hover{ background:#c24e30; transform:translateY(-1px); }
-  .btn-ghost{ background:rgba(255,255,255,.04); color:var(--ink); box-shadow:0 0 0 1px var(--line-2) inset; }
-  .btn-ghost:hover{ background:rgba(255,255,255,.08); }
 
   /* ---------- startup screen: the wordmark waits at the centre of the crosshair, then flies to its corner ---------- */
   html.booting body{ overflow:hidden; animation:unlock 0s 6s forwards; }
