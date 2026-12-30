@@ -2143,92 +2143,20 @@
 
   // ================= cover, stars, reveals =================
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // startup screen: count to 100 on the crosshair, then the wordmark flies to its corner and the arch opens out of the line
-  var BOOT_MS = 1700, bootT0 = performance.now(), booted = false;
-  var bootEl = document.getElementById('boot'), bootCount = document.getElementById('bootCount');
-  (function count(){
-    if(booted) return;
-    var k = Math.min(1, (performance.now() - bootT0) / (BOOT_MS - 150));
-    bootCount.textContent = String(Math.round(100 * (1 - Math.pow(1 - k, 3)))).padStart(3, '0') + '%';
-    if(k < 1) requestAnimationFrame(count);
-  })();
+  // startup screen: the train crosses the board, then the board lifts and the map draws itself
+  var BOOT_MS = 1700, booted = false, bootEl = document.getElementById('boot');
   function endBoot(){
     if(booted) return; booted = true;
-    bootCount.textContent = '100%';
+    document.documentElement.classList.remove('booting');
     bootEl.classList.add('out');
     document.getElementById('top').classList.add('go');
-    var word = document.getElementById('bootWord'), logo = document.querySelector('.hero-logo');
-    function land(){
-      document.documentElement.classList.remove('booting');
-      bootEl.remove(); moveInd();
-    }
-    if(reduceMotion || !word.animate){ land(); return; }
-    var a = word.getBoundingClientRect(), b = logo.getBoundingClientRect(), k = b.width / a.width;
-    word.style.animation = 'none';
-    var fly = word.animate([
-      { transform:'translate(-50%,-50%)' },
-      { transform:'translate(calc(-50% + ' + ((b.left + b.width/2) - (a.left + a.width/2)) + 'px), calc(-50% + ' +
-          ((b.top + b.height/2) - (a.top + a.height/2)) + 'px)) scale(' + k + ')' }
-    ], { duration:1000, easing:'cubic-bezier(.7,0,.2,1)', fill:'forwards' });
-    fly.onfinish = land;
+    moveInd();
+    setTimeout(function(){ bootEl.remove(); }, reduceMotion ? 0 : 750);
   }
   setTimeout(endBoot, Math.max(0, BOOT_MS - performance.now()));
   // a click or any key skips the startup screen
   bootEl.addEventListener('click', endBoot);
-  window.addEventListener('keydown', function(){ if(!booted) endBoot(); });
-
-  // the strand field: thin trails steered by a slow wave field, cool on the left, ember on the right
-  (function strands(){
-    var cv = document.getElementById('field'), cx = cv.getContext && cv.getContext('2d');
-    if(!cx) return;
-    var W, H, dpr, ps = [], t = 0, running = false, nav = document.querySelector('.nav');
-    function spawn(p, anywhere){
-      var r = Math.random(), u = r < .5 ? Math.pow(r * 2, 1.6) * .5 : 1 - Math.pow((1 - r) * 2, 1.6) * .5;   // denser toward the sides
-      p.x = u * W; p.y = anywhere ? Math.random() * H : -10;
-      p.life = 200 + Math.random() * 380;
-      var side = Math.abs(u - .5) * 2;   // the centre stays dark so the words read
-      p.a = (.06 + Math.random() * .16) * (.12 + side * .88);
-      p.c = u < .5 ? (Math.random() < .85 ? '96,116,255,' : '190,200,255,') : (Math.random() < .85 ? '255,104,58,' : '255,190,150,');
-    }
-    function size(){
-      dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-      W = innerWidth; H = innerHeight;
-      cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      cx.lineWidth = .7; cx.lineCap = 'round';
-      var n = Math.round(Math.min(1600, W * H / 800));
-      ps = []; for(var i = 0; i < n; i++){ var p = {}; spawn(p, true); ps.push(p); }
-    }
-    function step(){
-      cx.globalCompositeOperation = 'destination-out';
-      cx.fillStyle = 'rgba(0,0,0,.022)'; cx.fillRect(0, 0, W, H);
-      cx.globalCompositeOperation = 'lighter';
-      t += .0012;
-      for(var i = 0; i < ps.length; i++){
-        var p = ps[i];
-        // a falling sheet bent into long, slow waves: strands of floodlight
-        var ang = 1.5708 + Math.sin(p.x * .0019 + t * 2.4) * .62 + Math.sin(p.y * .0026 + p.x * .0011 - t * 1.7) * .34;
-        var nx = p.x + Math.cos(ang) * 1.3, ny = p.y + Math.sin(ang) * 1.3;
-        cx.strokeStyle = 'rgba(' + p.c + p.a + ')';
-        cx.beginPath(); cx.moveTo(p.x, p.y); cx.lineTo(nx, ny); cx.stroke();
-        p.x = nx; p.y = ny;
-        if(--p.life < 0 || ny > H + 10 || nx < -10 || nx > W + 10) spawn(p, Math.random() < .7);
-      }
-    }
-    function loop(){ if(!running) return; step(); requestAnimationFrame(loop); }
-    function setRun(on){ if(on === running) return; running = on; if(on) requestAnimationFrame(loop); }
-    // dims as the landing scrolls away and stops once the pages below are in use, so it never moves behind data
-    function onScroll(){
-      var stop = nav ? nav.getBoundingClientRect().top < 120 : scrollY > H * 2;
-      cv.style.opacity = stop ? 0 : Math.max(.35, 1 - scrollY / (H * 1.2));
-      if(!reduceMotion) setRun(!stop && !document.hidden);
-    }
-    size();
-    if(reduceMotion){ for(var i = 0; i < 400; i++) step(); }   // one still frame
-    addEventListener('resize', function(){ var r = running; size(); if(reduceMotion || !r) for(var i = 0; i < 400; i++) step(); });
-    addEventListener('scroll', onScroll, { passive:true });
-    document.addEventListener('visibilitychange', onScroll);
-    onScroll();
-  })();
+  window.addEventListener('keydown', endBoot);
 
   // ---------- the stars window and the proof ----------
   function starPool(){   // the priciest players with a real listing: the names a casual fan knows
