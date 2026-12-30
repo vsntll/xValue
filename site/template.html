@@ -158,21 +158,14 @@
   .src-links a{ font-weight:700; } .src-links a:hover{ color:var(--c); }
   section.enter{ animation:settle .5s var(--ease) backwards; }
 
-  /* ---------- modules ---------- */
-  .lb-card, .rk-col, .tr-card, .team-card, .method-card, .game-wrap, .fx-card, .table-wrap, .fx-expand, .tiles{
-    background:var(--panel); border-radius:var(--r); box-shadow:0 0 0 1px var(--line-2), var(--depth); }
-  .lb-card h3, .rk-col h3, .tr-card h3, .team-card h3, .method-card h3, .sim-scorers .col h4{
-    font-size:17px; font-weight:600; letter-spacing:-.01em; line-height:1.3; padding:18px 0 4px; }
-  .lb-card h3{ padding:18px 18px 0; }
-
-  .tiles{ display:block; margin:0 0 18px; padding:4px 20px; }
-  .tile{ display:grid; grid-template-columns:auto minmax(24px,1fr) auto; align-items:baseline; gap:2px 14px;
-         padding:13px 0 12px; border-bottom:1px solid var(--line); }
-  .tile:last-child{ border-bottom:none; }
-  .tile::before{ content:""; grid-column:2; grid-row:1; align-self:center; border-bottom:1px dashed var(--line-2); }
-  .tile .k{ grid-column:1; grid-row:1; font-size:13.5px; font-weight:500; color:var(--ink-3); }
-  .tile .v{ grid-column:3; grid-row:1; font-size:16px; font-weight:600; text-align:right; }
-  .tile .d{ grid-column:1/-1; font-size:13.5px; color:var(--ink-2); }
+  /* ---------- modules: ruled on paper, no boxes ---------- */
+  .lb-card, .rk-col, .tr-card, .team-card, .method-card{ border-top:2px solid var(--ink); padding-top:var(--s4); min-width:0; }
+  .lb-card h3, .rk-col h3, .tr-card h3, .team-card h3, .method-card h3, .sim-scorers h4{ font-weight:900; font-size:1.375rem; line-height:1.2; letter-spacing:-.015em; }
+  .tiles{ display:grid; grid-template-columns:repeat(auto-fit, minmax(15rem, 1fr)); gap:var(--s5); margin-bottom:var(--s7); }
+  .tile{ border-top:2px solid var(--ink); padding-top:var(--s3); min-width:0; }
+  .tile .k{ font-weight:700; font-size:var(--fs-label); color:var(--ink-3); }
+  .tile .v{ font-weight:900; font-size:var(--fs-h3); line-height:1.15; letter-spacing:-.02em; overflow-wrap:anywhere; }
+  .tile .d{ font-size:var(--fs-label); color:var(--ink-2); margin-top:.3rem; }
 
   /* ---------- controls ---------- */
   .controls{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:14px; }
