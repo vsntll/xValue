@@ -217,20 +217,17 @@
   .empty, .prop-empty{ padding:var(--s6) 0; color:var(--ink-3); }
 
   /* ---------- value leaderboard ---------- */
-  .lb-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:16px; margin-bottom:18px; }
-  .lb-card{ padding:0 0 8px; }
-  .lb-card.bargains{ --band:var(--cool); } .lb-card.overpriced{ --band:var(--ember-hi); }
-  .lb-card .sub{ font-size:13.5px; color:var(--ink-3); margin:4px 18px 6px; }
-  .lb-row{ display:flex; align-items:center; gap:10px; padding:10px 18px; border-bottom:1px solid var(--line); font-size:14px; }
-  .lb-row:last-child{ border-bottom:none; }
-  .lb-row .player-photo{ border-radius:50%; background:var(--panel-3); }
-  .lb-rank{ width:20px; color:var(--ink-3); font-family:var(--font-mono); font-size:12.5px; flex:none; }
-  .lb-name{ flex:1; min-width:0; }
-  .lb-name .p{ font-weight:600; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-  .lb-name .s{ font-size:12.5px; color:var(--ink-3); }
-  .lb-ratio{ flex:none; min-width:4.6ch; text-align:right; font-weight:600; color:var(--band); }
-  .lb-bar{ flex:none; width:96px; height:4px; border-radius:4px; background:var(--panel-3); overflow:hidden; }
-  .lb-bar b{ display:block; height:100%; border-radius:4px; background:var(--band); transform-origin:left; animation:grow .7s var(--ease) backwards; }
+  .lb-grid{ display:grid; grid-template-columns:1fr 1fr; gap:var(--s7); margin-bottom:var(--s7); }
+  .lb-card .sub{ color:var(--ink-3); font-size:var(--fs-label); margin-bottom:var(--s2); }
+  .lb-card.bargains{ --band:var(--c); } .lb-card.overpriced{ --band:var(--ink); }
+  .lb-row{ display:flex; align-items:center; gap:var(--s3); padding:.6rem 0; border-bottom:1px solid var(--rule); }
+  .lb-rank{ width:1.4rem; color:var(--ink-3); font-family:var(--mono); font-size:var(--fs-label); flex:none; }
+  .lb-name{ flex:1; min-width:0; line-height:1.3; }
+  .lb-name .p{ font-weight:800; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .lb-name .s{ font-size:var(--fs-label); color:var(--ink-3); }
+  .lb-ratio{ flex:none; min-width:4.6ch; text-align:right; font-weight:900; color:var(--band); }
+  .lb-bar{ flex:none; width:96px; height:6px; background:var(--rule); }
+  .lb-bar b{ display:block; height:100%; background:var(--band); transform-origin:left; animation:grow .7s var(--ease) backwards; }
 
   /* ---------- fixtures: live odds can still move, so their card edge is dashed ---------- */
   .fx-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); gap:16px; }
