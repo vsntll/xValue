@@ -497,20 +497,18 @@
   </div>
 </header>
 
-<section class="band" id="stars" aria-labelledby="starsTitle">
+<main>
+<section class="band rv" id="stars" aria-labelledby="starsTitle">
   <div class="band-head">
-    <h2 id="starsTitle">What the biggest stars <span class="soft">are really worth</span></h2>
-    <p>The model prices each player from how he plays, never from his price tag. Here are Europe's ten most expensive players beside its verdict.</p>
+    <h2 id="starsTitle" class="section-title">What the biggest stars are really worth</h2>
+    <p>The model works out a price from each player's season, his age and what he was worth before. Here is its verdict beside today's price tag for Europe's ten most expensive players.</p>
   </div>
-  <div class="window rv">
-    <div class="win-bar"><span class="win-title">Players</span>
-      <span class="win-seg" aria-hidden="true"><span class="on">Most expensive</span><span>Bargains</span><span>Overpriced</span></span></div>
-    <table class="stars-table">
-      <thead><tr><th>Player</th><th class="col-club">Club</th><th class="num">Model says</th><th class="num col-tag">Price tag</th><th>Verdict</th></tr></thead>
-      <tbody id="starRows"></tbody>
-    </table>
-    <div class="win-foot"><span id="starsAsof"></span><button type="button" id="starsAll">Open all players &rarr;</button></div>
-  </div>
+  <p class="stars-key" aria-hidden="true"><span><i class="stop"></i>Price tag</span><span><i class="stop stop--model"></i>Model says</span></p>
+  <table class="stars-table">
+    <thead><tr><th>Player</th><th class="num col-tag">Price tag</th><th class="col-gap"><span class="sr-only">Gap</span></th><th class="num">Model says</th><th>Verdict</th></tr></thead>
+    <tbody id="starRows"></tbody>
+  </table>
+  <div class="win-foot"><span id="starsAsof"></span><button type="button" class="btn" id="starsAll">Open all players</button></div>
 </section>
 
 <section class="band" aria-labelledby="proofTitle">
