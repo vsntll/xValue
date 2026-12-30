@@ -313,27 +313,20 @@
   .elo-note{ font-size:var(--fs-label); color:var(--ink-3); }
   .spark-empty{ color:var(--ink-3); }
 
-  /* ---------- track record: frozen predictions sit in solid panels ---------- */
-  .tr-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr)); gap:16px; margin-bottom:16px; align-items:start; }
-  .tr-grid > *, .rk-layout > *, .lb-grid > *, .team-grid > *, .fx-grid > *{ min-width:0; }
-  .tr-card{ padding:0 20px 20px; }
-  .tr-card .rk-sub{ margin-bottom:12px; }
-  .tr-card .tiles{ padding:4px 16px; background:var(--bg-2); box-shadow:0 0 0 1px var(--line) inset; }
-  .tr-card .tile .v{ font-size:22px; letter-spacing:-.02em; }
-  .tr-card .tile:first-child .v{ color:var(--cool); }
-  .tr-chart{ width:100%; height:auto; display:block; }
-  .tr-chart text{ font-family:var(--font-body); font-size:14px; fill:var(--ink-3); }
-  .tr-chart line{ stroke:rgba(255,255,255,.08); }
+  /* ---------- track record ---------- */
+  .tr-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 32rem), 1fr)); gap:var(--s7); align-items:start; }
+  .tr-card .tiles{ grid-template-columns:1fr 1fr; gap:var(--s4) var(--s5); margin:var(--s5) 0; }
+  .tr-card .tile{ border-top-width:1px; border-color:var(--ink-3); }
+  .tr-card .tile .v{ font-size:var(--fs-figure); line-height:1; margin:.3rem 0; }
+  .tr-card .tile:first-child .v{ color:var(--c); }
+  .tr-chart{ width:100%; height:auto; margin-top:var(--s4); }
+  .tr-chart text{ font-size:14px; font-weight:600; fill:var(--ink-3); }
   .tr-grid > .tr-card:last-child:nth-child(odd){ grid-column:1/-1; }
   .tr-grid > .tr-card:last-child:nth-child(odd) .tr-chart{ max-width:760px; }
-  .tr-grid > .tr-card:last-child:nth-child(odd) .tr-chart text{ font-size:12px; }
-  .tr-legend{ display:flex; gap:14px; font-size:13px; color:var(--ink-2); margin-top:10px; flex-wrap:wrap; }
-  .tr-legend i{ display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:6px; vertical-align:1px; }
-  .tr-table th, .tr-table td{ padding:9px 8px; font-size:13px; }
-  .tr-table td.m{ white-space:normal; min-width:120px; }
-  .tr-card .table-wrap{ box-shadow:none; background:none; }
-  .tr-card thead th{ background:var(--panel); }
-  .tr-note{ font-size:13.5px; color:var(--ink-3); margin-top:12px; max-width:75ch; }
+  .tr-legend{ display:flex; gap:var(--s4); flex-wrap:wrap; font-size:var(--fs-label); font-weight:700; margin-top:var(--s2); }
+  .tr-table th, .tr-table td{ padding:.6rem .5rem; font-size:var(--fs-label); }
+  .tr-table td.m{ white-space:normal; min-width:7.5rem; }
+  .tr-note{ font-size:var(--fs-label); color:var(--ink-2); margin-top:var(--s3); max-width:70ch; }
 
   /* ---------- how it works ---------- */
   #methodBody{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr)); gap:16px; }
