@@ -43,23 +43,21 @@
   @keyframes settle{ from{ opacity:0; transform:translateY(8px); } }
   @keyframes grow{ from{ transform:scaleX(0); } }
 
-  /* ---------- startup screen: the wordmark waits at the centre of the crosshair, then flies to its corner ---------- */
+  /* ---------- startup: the platform board announces the stop, then lifts away ---------- */
   html.booting body{ overflow:hidden; animation:unlock 0s 6s forwards; }
   @keyframes unlock{ to{ overflow:visible; } }
-  .boot{ position:fixed; inset:0; z-index:2000; color:var(--ink); cursor:pointer; animation:bootFailsafe 0s 6s forwards; }
-  .boot::before{ content:""; position:absolute; inset:0; transition:opacity .6s;
-                 background:radial-gradient(40% 32% at 50% var(--cy, 50%), rgba(8,9,10,.7), transparent 75%); }
+  .boot{ position:fixed; inset:0; z-index:60; background:var(--night); color:var(--on-night); cursor:pointer; display:grid; align-content:center;
+         justify-items:center; gap:var(--s4); animation:bootFailsafe 0s 6s forwards; transition:clip-path .7s var(--ease-io); clip-path:inset(0); }
   @keyframes bootFailsafe{ to{ visibility:hidden; } }   /* never trap the page if the script dies */
-  .boot-word{ position:fixed; left:50%; top:var(--cy, 50%); transform:translate(-50%, -50%); white-space:nowrap;
-              font-family:var(--font-black); font-size:clamp(64px, 9vw, 112px); line-height:1; text-shadow:0 4px 30px rgba(0,0,0,.7);
-              animation:focusIn 1.1s .1s var(--ease) both; }
-  .boot-count{ position:absolute; left:clamp(16px, 3vw, 40px); bottom:clamp(14px, 3vw, 32px); font-size:clamp(44px, 6vw, 72px);
-               font-weight:500; letter-spacing:-.04em; line-height:1; font-variant-numeric:tabular-nums; animation:settle .6s var(--ease) both; }
-  .boot-skip{ position:absolute; right:clamp(16px, 3vw, 40px); bottom:clamp(18px, 3vw, 38px); font-size:13px; color:var(--ink-2);
-              animation:settle .8s .6s var(--ease) both; }
-  @keyframes focusIn{ from{ opacity:0; filter:blur(14px); transform:scale(1.04); } }
-  .boot.out::before{ opacity:0; }
-  .boot.out .boot-count, .boot.out .boot-skip{ opacity:0; transition:opacity .3s; }
+  .boot.out{ clip-path:inset(0 0 100% 0); }
+  .boot__label{ display:flex; align-items:center; gap:var(--s3); font-weight:700; font-size:var(--fs-lead); color:var(--on-night-2); }
+  .boot__label .bullet{ --c:var(--line-ml); --on:var(--on-ml); }
+  .boot__name{ font-weight:900; font-size:clamp(4rem, 12vw, 6rem); line-height:1; letter-spacing:-.04em; color:var(--white); }
+  .boot__rail{ position:relative; width:min(34rem, 78vw); height:8px; margin-top:var(--s4); border-radius:var(--r-pill); background:var(--c); }
+  .boot__train{ position:absolute; top:-6px; left:calc(100% - 44px); width:44px; height:20px; border-radius:var(--r-pill); background:var(--night);
+                border:4px solid var(--white); animation:bootRide 1.6s var(--ease-io) both; }
+  @keyframes bootRide{ from{ left:0; } }
+  .boot__skip{ position:absolute; bottom:var(--s6); font-size:var(--fs-label); color:var(--on-night-2); }
 
   /* ---------- hero: the tunnel arch ---------- */
   .hero{ position:relative; min-height:100svh; display:flex; flex-direction:column; align-items:center; justify-content:center;
