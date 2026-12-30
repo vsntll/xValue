@@ -398,53 +398,36 @@
   .fermin-badge{ position:fixed; right:var(--s4); bottom:var(--s4); z-index:40; display:flex; align-items:center; gap:var(--s2); border-radius:var(--r-pill); background:#a50044; color:#fff; font-size:var(--fs-caption); font-weight:700; padding:6px 14px 6px 6px; }
   .fermin-badge-img{ width:28px; height:28px; border-radius:50%; object-fit:cover; }
 
-  @media (max-width:860px){
-    .band-head, .sec-head{ grid-template-columns:1fr; }
-    .proof{ grid-template-columns:1fr; } .proof-quote{ border-right:0; border-bottom:1px solid var(--line); }
-    .stars-table .col-club{ display:none; }
+  @media (max-width:900px){
+    .sign__inner, .band-head, .sec-head, .proof, .lb-grid{ grid-template-columns:1fr; }
+    .sign__inner{ align-items:start; min-height:0; }
+    .gap{ min-width:8rem; }
+    .lb-grid{ gap:var(--s6); } .stops{ max-width:34rem; }
   }
-  @media (max-width:640px){
-    .hero{ padding:64px 12px 28px; }
-    .hero-logo{ left:16px; top:18px; }
-    .arch{ width:100%; height:min(78svh, 660px); border-radius:50vw 50vw 10px 10px; }
-    .arch-in{ justify-content:flex-end; }
-    .arch-in{ padding:56px 16px 64px; }
-    .hero h1 .sc{ padding-left:1.2em; }
-    .hero-cta .btn{ justify-content:center; min-width:240px; }
+  @media (max-width:700px){
+    .band{ padding:var(--s8) var(--s4) var(--s7); } .shell{ padding:0 var(--s4) var(--s8); }
+    .sec-head{ margin:var(--s6) 0 var(--s5); }
     .stars-table thead{ display:none; }
-    .stars-table tbody tr{ display:grid; grid-template-columns:1fr 1fr; gap:6px 12px; padding:14px 16px; border-bottom:1px solid var(--line); }
-    .stars-table tbody tr:last-child{ border-bottom:0; }
+    .stars-table tbody tr{ display:grid; grid-template-columns:1fr 1fr; gap:var(--s2) var(--s3); padding:var(--s4) 0; border-bottom:1px solid var(--rule); }
     .stars-table tbody td{ padding:0; border:0; white-space:normal; text-align:left; }
-    .stars-table tbody td:first-child, .stars-table tbody td:last-child{ grid-column:1/-1; }
-    .stars-table .star-id .player-photo{ width:30px; height:30px; }
-    .stars-table td.star-worth{ text-align:left; }
+    .stars-table td:first-child, .stars-table .col-gap, .stars-table td:last-child{ grid-column:1/-1; }
+    .stars-table .col-gap{ order:1; padding:0 8px; } .stars-table td:last-child{ order:2; }
+    .gap{ min-width:0; }
     .stars-table .star-worth::before{ content:"Model says "; font-weight:400; color:var(--ink-3); }
-    .stars-table .col-tag{ display:block; text-align:right !important; }
-    .stars-table .col-tag::before{ content:"Price tag "; color:var(--ink-3); }
-    .proof-chart svg text{ font-size:21px; }
-    .win-seg{ display:none; }
-    .nav{ top:8px; padding:5px 5px 5px 10px; }
-    .shell{ padding:0 12px 48px; }
-    .props, .sim-scorers{ grid-template-columns:1fr; }
-    .fx-grid{ grid-template-columns:1fr; }
-    .sim-head{ grid-template-columns:1fr; text-align:center; }
-    .sim-team, .sim-team:last-child{ justify-content:center; }
-    .sim-score{ font-size:72px; }
-    .lb-grid, .rk-layout, .tr-grid{ grid-template-columns:1fr; }
+    .stars-table .col-tag{ text-align:left; } .stars-table .col-tag::before{ content:"Price tag "; color:var(--ink-3); }
+    .proof-chart text{ font-size:19px; } .proof-chart svg{ padding-left:14px; }
+    .prop-row .elo-tag{ display:none; }
+    .props, .sim-scorers{ grid-template-columns:1fr; } .fx-expand{ padding:var(--s4); }
+    .sim-head{ grid-template-columns:1fr; } .sim-team, .sim-team:last-child{ justify-content:center; text-align:center; } .sim-score{ text-align:center; }
     #screenTable th:nth-child(-n+4):not(:first-child), #screenTable td:nth-child(-n+4):not(:first-child){ display:none; }
-    #screenTable .phone-vals{ display:block; margin-top:2px; }
+    #screenTable .phone-vals{ display:block; }
     .tr-table th:nth-child(1), .tr-table td:nth-child(1), .tr-table th:nth-child(4), .tr-table td:nth-child(4){ display:none; }
-    .tr-table th, .tr-table td{ padding:7px 4px; font-size:12.5px; } .tr-table td.m{ min-width:0; }
-    .tr-chart text, .tr-grid > .tr-card:last-child:nth-child(odd) .tr-chart text{ font-size:26px; }
-    .lb-bar{ width:48px; }
-    .tile{ grid-template-columns:1fr; } .tile::before{ display:none; }
-    .tile .v{ grid-column:1; grid-row:2; text-align:left; } .tile .d{ grid-row:3; }
+    .tr-table td.m{ min-width:0; }
+    .tr-chart text{ font-size:24px; }
+    .lb-bar{ width:48px; } .match-row .meta{ width:5.5rem; }
+    .streak-hud{ gap:var(--s3); }
   }
-  @media (prefers-reduced-motion: reduce){
-    *, *::before, *::after{ animation:none !important; transition:none !important; }
-    .boot{ animation:bootFailsafe 0s 6s forwards !important; }
-    .cross .run{ display:none; }
-  }
+  @media (prefers-reduced-motion: reduce){ .stops .car{ display:none; } }
 </style>
 </head>
 <body>
