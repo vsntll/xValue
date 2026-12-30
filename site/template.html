@@ -380,18 +380,12 @@
   .streak-history{ display:flex; flex-wrap:wrap; gap:4px; margin-top:var(--s4); }
   .streak-over{ text-align:center; padding:var(--s6) 0; } .streak-over .streak-history{ justify-content:center; }
 
-  /* ---------- footer ---------- */
-  footer{ border-top:1px solid var(--line); color:var(--ink-3); font-size:14px; line-height:1.7; overflow:hidden; }
-  .foot-in{ max-width:1240px; margin:0 auto; padding:40px clamp(14px,2.4vw,32px) 0; }
-  footer .foot-credit{ margin:0 0 18px; font-size:15px; line-height:1.6; color:var(--ink-2); max-width:72ch; }
-  .notes-btn{ font:inherit; font-size:13.5px; font-weight:500; color:var(--ink); background:var(--panel-3); border:0; border-radius:6px;
-              padding:8px 14px; cursor:pointer; box-shadow:0 0 0 1px var(--line-2) inset; }
-  .notes-btn:hover{ background:#26272e; }
-  footer .foot-notes{ columns:2 360px; column-gap:40px; margin-top:18px; color:var(--ink-3); }
-  footer .foot-notes div{ break-inside:avoid; margin-bottom:8px; }
-  footer b{ color:var(--ink); font-weight:600; }
-  footer .foot-word{ font-family:var(--font-black); font-size:clamp(120px, 24vw, 340px); line-height:.8; text-align:center; margin:40px 0 -.12em;
-                     color:transparent; -webkit-text-stroke:1px rgba(255,255,255,.16); }
+  /* ---------- footer: the portfolio's terminus, plus the model notes ---------- */
+  .terminus__line{ text-wrap:balance; }
+  .terminus__meta a{ color:var(--on-night); }
+  .terminus__meta .btn{ margin-top:var(--s4); }
+  .foot-notes{ columns:2 22rem; column-gap:var(--s7); margin-top:var(--s5); }
+  .foot-notes div{ break-inside:avoid; margin-bottom:var(--s3); } .foot-notes b{ color:var(--on-night); }
 
   /* ---------- Fermín mode easter egg ---------- */
   body.fermin .arch{ box-shadow:0 0 0 1px rgba(255,255,255,.06), 0 0 90px -10px rgba(165,0,68,.6), 0 0 120px -20px rgba(0,77,152,.5); }
