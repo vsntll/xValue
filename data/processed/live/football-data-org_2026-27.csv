@@ -169,16 +169,16 @@ football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-26,20:00,Newcastl
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-27,14:00,Coventry City FC,Chelsea FC,FINISHED,1.0,3.0,A,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:560706
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-27,16:30,Manchester United FC,Nottingham Forest FC,FINISHED,2.0,0.0,H,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560703
 football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-27,19:00,Crystal Palace FC,Arsenal FC,FINISHED,1.0,1.0,D,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560704
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Hull City AFC,Leeds United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560716
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Tottenham Hotspur FC,Brighton & Hove Albion FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560719
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-29,20:15,Everton FC,Manchester City FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560720
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Fulham FC,Arsenal FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560712
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Coventry City FC,Brentford FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560713
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Newcastle United FC,Nottingham Forest FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560715
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Manchester United FC,Sunderland AFC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560717
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Crystal Palace FC,AFC Bournemouth,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560721
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-30,20:15,Aston Villa FC,Liverpool FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560714
-football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-30,20:15,Ipswich Town FC,Chelsea FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560718
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Hull City AFC,Leeds United FC,FINISHED,0.0,5.0,A,0.0,3.0,,,,,,,,,,,,,,,,,,fdorg:560716
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Tottenham Hotspur FC,Brighton & Hove Albion FC,FINISHED,1.0,1.0,D,1.0,1.0,,,,,,,,,,,,,,,,,,fdorg:560719
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-29,20:15,Everton FC,Manchester City FC,FINISHED,0.0,0.0,D,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560720
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Fulham FC,Arsenal FC,FINISHED,1.0,2.0,A,1.0,2.0,,,,,,,,,,,,,,,,,,fdorg:560712
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Coventry City FC,Brentford FC,FINISHED,1.0,3.0,A,1.0,2.0,,,,,,,,,,,,,,,,,,fdorg:560713
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Newcastle United FC,Nottingham Forest FC,FINISHED,2.0,2.0,D,2.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560715
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Manchester United FC,Sunderland AFC,FINISHED,2.0,0.0,H,1.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560717
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Crystal Palace FC,AFC Bournemouth,FINISHED,0.0,2.0,A,0.0,0.0,,,,,,,,,,,,,,,,,,fdorg:560721
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-30,20:15,Aston Villa FC,Liverpool FC,FINISHED,2.0,5.0,A,2.0,1.0,,,,,,,,,,,,,,,,,,fdorg:560714
+football-data.org,2026-27,Premier League,1,league,ENG1,2026-12-30,20:15,Ipswich Town FC,Chelsea FC,FINISHED,0.0,4.0,A,0.0,1.0,,,,,,,,,,,,,,,,,,fdorg:560718
 football-data.org,2026-27,Premier League,1,league,ENG1,2027-01-01,20:00,Leeds United FC,Everton FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560724
 football-data.org,2026-27,Premier League,1,league,ENG1,2027-01-02,12:30,Brighton & Hove Albion FC,Manchester United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560730
 football-data.org,2026-27,Premier League,1,league,ENG1,2027-01-02,15:00,Brentford FC,Crystal Palace FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560723

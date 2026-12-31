@@ -169,16 +169,16 @@ espn,2026-27,Premier League,1,league,ENG1,2026-12-26,20:00,Newcastle United,Manc
 espn,2026-27,Premier League,1,league,ENG1,2026-12-27,14:00,Coventry City,Chelsea,FULL_TIME,1.0,3.0,A,,,,11.0,13.0,4.0,4.0,5.0,1.0,15.0,11.0,2.0,3.0,0.0,0.0,28.1,71.9,,,espn:401878736
 espn,2026-27,Premier League,1,league,ENG1,2026-12-27,16:30,Manchester United,Nottingham Forest,FULL_TIME,2.0,0.0,H,,,,16.0,13.0,3.0,4.0,7.0,2.0,9.0,14.0,2.0,2.0,0.0,0.0,55.1,44.9,,,espn:401879195
 espn,2026-27,Premier League,1,league,ENG1,2026-12-27,19:00,Crystal Palace,Arsenal,FULL_TIME,1.0,1.0,D,,,,6.0,9.0,1.0,7.0,1.0,9.0,14.0,13.0,2.0,3.0,0.0,0.0,33.5,66.5,,,espn:401878735
-espn,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Hull City,Leeds United,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879190
-espn,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Tottenham Hotspur,Brighton & Hove Albion,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879186
-espn,2026-27,Premier League,1,league,ENG1,2026-12-29,20:15,Everton,Manchester City,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879192
-espn,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Coventry City,Brentford,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401878730
-espn,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Crystal Palace,AFC Bournemouth,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879193
-espn,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Fulham,Arsenal,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879191
-espn,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Manchester United,Sunderland,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879188
-espn,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Newcastle United,Nottingham Forest,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879187
-espn,2026-27,Premier League,1,league,ENG1,2026-12-30,20:15,Aston Villa,Liverpool,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879194
-espn,2026-27,Premier League,1,league,ENG1,2026-12-30,20:15,Ipswich Town,Chelsea,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879189
+espn,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Hull City,Leeds United,FULL_TIME,0.0,5.0,A,,,,2.0,15.0,2.0,6.0,2.0,7.0,13.0,4.0,3.0,0.0,0.0,0.0,28.9,71.1,,,espn:401879190
+espn,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Tottenham Hotspur,Brighton & Hove Albion,FULL_TIME,1.0,1.0,D,,,,11.0,15.0,3.0,5.0,3.0,4.0,8.0,17.0,4.0,4.0,0.0,0.0,53.5,46.5,,,espn:401879186
+espn,2026-27,Premier League,1,league,ENG1,2026-12-29,20:15,Everton,Manchester City,FULL_TIME,0.0,0.0,D,,,,11.0,9.0,3.0,1.0,4.0,4.0,11.0,9.0,0.0,2.0,0.0,0.0,42.3,57.7,,,espn:401879192
+espn,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Coventry City,Brentford,FULL_TIME,1.0,3.0,A,,,,14.0,17.0,5.0,8.0,2.0,9.0,11.0,9.0,1.0,1.0,1.0,0.0,29.2,70.8,,,espn:401878730
+espn,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Crystal Palace,AFC Bournemouth,FULL_TIME,0.0,2.0,A,,,,8.0,20.0,1.0,6.0,3.0,7.0,14.0,11.0,4.0,2.0,0.0,0.0,43.7,56.3,,,espn:401879193
+espn,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Fulham,Arsenal,FULL_TIME,1.0,2.0,A,,,,8.0,15.0,1.0,8.0,1.0,5.0,10.0,11.0,1.0,1.0,0.0,0.0,44.7,55.3,,,espn:401879191
+espn,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Manchester United,Sunderland,FULL_TIME,2.0,0.0,H,,,,9.0,6.0,4.0,0.0,1.0,5.0,16.0,14.0,5.0,2.0,0.0,0.0,58.9,41.1,,,espn:401879188
+espn,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Newcastle United,Nottingham Forest,FULL_TIME,2.0,2.0,D,,,,12.0,22.0,7.0,10.0,10.0,9.0,9.0,8.0,2.0,2.0,1.0,0.0,50.3,49.7,,,espn:401879187
+espn,2026-27,Premier League,1,league,ENG1,2026-12-30,20:15,Aston Villa,Liverpool,FULL_TIME,2.0,5.0,A,,,,18.0,22.0,7.0,10.0,9.0,5.0,9.0,12.0,2.0,2.0,1.0,0.0,39.7,60.3,,,espn:401879194
+espn,2026-27,Premier League,1,league,ENG1,2026-12-30,20:15,Ipswich Town,Chelsea,FULL_TIME,0.0,4.0,A,,,,4.0,22.0,1.0,13.0,1.0,8.0,10.0,8.0,2.0,2.0,0.0,0.0,34.3,65.7,,,espn:401879189
 espn,2026-27,Premier League,1,league,ENG1,2027-01-01,20:00,Leeds United,Everton,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879182
 espn,2026-27,Premier League,1,league,ENG1,2027-01-02,12:30,Brighton & Hove Albion,Manchester United,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401878728
 espn,2026-27,Premier League,1,league,ENG1,2027-01-02,15:00,Arsenal,Ipswich Town,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401879185
@@ -1616,15 +1616,15 @@ espn,2026-27,Ligue 1,1,league,FRA1,2027-02-06,20:00,Stade Rennais,Lyon,SCHEDULED
 espn,2026-27,Ligue 1,1,league,FRA1,2027-02-06,20:00,Strasbourg,Paris FC,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876325
 espn,2026-27,Ligue 1,1,league,FRA1,2027-02-06,20:00,Troyes,Lille,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876324
 espn,2026-27,Ligue 1,1,league,FRA1,2027-02-07,19:45,Paris Saint-Germain,Marseille,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876323
-espn,2026-27,Ligue 1,1,league,FRA1,2027-02-13,20:00,AJ Auxerre,Strasbourg,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876322
+espn,2026-27,Ligue 1,1,league,FRA1,2027-02-13,19:45,AJ Auxerre,Strasbourg,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876322
+espn,2026-27,Ligue 1,1,league,FRA1,2027-02-13,19:45,Lorient,Le Havre AC,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876318
+espn,2026-27,Ligue 1,1,league,FRA1,2027-02-13,19:45,Paris FC,Troyes,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876315
 espn,2026-27,Ligue 1,1,league,FRA1,2027-02-13,20:00,Brest,Stade Rennais,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876321
 espn,2026-27,Ligue 1,1,league,FRA1,2027-02-13,20:00,Le Mans,Paris Saint-Germain,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876320
 espn,2026-27,Ligue 1,1,league,FRA1,2027-02-13,20:00,Lille,Nice,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876319
-espn,2026-27,Ligue 1,1,league,FRA1,2027-02-13,20:00,Lorient,Le Havre AC,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876318
 espn,2026-27,Ligue 1,1,league,FRA1,2027-02-13,20:00,Lyon,Lens,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876317
 espn,2026-27,Ligue 1,1,league,FRA1,2027-02-13,20:00,Marseille,Angers,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876316
-espn,2026-27,Ligue 1,1,league,FRA1,2027-02-13,20:00,Paris FC,Troyes,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876315
-espn,2026-27,Ligue 1,1,league,FRA1,2027-02-13,20:00,Toulouse,AS Monaco,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876314
+espn,2026-27,Ligue 1,1,league,FRA1,2027-02-14,14:00,Toulouse,AS Monaco,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876314
 espn,2026-27,Ligue 1,1,league,FRA1,2027-02-20,20:00,Angers,Paris FC,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876313
 espn,2026-27,Ligue 1,1,league,FRA1,2027-02-20,20:00,AS Monaco,Le Mans,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876309
 espn,2026-27,Ligue 1,1,league,FRA1,2027-02-20,20:00,Le Havre AC,Lyon,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,espn:401876312

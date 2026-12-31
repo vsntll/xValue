@@ -841,16 +841,16 @@ espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-26
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-27,14:00,Coventry City FC,Chelsea FC,FINISHED,1.0,3.0,A,0.0,1.0,,11.0,13.0,4.0,4.0,5.0,1.0,15.0,11.0,2.0,3.0,0.0,0.0,28.1,71.9,,,fdorg:560706
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-27,16:30,Manchester United FC,Nottingham Forest FC,FINISHED,2.0,0.0,H,0.0,0.0,,16.0,13.0,3.0,4.0,7.0,2.0,9.0,14.0,2.0,2.0,0.0,0.0,55.1,44.9,,,fdorg:560703
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-27,19:00,Crystal Palace FC,Arsenal FC,FINISHED,1.0,1.0,D,0.0,0.0,,6.0,9.0,1.0,7.0,1.0,9.0,14.0,13.0,2.0,3.0,0.0,0.0,33.5,66.5,,,fdorg:560704
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Hull City AFC,Leeds United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560716
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Tottenham Hotspur FC,Brighton & Hove Albion FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560719
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-29,20:15,Everton FC,Manchester City FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560720
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Fulham FC,Arsenal FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560712
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Coventry City FC,Brentford FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560713
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Newcastle United FC,Nottingham Forest FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560715
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Manchester United FC,Sunderland AFC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560717
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Crystal Palace FC,AFC Bournemouth,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560721
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-30,20:15,Aston Villa FC,Liverpool FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560714
-espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-30,20:15,Ipswich Town FC,Chelsea FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560718
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Hull City AFC,Leeds United FC,FINISHED,0.0,5.0,A,0.0,3.0,,2.0,15.0,2.0,6.0,2.0,7.0,13.0,4.0,3.0,0.0,0.0,0.0,28.9,71.1,,,fdorg:560716
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-29,19:30,Tottenham Hotspur FC,Brighton & Hove Albion FC,FINISHED,1.0,1.0,D,1.0,1.0,,11.0,15.0,3.0,5.0,3.0,4.0,8.0,17.0,4.0,4.0,0.0,0.0,53.5,46.5,,,fdorg:560719
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-29,20:15,Everton FC,Manchester City FC,FINISHED,0.0,0.0,D,0.0,0.0,,11.0,9.0,3.0,1.0,4.0,4.0,11.0,9.0,0.0,2.0,0.0,0.0,42.3,57.7,,,fdorg:560720
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Fulham FC,Arsenal FC,FINISHED,1.0,2.0,A,1.0,2.0,,8.0,15.0,1.0,8.0,1.0,5.0,10.0,11.0,1.0,1.0,0.0,0.0,44.7,55.3,,,fdorg:560712
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Newcastle United FC,Nottingham Forest FC,FINISHED,2.0,2.0,D,2.0,0.0,,12.0,22.0,7.0,10.0,10.0,9.0,9.0,8.0,2.0,2.0,1.0,0.0,50.3,49.7,,,fdorg:560715
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-30,19:30,Crystal Palace FC,AFC Bournemouth,FINISHED,0.0,2.0,A,0.0,0.0,,8.0,20.0,1.0,6.0,3.0,7.0,14.0,11.0,4.0,2.0,0.0,0.0,43.7,56.3,,,fdorg:560721
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-30,20:15,Aston Villa FC,Liverpool FC,FINISHED,2.0,5.0,A,2.0,1.0,,18.0,22.0,7.0,10.0,9.0,5.0,9.0,12.0,2.0,2.0,1.0,0.0,39.7,60.3,,,fdorg:560714
+espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2026-12-30,20:15,Ipswich Town FC,Chelsea FC,FINISHED,0.0,4.0,A,0.0,1.0,,4.0,22.0,1.0,13.0,1.0,8.0,10.0,8.0,2.0,2.0,0.0,0.0,34.3,65.7,,,fdorg:560718
+understat,2026-27,Premier League,1,league,ENG1,2026-12-30,20:00,Coventry,Brentford,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,understat:31351
+understat,2026-27,Premier League,1,league,ENG1,2026-12-30,20:00,Manchester United,Sunderland,SCHEDULED,,,,,,,,,,,,,,,,,,,,,,,understat:31356
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-01-01,20:00,Leeds United FC,Everton FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560724
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-01-02,12:30,Brighton & Hove Albion FC,Manchester United FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560730
 espn+football-data.org+understat,2026-27,Premier League,1,league,ENG1,2027-01-02,15:00,Brentford FC,Crystal Palace FC,TIMED,,,,,,,,,,,,,,,,,,,,,,,fdorg:560723
