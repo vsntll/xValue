@@ -73,9 +73,9 @@ components:
 
 ## Overview
 
-**North Star: a stop on the Machine learning line.** xValue is not a separate brand. It uses the portfolio's System Map
-world (vsntll.github.io) and loads its stylesheets, fonts and top-bar script live. `site/template.html` holds only what
-is particular to xValue. Night top bar, purple sign, paper under all data, night band for the proof, night footer.
+**North Star: the soccer stadium in the town.** The portfolio (vsntll.github.io) is a town seen from above and xValue is
+its soccer ground. It has its own name and top bar, and loads the portfolio's stylesheets, fonts and top-bar script live. `site/template.html` holds only what
+is particular to xValue. Night top bar, a pitch in its town on the first screen, paper under all data, night band for the proof, night footer.
 
 ## Colors
 
@@ -106,17 +106,18 @@ Pills for controls, circles for stops, 10px corners on the few framed panels. Ra
 
 ## Components
 
-- **Page map (signature):** white rails on the purple sign; each stop links to a page; Track record is the large stop.
+- **Pitch (signature):** the pages stand on the pitch as purple players joined by passing lines; Track record is the large white one.
 - **Line strip (signature):** the tabs are stops on a purple rail and an ink train rides to the open page.
 - **Price line:** a hollow ink stop for the price tag, a filled purple stop for the model, the gap drawn between them.
 - **Modules:** ruled on paper, not boxed. Fixture cards, worked examples, the club header and the score are framed.
-- **Startup board:** "Now approaching xValue" with a train crossing; skippable, and it lifts away.
+- **Startup board:** "Now approaching xValue" with a train crossing, then the doors open onto the pitch; skippable. Coming
+  from the portfolio's map it is replaced by a zoom out from the turf (`sessionStorage.zoom`).
 - **Motion:** lines draw, trains glide. It obeys the shared pause button and is off under reduced motion.
 
 ## Do's and Don'ts
 
 - Do change shared looks (bar, buttons, tokens, sign, footer) in the portfolio, not here.
-- Do keep a way back to the portfolio at the top, in the sign and in the footer.
-- Don't add another hue, a gradient or a shadow.
+- Do keep a way back to the portfolio at the top and in the footer.
+- Don't add another hue, a gradient or a shadow outside the first screen's town.
 - Don't put figures on the first screen, or anything that reads as a betting site.
 - Don't box modules into card grids.
